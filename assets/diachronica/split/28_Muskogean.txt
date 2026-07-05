@@ -1,0 +1,96 @@
+S 28 Muskogean
+T <p>The following Proto-Muskogean phonemic inventory is adapted from Wikipedia contributors (2016), citing Booker (2005).
+<
+R 	 Labial 	 Alveolar 	 Palatal 	 Velar 	 Rounded Velar
+R  Nasal 	 m 	 n
+R Stop 	 p 	 t 	 	 k 	 kʷ
+R Affricate 	 	 ts 	 tʃ
+R Fricative 	 	 s 	 ʃ 	 x 	 xʷ
+R Lateral Fricative 	 	 ɬ
+R Approximant 	 	 l 	 j 	 	 w
+R Unknown 	 	 θ
+>
+T <p>In addition, Booker (2005) posits two phonemes of unknown value. These phonemes dropped out in all positions in Eastern Muskogean, and only survived in the final syllable in Western Muskogean, where they yielded a glottal stop (/ʔ/) and a glottal fricative (/h/) before developing further in the respective languages. I have termed the progenitor phonemes “weak” (namely C₁[+ weak] and C₂[+ weak]). (I tentatively hypothesize that these were *ʔ *h, respectively, but am not sure.)
+T <p>I would like to take the unusual step of asking for help. I had to go to the library to find Booker’s paper, and in my notes I failed to write down the languages for which the following sound changes occurred:
+C l → j / a_i
+C k → ∅ / V_C ! penult
+C V → V̂ː / _Cko, ko lost?
+T <p>If anyone has a copy of Booker’s paper and can double-check, please contact me via one of the methods listed in the appropriate section.
+T <p>(From Wikipedia contributors (2016), “Muskogean languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Muskogean_languages&amp;oldid=704652062">https://en.wikipedia.org/w/index.php?title=Muskogean_languages&amp;oldid=704652062</a>&gt;, citing Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298; and Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298)
+S 28.1 Proto-Muskogean to Proto-Eastern Muskogean
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C θ → ɬ
+C xʷ → f
+C VC[+ weak] → ∅ / _V#
+S 28.1.1 Proto-Eastern Muskogean to Alabama
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C ʃ → ts
+C kV → ∅ / V_#
+C k → ∅
+C ts x → s h / _C
+S 28.1.2 Proto-Eastern Muskogean to Creek
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C V₁kV₂ → V₂ː / #((C)V(C))(C)_#
+C V₁k → ∅ / _#
+C ʃ → ts
+C kʷ → k / #_
+C kʷ → b
+C S → S[+ voice] / V_V
+C h → x / _%
+C V0xV0 → V0ː
+T <p>Initial vowels lost?
+C x → w / a_o
+C x → h
+C m → ŋ / _k
+T <p>ts and t alternate before k
+C kl → kː
+C Cː → C[- long]
+S 28.1.3 Proto-Eastern Muskogean to Hitchiti
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C ʃ → ts
+C V → ∅ / Vk_#
+C x → j / V0_V0
+C x → h
+S 28.1.4 Proto-Eastern Muskogean to Korasati
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C ʃ → ts
+C VkV → ”V / _#
+C k → ∅
+C ts → s / _C
+C nt → tː
+C x → h
+S 28.1.5 Proto-Eastern Muskogean to Mikasuri
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C V → ∅ / Vk_#
+C x → j / V0_V0
+C tʃ → s / _C ! _k
+C ʃ x → ts h
+S 28.1.6 Proto-Eastern Muskogean to Seminole
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C ʃ x → ts h
+C tl → tː
+S 28.2 Proto-Muskogean to Proto-Western Muskogean
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C ts tʃ → s ts
+C θ → n
+C s → ʃ
+C x → h
+C C₁[+ weak] C₂[+ weak] → ʔ h / V_V#
+C V → ∅ / V{k,ʔ,h}_#
+C xʷ → h / %_{o,i}(C)#
+C a → o / xʷ_#
+C oj aj → iː {aː,iː}
+C i → ∅ / #(C)V(C)(C)V(C)(C)_# (sporadic in the case of other vowels)
+C tl st → lː tː
+S 28.2.1 Proto-Western Muskogean to Chickasaw
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C h → ∅ / _#
+C aw → o
+C xʷɬ → ɬː
+S 28.2.2 Proto-Western Muskogean to Choctaw
+T <p><i>Pogostick Man</i>, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., <i>Native Languages of the Southeastern United States</i> 246 – 298
+C ʔ → ∅/ _#
+C xʷ → h / V_V
+C ɬh → ɬː
+C a → o / _w
+C p → k / _C

@@ -1,0 +1,315 @@
+S 38 Tai-Kadai
+S 38.1 Kam-Tai
+S 38.1.1 Tai
+S 38.1.1.1 Proto-Tai to Ahom
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C w → ∅ / m_
+C {f,v} {m,b} → pʰ b
+C pl b{l,r} → v pj
+C {l,r} → ∅ / {d,ɗ}_
+C d ɗ → t d
+C ŋ̊ → h
+C N[- voice] l̥ → N[+ voice] l
+C tʰ → ∅ / _r
+C ɣ → kʰ
+C ɡl → k(w)
+C x → ∅ / _r
+C r → l / K_
+C k → kʰ / _r
+C xʷ Kʷ → {kʰ,x} K(ʷ)
+C V → Vː / _%
+S 38.1.1.2 Proto-Tai to Saek
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɲ̊ → j
+C N[- voice] → N[+ voice]
+C w → ∅ / m_
+C pr b{l,r} vr → v bj d
+C {l,r} → ∅ / {n,ɗ}_
+C d ɗ → t d
+C t → {p,t} / _r
+C l → ∅ / tʰ_
+C d → t / _{l,r}
+C {ɡ,x} → kʰ
+C k → t / _l
+C V → Vː / _%
+S 38.1.1.3 Proto-Tai to Central Tai
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɓ ɗ → b d / ! _{l,r}
+C {l,r} → ∅ / n,ɗ_
+C f → pʰ
+C {m,w} → v
+C l → ∅ / p_{ɯ,e,i}
+C l → j / p_
+C b{l,r} → pj
+C v → b / _r
+C l → ∅ / t_
+C tr → tʰ(r)_
+C d → ∅ / _{l,r}
+C N[- voice] → N[+ voice]
+C ɡ x → k kʰ
+C kl kr → {kj,tʃ} kʰj
+C {l,r} → ∅ / ŋ_
+C xr → kʰ{l,r}
+C xʷ ɣʷ → kʷʰ {v,w}
+C V → Vː / _%
+C iə → ı̆ / _C%
+C ɨ̯a → aː
+C ɛi ei → ai iː
+S 38.1.1.3.1 Central Tai to Lungchow
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C v → f
+C pr → pʰ / _{ɯ,e,i}
+C pr → pʰj
+C {r,s,z} tʃʰ dʒ → ɬ ʃ tʃ
+C ɲ → j
+C ɡl → kj
+C ɨ → ∅ / _u
+C ɨə → ɨ̆ / _C%
+C ɨ̆ i̯o → u ə
+C uə → ŭ
+C u̯ɨ u̯o → {ɨ,ə} u
+C uo ɨ̯u → u(ː) u / _C%
+C ɨ̯u → uː
+C o {u̯ɔ,ɨɔ,ɔ} → u oː
+C e → i / _C%
+C i̯e → i
+C {(i)ɛ,i̯ɛ} → eː
+C uɔ ɨ̯ɔ → oː ɨ
+C {ɨo̯,ɨa̯,ɨe̯} ie̯ → ɨː iː
+C {uɨ̯,ua̯,ue̯} → uː
+C ai → aːi
+C V → Vː / _V
+C u̯əi uəi uai i̯əu iau → oːi uːi uːiau oːu
+C a → aː / _u,i
+C əi → ai
+C ɨ̯ai → aːi
+C ɔ ɨ → oː ɨː / _i
+C u̯əi → oːi
+C {o,ə} → a / _ɨ
+C {ɛɨ,eɨ} → aɨ
+C eu → uː
+C o → a / _u
+C i̯əu → au
+C ɛ i → eː iː / _u
+C {uəi,uai} iau → uːi eːu
+S 38.1.1.3.2 Central Tai to Nung
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C v → f
+C pr → pʰ / _{ɯ,e,i}
+C pr → pʰj
+C tʃ tʃʰ dʒ → ʃ tsʰ {ʃ,tʃ}
+S 38.1.1.3.3 Central Tai to Tay
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C v → f
+C pr → tʰ
+C {s,z} → {x,tʰ}
+C tʃ dʒ → {x,t} tʃ
+C (ʔ)j → ʒ
+C ɡ → ∅ / _l
+C ɣ → kʰ
+S 38.1.1.3.4 Central Tai to Tho
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C pr → tʰ
+C z → {r,s}
+C dʒ → tʃ
+C (ʔ)j → ʒ
+S 38.1.1.3.5 Central Tai to T’ien-Pao
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C v → f
+C pr → tʰ
+C r → r̥
+C {s,z} → t
+C dʒ → tʃ
+C ɣ → w / _V[+ round]
+C ɣ → j
+C i iː u → ə ei oʊ̯
+S 38.1.1.4 Proto-Tai to North Tai
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C {kʰ,ɡ}{l,r} → tʃ
+C k{l,r} → {kj,tʃ}
+C l → ∅ / p(ʰ),b_E
+C l → j / p(ʰ),b_V
+C {l,r} → ∅ / ɗ_
+C {pʰ,b} ɓ {tʰ,d} ɗ {kʰ,ɡ} {kʷʰ,ɡ} → p b t d k kʷ
+C m̥ n̥ → m n
+C mw f → f {f,v,w,h}
+C t{l,r} → r̥
+C n → ∅ / _r
+C z → s
+C {w,m} → v
+C {tʃ(ʰ),dʒ} → ʃ
+C xr x {x,ɣ}ʷ → r̥ h {w,v,h}
+C V → Vː / _%
+C iə → ı̆ / _C%
+C ɨ̆ → a / _K
+C uo → ɔː
+C {ɨ̯u,i̯ɛ} → ɨə̯~ɨa̯ / _%
+C u̯o i̯o → u o
+C ɨ̯a → ɨa̯~ɨə̯
+C {u̯ɔ,u̯a} → ua~uə
+C uo → uu → u / _%
+C ɨ̯ɔ → ɨa~ɨə
+C uɨ̯ ua̯ → ɨə uɔ̯ → ɨː ɔː
+C ɛi ei → ai əi
+S 38.1.1.4.1 North Tai to Dioi
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C k → tʃ / _E
+C kl → ð
+C {r,r̥} → ð
+C v → w (possibly a conservation with other languages changing *w to v?)
+C ŋ → ɡ
+C TŠ → TS
+S 38.1.1.4.2 North Tai to Po-Ai
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C k → tʃ / _E
+C {r,r̥} → l
+C ɗ → n
+C s → ɬ
+C ɨ → ∅ / _u
+C ɨ̆ə → ɨ̆ / _C%
+C ɨ̆ → a / _K
+C ɨ̆ → ə
+C uə → ŭ
+C ɔː → oː
+C ɨə̯~ɨa̯ → ɨː / _%
+C ɨə̯~ɨa̯ → ɨ / _C%
+C i̯o → o
+C e → o / _{m,p}%
+C e → ɛ / _C%
+C ɛ iɛ → eː ı̆
+C i̯e → i
+C o → ɔ
+C Cʷə → Cɔ
+C ə → {a,ɒ,ɑ,ʌ} ?
+C u̯ɨ → ɔ / m_
+C u̯ɨ → ɨ
+C ɨa̯~ɨə̯ → iː / j_
+C ɨa̯~ɨə̯ → ɨː
+C ua~uə → uː
+C ɔ → oː
+C ua~u@̯ → uː
+C ɨɔ → ɨ / _C%
+C ɨ̯a~ɨə → ɨː
+C ue̯ → u / _C%
+C ue̯ → uː
+C ɨo̯ ɨa̯ ie̯ ɨe̯ → uː aː eː iː
+C ɨ a → ɨː aː / _i
+C {əi,ɛi,ei} → ai
+C ɨ̯ai → ɨːi
+C u̯əi ɔi → (w)iː oːi
+C ə → a / _{u,ɨ}
+C {ɛi,ei} → ɨː
+C {ou,oɨ} → oː
+C ɛ e i → eː a iː / _u
+C i̯əu → uː
+C uəi uai iau → iː oːi eːu
+S 38.1.1.4.3 North Tai to Wu-Ming
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C r̥ → r
+C s → θ
+C i → {i,oi} / _%
+C u → aʊ̯
+C əi → ai
+S 38.1.1.5 Proto-Tai to Southwest Tai
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C p → p(ʰ)
+C v → f
+C m → w / ! _w
+C w → ∅ / m_
+C l → ∅ / {p,k(ʰ),ŋ}_
+C pr → t
+C v → b / _r
+C {l,r} → ∅ / t,ɗ_
+C tʰl tʰr → tʰ r̥
+C d → ∅ / _{l,r}
+C z r → s r̥
+C xr → h
+C x → kʰ
+C ɡʷ → kʷʰ
+C V → Vː / _%
+C ɨə → ɨː
+C iə → ı̆ / _C% (not in all languages)
+C ɨ̯a → aː
+C ɛi ei → ai iː
+C o → ɔː / _i
+S 38.1.1.5.1 Southwest Tai to Lao
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɓ ɗ → b d
+C bl br → p pʰ
+C r̥ → h
+C dʒ → s
+C ɡ{l,r} → kʰ
+C ɡ ɣ → kʰ ɡ
+C xʷ ɣʷ → kʷ ɡʷ
+S 38.1.1.5.2 Southwest Tai to Lü
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɓ ɗ → b d
+C bl br → p pʰ
+C r̥ → r̥ / “literary”
+C r̥ → h
+C dʒ → s
+C ɲ → j
+C ʔ → ∅ / _j
+C ɡl ɡr → k kʰ
+C {kʰ,ɣ} ɡ → x k
+C kʷʰ ɣʷ → xʷ x(ʷ)
+C o → u / _N
+C e → i / _N%
+C {uɨ̯,ua̯,ue̯} {ɨa̯,ɨe̯} ie̯ → o ə e
+C əi → ai
+S 38.1.1.5.3 Southwest Tai to Shan
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɓ ɗ → b l
+C bl br → p pʰ
+C r̥ → h
+C ts → sʲ
+C dʒ → s
+C ɡl ɡr → k kʰ
+C ɡ ɣ → k kʰ
+C xʷ → kʷ
+C {uɨ̯,ua̯,ue̯} {ɨa̯,ɨe̯} ie̯ → o ə e
+C əi → ai
+S 38.1.1.5.4 Southwest Tai to Siamese
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C b → pʰ / _{l,r}
+C ɓ ɗ → m d
+C r̥ → h
+C ŋ ɡ ɣ → {h,ʃ} kʰ ɡ
+C xʷ ɣʷ → kʷ ɡʷ
+C u{o,ə} ɨu → uː ɨː
+C {u̯o,u̯ɨ} u̯ɔ → o ɔː
+C u̯a → aː
+C ɨ̯u i̯o → uː u
+C e → o / _{m,p}%
+C i̯e → e
+C {(i)ɛ,i̯ɛ} → ɛː
+C {ɨɔ,ɨ̯ɔ} → ɔː
+C a → aː / _i
+C ɨ̯ai → aːi
+C {u̯əi,ɔi} → ɔːi
+C əɨ → ai
+C {ɛɨ,eɨ} → ai
+C oɨ → ai
+C {o,ə} ɛ → a ɛː / _u
+C eu → uː
+C ɨ̯əu au → au aːu
+C ɨ → ə / _i
+C uəi → uai
+S 38.1.1.5.5 Southwest Tai to Black Tai
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɓ ɗ → b l
+C bl br → p pʰ
+C r̥ → h
+C ɡ ɡl → k tʃ
+C xʷ ɣʷ → kʷ ɡʷ
+S 38.1.1.5.6 Southwest Tai to White Tai
+T <p><i>Pogostick Man</i>, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. <i>Oceanic Linguistics Special Publications</i> (15), i – 389
+C ɓ ɗ → b d
+C bl br → p pʰ
+C r̥ → h
+C {kʰ,ɣ} ɡ ɡ{l,r} → x k tʃ
+C kʷʰ ɣʷ → xʷ x(ʷ)
+C o → u / _N
+C e → i / _N%
+C {uɨ̯,ua̯,ue̯} {ɨa̯,ɨe̯} ie̯ → o ə e
+C əi → ai

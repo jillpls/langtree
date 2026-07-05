@@ -1,0 +1,46 @@
+S 19 Kartvelian
+T <p>Wikipedia presents the following phonemic inventory for Proto-Kartvelian.
+<
+R 	 Bilabial 	 Alveolar 	 Postalveolar 	 Retroflex 	 Palatal 	 Velar 	 Uvular 	 Glottal
+R  Nasal 	 m 	 n
+R Plosive 	 p pʼ b 	 t tʼ d 	 	 	 	 k kʼ ɡ 	 q qʼ
+R Fricative 	 	 s z 	 ʃ 	 ʂ ʐ 	 	 x ɣ 	 	 h
+R Lateral Fricative 	 	 ɬ
+R Affricate 	 	 ts tsʼ dz 	 tʃ tʃʼ dʒ 	 ʈʂ ʈʂʼ ɖʐ
+R Lateral Affricate 	 	 tɬʼ
+R Liquid 	 	 l r 	 	 	 (j) 	 w
+R 
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 (i) 	 	 (u) 
+R Mid 	 ɛ ɛː 	 	 ɔ ɔː 
+R Low 	 	 	 ɑ ɑː
+>
+T <p>The presence of *j is denoted in the article on the protolanguage proper as “dubious”; the page on the language family does not include it in its list of regular correspondences, nor does it list the long vowels or *h.
+T <p>(From Wikipedia contributors (2013), “Kartvelian languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868">http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868</a>&gt;; and Wikipedia contributors (2013), “Proto-Kartvelian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Kartvelian_language&amp;oldid=574800306">http://en.wikipedia.org/w/index.php?title=Proto-Kartvelian_language&amp;oldid=574800306</a>&gt;)
+S 19.1 Proto-Kartvelian to Georgian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Kartvelian languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868">http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868</a>&gt;
+C q → x
+C {ɬ,ʂ} → s
+C ʈʂ {ʈʂʼ,tɬʼ} → ts tsʼ
+C ɖʐ → dz
+C ʐ → z
+C w → v
+S 19.2 Proto-Kartvellian to Svan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Kartvelian languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868">http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868</a>&gt;
+C k kʼ → {k,tʃ} {kʼ,tʃʼ}
+C ɡ → {ɡ,dʒ}
+C ɬ ʃ ʂ → l {sɡ,ʃɡ} ʃ
+C tʃ ʈʂ tɬʼ tʃʼ ʈʂʼ → {tʃk,ʃɡ} tʃ h {ʃkʼ,tʃʼkʼ} tʃʼ
+C dz dʒ ɖʐ → {dz,z} {dʒɡ,sɡ} {dʒ,ʒ}
+C ʐ → ʒ
+S 19.3 Proto-Kartvelian to Zan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Kartvelian languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868">http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&amp;oldid=580201868</a>&gt;
+C ɛ ɑ → ɑ ɔ
+C q qʼ → x {kʼ,qʼ,ʔ}
+C ɬ ʃ ʂ → ∅ {sk,ʃk} ʃ
+C tʃ ʈʂ {tɬʼ,ʈʂʼ} tʃʼʼ → tʃk tʃ tʃʼ {tsʼkʼ,tʃʼkʼ}
+C dʒ ɖʐ → {dʒɡ,dzɡ} dʒ
+C ʐ → ʒ
+C w → v

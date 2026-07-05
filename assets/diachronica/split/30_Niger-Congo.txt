@@ -1,0 +1,233 @@
+S 30 Niger-Congo
+T <p>Hedinger (1987) reconstructs the following consonant inventory for Pre-Proto-Bantu:
+<
+R 	 Labial 	 Alveolar 	 Palatal 	 Velar
+R  Lenis nasal 	 ’m 	 ’n 	 ’ɲ
+R Fortis nasal 	 m 	 n 	 ɲ 	 ŋ
+R Lenis stop 	 ’p 	 ’t ’d 	 ’ɟ 	 ’k ’ɡ
+R Fortis stop 	 p b 	 t d 	 c ɟ 	 k ɡ
+R Unknown (stop?) 	 	 d₂
+>
+<
+R 	 Front 	 Central 	 Back 
+R  High 	 i 	 	 u
+R Mid-high 	 e 	 	 o
+R Mid-low 	 ɛ 	 	 ɔ
+R Low 	 	 a
+>
+T <p>*’p *’c *’ɟ *’ɡ appear confined to C₁ position; *ŋ, to C₂ position.
+T <p>Hedinger also considers the Manenguba languages (and possibly the Mbo languages in general) as sharing a common ancestor with Proto-Bantu instead of being descended from it, although the author seems to use the abbreviation “PM” to refer to Proto-Manenguba.
+T <p>Due to the scarcity of available resources on Niger-Congo historical phonology, there will likely be many overlaps or contradictions in the available data, maybe more so than in other sections, even Indo-European. What is included in the Index is what is available.
+T <p>(From Hedinger, Robert (1987), <i>The Manenguba Languages (Bantu A.15, Mbo Cluster) of Cameroon</i>)
+S 30.1 Proto-Potou-Akanic-Bantu to Proto-Bantu
+T <p><i>Pogostick Man</i>, from Stewart, John M. (2002), “The potential of proto-Potou-Akanic-Bantu as a pilot Proto-Niger-Congo, and the reconstructions updated”. JALL 23:197 – 224
+T <p><i>NB: For at least the first batch of sound changes herein, the sound changes applying to those consonants in #U will also apply in U₂ under the following conditions, as reported by Stewart (2002): If V₂ = V₁ (vowel nasality does not necessarily have to be the same, however), changes affecting the vowels will also affect V₂. If C is an approximant, changes involving a nasalized V₁ will also affect C₂ and V₂.</i>
+C ʋ̃ → l̃ / #_
+C u ũ → i ı̃ / #R[-labial]_
+C ʋ̃ ɪ̃ → ũ ı̃ / #N[-labial]_
+C i ı̃ V[-round] → uɪ uɪ̃ V[+round] / Cʷ_
+C ʋ̃ → ʋ / #R[-labial]_
+C ʄ C → c R / #_
+C ɠʷ → w / #_V[-nas]
+C ɠʷ → w̃ / #_V[+nas]
+C V[+nas] → V[-nas] / #S[+voiced]_
+C ɪ̃ → ɛ̃ / #(C)V_C
+C ɰ ɰ̃ → j j̃ / #C_
+C ɪ ɪ̃ → i ı̃ / #(C)V[-high]C_
+C ʋ̃ → m / #(C)V_
+C O[+nas -voiced] → O[-nas] / #(C)VC_
+S 30.1.1 Pre-Proto-Bantu to Proto-Bantu
+T <p><i>Pogostick Man</i>, from Hedinger, Robert (1987), <i>The Manenguba Languages (Bantu A.15, Mbo Cluster) of Cameroon</i>
+C S[+ lenis] N[+ lenis] → S[- lenis] N[- lenis] / in C₁ position
+C N[+ lenis] N[-lenis] → N[- lenis] ⁿS / in C₂ position
+C d₂ → d / in C₂ position
+S 30.1.1.1 Proto-Bantu to Sebirwa
+T <p><i>Pogostick Man</i>, from Chebanne, A. (2000), “The Sebirwa language: a synchronic and diachronic account”. <i>Pula: Botswana Journal of African Studies</i> 14(2)
+C i u VS → j w A / _V[+high +ATR]
+C S → Sʰ → Aʰ
+C V[+high +ATR] → V[+high -ATR]
+C NC → C[-voiced] / #_ (in nouns)
+C NC → N[+same POA]C / #_ (in verbs)
+C t d l → {ʈ,tʲ} {ɖ,dʲ} {ɭ,lʲ,ʎ} (The paper is a bit unclear as to which is meant, as the transcription and the textual aspects of the paper seem to disagree here)
+C p t d c ɟ k ɡ → ɸ ɹ {d,l} tʰ ∅ h {∅,ɡ}
+C ∅ → ɡ / #n_V (in verbs)
+C l → d / n_
+S 30.1.1.2 Proto-Bantu to Tswana
+T <p><i>Whimemsz</i>, from Creissels, Dennis (1999), “Remarks on the Sound Corresponences between Proto-Bantu and Tswana (S.31), with Particular Attention to Problems Involving *j (or *y), *j̬ and Sequences *NC”. <i>Bantu Historical Linguistics: Theoretical and Empirical Perspectives</i>, ed. Jean-Marie Hombert and Larry M. Hyman
+C {p,t,tʃ,k} {mp,nt,ɲtʃ,nk} {(m)b,(n)d,(ɲ)dʒ,(n)ɡ} {m,n} → s tsʰ ts ɲ / _iV
+C {tʃ,k} {ntʃ,nk,r} {ɲdʒ,nɡ} mp mb p b {d,l} m n → s tsʰ ts tʃʰ(w) tʃ(w) ʃ(w) dʒ(w) dʒ ŋw ɲ / _{ɪ,e}V
+C {p,t,tʃ,k} {mp,nt,ɲtʃ,nk} {(m)b,(n)d,(ɲ)dʒ,(n)ɡ} {m,n,ɲ} → sw tsʰw tsw ɲw / _iV
+C mp mb p b m → tʃʰ(w) tʃ(w) ʃ(w) dʒ(w) ŋw / _{ʊ,o}V
+T <p>“In these cases, the initial vowel of the sequence drops following the consonant change”; Whimemsz doesn’t specify if all V₁V₂ sequences drop the V₁
+C {tʃ,k} {ɲtʃ,nk} {ndʒ,nɡ} → s tsʰ ts / _{i,ɪ,e}
+C nk k → kʰ h / _u
+C mp nt ɲtʃ nk mp nd ɲdʒ nɡ → pʰ tʰ tɬʰ qʰ p t tɬ k
+C p t tʃ k {dʒ,ɡ} ɲ → h r tɬʰ χ ∅ n
+S 30.1.1.3 Sam
+S 30.1.1.3.1 Proto-Sam to Amu
+T <p><i>Pogostick Man</i>, from Nurse, Derek (1985), “Dentality, Areal Features, and Phonological Change in Northeastern Bantu”. In <i>Studies of African Linguistics</i> 16(3):243 – 279
+T <p><i>NB: Due to the source, only changes creating dental consonants are considered here.</i>
+C ntç tç → (n̪)t̪ʰ t̪  
+C {ndj,nz} → n̪d̪ 
+S 30.1.1.3.2 Proto-Sam to Bajuni
+T <p><i>Pogostick Man</i>, from Nurse, Derek (1985), “Dentality, Areal Features, and Phonological Change in Northeastern Bantu”. In <i>Studies of African Linguistics</i> 16(3):243 – 279
+T <p><i>NB: Due to the source, only changes creating dental consonants are considered here.</i>
+C ntç tç → (n̪)t̪ʰ t̪  
+C {ndj,nz} ɲz → n̪d̪ n̪ ð 
+S 30.1.1.3.3 Proto-Sam to Mwiini
+T <p><i>Pogostick Man</i>, from Nurse, Derek (1985), “Dentality, Areal Features, and Phonological Change in Northeastern Bantu”. In <i>Studies of African Linguistics</i> 16(3):243 – 279
+T <p><i>NB: Due to the source, only a few changes, mostly concerning creating dental consonants, are considered here.</i>
+C ntç tç → (n̪)t̪ʰ t̪  
+C ndj → n̪d̪  
+C ɲ → {ɲ,n̪}
+S 30.1.1.3.4 Proto-Sam to Siu-Pate
+T <p><i>Pogostick Man</i>, from Nurse, Derek (1985), “Dentality, Areal Features, and Phonological Change in Northeastern Bantu”. In <i>Studies of African Linguistics</i> 16(3):243 – 279
+T <p><i>NB: Due to the source, only changes creating dental consonants are considered here.</i>
+C ntç tç → (n̪)t̪ʰ t̪  
+C {ndj,nz} z → n̪d̪ ð 
+S 30.1.1.3.5 Proto-Sam to Proto-Aweera
+T <p><i>Pogostick Man</i>, from Nurse, Derek (1985), “Dentality, Areal Features, and Phonological Change in Northeastern Bantu”. In <i>Studies of African Linguistics</i> 16(3):243 – 279
+T <p><i>NB: Due to the source, only a few changes are considered here.</i>
+C nz z c → ɲd̪ ʃ 
+S 30.1.1.3.6 Proto-Sam to Lower Pokomo
+T <p><i>Pogostick Man</i>, from Nurse, Derek (1985), “Dentality, Areal Features, and Phonological Change in Northeastern Bantu”. In <i>Studies of African Linguistics</i> 16(3):243 – 279
+T <p><i>NB: Due to the source, only a change creating a dental consonant is considered here.</i>
+C l → d̪ 
+S 30.1.2 Pre-Proto-Bantu to Proto-Manenguba
+T <p><i>Pogostick Man</i>, from Hedinger, Robert (1987), <i>The Manenguba Languages (Bantu A.15, Mbo Cluster) of Cameroon</i>
+T <p><i>NB: In Hedinger’s notation, an apostrophe indicates a lenis consonant in Pre-Proto-Bantu.</i>
+T <p>*ɟ may have turned into one of {c,(n)z}?
+C ’p ’t ’d/d₂ c {’ɟ} ’k ɡ → f l ɟ s ∅ {w,∅} {k,w} / in C₁ position
+C N[+ lenis] → N[- lenis] / in C₁ position
+C p t ’t {’d,d₂} c k ’k → b d l {l,∅} ɟ ɡ ∅ / in C₂ position
+C ’m m ’n n {’ɲ,ɲ} ŋ → m {ᵐb,m} n {ⁿd,n} ɲ {ᵑɡ,ŋ} / in C₂ position
+C {u,o} {ɛ,e,i} → w j / C_a in noun roots
+C {u,o} {ɛ,e,i} → w j / C_(a) in verb roots
+C {u,o} {ɛ,e,i} → w j / C_$V in noun class prefixes
+C f → h (perhaps not in all languages?)
+S 30.2 Proto-Potou-Akanic-Bantu to Proto-Potou-Akanic
+T <p><i>Pogostick Man</i>, from Stewart, John M. (2002), “The potential of proto-Potou-Akanic-Bantu as a pilot Proto-Niger-Congo, and the reconstructions updated”. JALL 23:197 – 224
+C C → J[+nas] / #(C)V[+nas]_
+C ɰɰ̃ →l l̃ / #(C)V_
+C C → J / #(C)V_
+C ɪ(Cɪ) → e(Ci) / t_; “vowel nasalizations are retained either way on each”
+C ɟ ʄ j c ɠʷ → c ɟ ʄ t ɠ̥p
+C (N)V₁[+mid +nas](l̃) → CV[-nas]n
+C V[+nas](ʋ̃,l̃) → V[-nas](m,n) / #J[+voiced]_
+S 30.2.1 Proto-Potou-Akanic to Proto-Akanic
+T <p><i>Pogostick Man</i>, from Stewart, John M. (2002), “The potential of proto-Potou-Akanic-Bantu as a pilot Proto-Niger-Congo, and the reconstructions updated”. JALL 23:197 – 224
+C V[+high +ATR](C(V[+high -ATR])) → #(C)V[-high +ATR](CV[+high +ATR]) / #J[+dorsal -voiced]_
+C ɛ → ia / #(C)_
+C R[-voiced] R[+voiced] W → Z[-voiced] O[-voiced] F / #_
+C ɰ ɰ̃ w̃ → h h̃ h̃ʷ / #_
+C h̃ hʷ → ɕ ɕʷ
+C h → ɲı̃ / #_ã
+C h → w / #_
+C t → c / #_V[-nas]
+S 30.2.1.1 Proto-Akanic to Akan
+T <p><i>Pogostick Man</i>, from Stewart, John M. (2002), “The potential of proto-Potou-Akanic-Bantu as a pilot Proto-Niger-Congo, and the reconstructions updated”. JALL 23:197 – 224
+C l l̃ → j j̃ / #_
+C C[+dorsal] → Cʷ / _V[+round]
+C V → V[-round] / #C[+dorsal]_C[-labial]
+C jV[+nas] → jV[-nas] / #_
+C f → j / #_V[-nas]
+C f → j̃ / #_V[+nas]
+C {p,ʋ̃} c k͜p → f s p / #_
+C n → ŋ / #(C)V_
+C N → S (I’m not sure what’s going on here in the paper, but here it is presented anyway for your enjoyment)
+C V → ∅ / #(C)VC[-coronal]_
+C ʋ l → w ɹ / #(C)V_
+C V[+high] → V[+nas] / #(C)_N
+C i → ∅ / #C_a
+C ı̃ → ∅ / #_ã
+S 30.3 Volta-Congo
+S 30.3.1 Volta-Niger
+S 30.3.1.1 Gbe
+S 30.3.1.1.1 Proto-Gbe to Ajá
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C ɛ ɛ̃ → e ẽ
+C {o,ɔ} {ɛ,e} → u i / _i
+C V[+ nas - high] → [+ high] / _i
+C j{ã,ẽ} → {ɥ,ɥ̃} / _E
+C j → ɲ / _V[+ nas]
+C ʁ → j / _i
+C χ ʁ → s z / _{i,j}
+C χʷ hʷ → w p
+S 30.3.1.1.2 Proto-Ajá to Hwe
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C t d → tʃ dʒ / _{u,i}
+S 30.3.1.1.3 Proto-Gbe to Proto-Fon
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C {ts,tʰ} {dz,dʱ} → s z
+C {t,k}j {d,ɡ}j → tʃ dʒ
+C hʷ → ʁʷ
+C oi ɔi ɔ̃i {a,ɛ}i {ɛ̃,ẽ}i ei → oe ɔɛ ɔ̃ɛ̃ ɛɛ ɛ̃ɛ̃ ee
+C ãi → ɛ̃ɛ̃
+S 30.3.1.1.4 Proto-Gbe to Proto-Gen
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C χʷ → p
+C ts dz → s z
+C {t,k}j {d,ɡ}j → tʃ dʒ
+C tʰ dʱ → t d
+C hʷ → {w,ʁʷ}
+C w → ŋ
+C ɛ ɛ̃ → e ẽ
+C j → ɲ / _V[+ nas]
+S 30.3.1.1.5 Proto-Gbe to Proto-Phla-Pherá
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C {ts,tʰ} {dz,dʱ} → s z
+C hʷ → ʁʷ
+S 30.3.1.1.6 Proto-Phla-Pherá to Alada
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C t d → ʃ ʒ / _j
+C j → ∅ / {ʃ,ʒ}_
+C k ɡ → ʃ ʒ / _i
+S 30.3.1.1.7 Proto-Gbe to Proto-Vhe
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C χʷ ʁʷ → ɸ β
+C {ɛ,e} {~ɛ,ẽ} → ə ə̃
+C hʷ → w
+C w → ɣ / _{a,E}
+C w → {w,ŋ}
+C j → ɲ / _V[+ nas]
+S 30.3.1.1.8 Proto-Vhe to Adángbe
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C V → V[+ nas] / N_
+C V[+ nas] → V[- nas] / C_ ! C = N
+C ts dz → s z
+C k ɡ → tʃ dʒ / _i
+S 30.3.1.1.9 Proto-Vhe to Avéno
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C ə → e / _{i,j}
+C t d → tʃ dʒ / _{u,i}
+C k ɡ s → ts dz ʃ / _i
+C t d → ts dz / _j
+S 30.3.1.1.10 Proto-Vhe to Awalan
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C a → e / _{i,j}
+C {o,ɔ} ə → u i / _i
+C t d → tʃ dʒ / _{u,i}
+C s {k,ts} {ɡ,dz} → ʃ tʃ dʒ / _i
+C χ ʁ → ʃ {ʒ,j} / _{u,i,j}
+S 30.3.1.1.11 Proto-Vhe to Kpándo
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C ə ə̃ → ɛ ɛ̃
+C {t,k} {d,ɡ} → ts dz / _i
+C t d → tʃ dʒ / _j
+C j → ∅ / {ts,dz}_
+C V → [+ round] / w_
+S 30.3.1.1.12 Proto-Vhe to Pecı́
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C ə ə̃ → ɛ ɛ̃
+C {k,ts} {ɡ,dz} → tʃ dʒ / _i
+C V → [+ round] / w_
+S 30.3.1.1.13 Proto-Vhe to TÉ̣wun
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C ə → e / _{i,j}
+C n → ŋ / _ũ
+C k ɡ → tʃ dʒ / _i
+S 30.3.1.1.14 Proto-Vhe to Wacı́
+T <p><i>Pogostick Man</i>, from Capo, Hounkpati B.C. (1991), <i>A Comparative Phonology of Gbe</i>
+C ə → e / _{i,j}
+C {k,ts} {ɡ,dz} → tʃ dʒ / _i
+C V → [+ round] / w_

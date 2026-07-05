@@ -1,0 +1,107 @@
+S 43 Uto-Aztecan
+T <p>The Wikipedia provides the following reconstruction for the phonology of Proto-Uto-Aztecan, which here is adapted with slight modifications as to the layout:
+<
+R 	 Bilabial 	 Coronal 	 Palatal 	 Velar 	 Glottal 
+R  Nasal 	 m 	 n 	 	 ŋ 	 
+R Plosive 	 p 	 t 	 	 k kʷ 	 ʔ 
+R Fricative 	 	 s 	 	 	 
+R Affricate 	 	 ts 	 	 	 
+R Rhotic 	 	 r 	 	 	 
+R Approximant 	 	 	 j 	 w 	 
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 i 	 ɨ 	 u 
+R Mid 	 	 	 o 
+R Open 	 	 a 	 
+>
+T <p>Quoth the Wiki, “*n and *ŋ may have actually been *l and *n, respectively.” It should be noted that there exists some discrepancy between this given reconstruction and in that set up for the studies deriving the reconstructions below. Radius Solis includes *h and *l as distinct phonemes as per the source he cited.
+T <p>For the following Uto-Aztecan changes, Vᵤ, Vₛ, and Vₙ refer to normal (“unaffecting”), “suspending”, and “nasalizing” vowels, respectively. According to Radius Solis, “Reconstructed PUA had three sets of vowels; this book calls them ‘suspending’, ‘unaltering’, and ‘nasalizing’. The nasalizing vowels likely were actually nasal, but it’s uncertain; their existence was deduced only by the sound changes that revolved around them. There’s few good guesses yet about the nature of the ‘suspending’ vowels, but their existence is likewise deducible from the sound changes that have been affected by them across a majority of the UA family - more changes than from the nasalizing series, occurring in all UA branches, enough to be pretty certain that it was a reality in PUA.”
+T <p>(From Wikipedia contributors (2011), “Proto-Uto-Aztecan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Uto-Aztecan_language&amp;oldid=406159488">http://en.wikipedia.org/w/index.php?title=Proto-Uto-Aztecan_language&amp;oldid=406159488</a>&gt;; and from Radius Solis’ changes listed on KneeQuickie and in the TCL thread proper)
+S 43.1 Proto-Uto-Aztecan to Comanche
+T <p><i>Radius Solis</i>, from from Voegelin, Charles F., Florence M. Voegelin, &amp; Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. <i>International Journal of American Linguistics</i> 28: Memoir 17
+C p t ts s → v r ∅ h
+C ∅ → h / Vᵤ_k
+C s → ∅ / Vₙ_  
+C {ŋ,l} → n
+C {w,j} → ∅ / medial
+S 43.2 Proto-Uto-Aztecan to Hopi
+T <p><i>Radius Solis</i>, from from Voegelin, Charles F., Florence M. Voegelin, &amp; Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. <i>International Journal of American Linguistics</i> 28: Memoir 17
+C p → v / Vₙ_
+C k → q / _V[+low]
+C i → j / h_ ! _#
+C l h → n ∅ / medially
+C w → l / {#,V[+low]}_V[+low]
+C w → ŋʷ / ɨₙ_
+C o → ø
+S 43.3 Proto-Uto-Aztecan to Luiseño
+T <p><i>Radius Solis</i>, from from Voegelin, Charles F., Florence M. Voegelin, &amp; Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. <i>International Journal of American Linguistics</i> 28: Memoir 17
+C p → v / {Vₙ,ɨ}_ (the latter “sometimes”)
+C p → v / “other conditions not known”
+C t → l / medially
+C ts → tʃ
+C k → q / #_V[+low]
+C k → q / aₙ_
+C “[I]solated other instances of k → q occur with uncertain conditions”
+C k → x / a_
+C ʔ → ∅ / #_
+C s → ʃ 
+C l → n / medially
+C o ɨ → e o
+C V → ∅ / “in some final syllables (conditions are unknown and it varies by dialect)”
+S 43.4 Proto-Uto-Aztecan to Nahuatl
+T <p><i>Radius Solis</i>, from from Voegelin, Charles F., Florence M. Voegelin, &amp; Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. <i>International Journal of American Linguistics</i> 28: Memoir 17
+C t → tɬ / _{a,u}
+C p → ∅ / {#,Vₛ}_
+C s ts → ʃ tʃ / _i
+C {ʔ,h} → ∅
+C ŋ → n
+C m → n / _#
+C l → n / #_
+C w → ∅ / _o
+C ɨ u → e {i,e} “(all */u/ affected, but conditions for when it became /i/ or /e/ are not known)”
+T <p>“(What happened to PUA */r/ is not known. Nahuatl has no cognates that would have a reflex.)”
+S 43.5 Numic
+S 43.5.1 Mono-Kawaiisu
+S 43.5.1.1 Proto-Mono-Kawaiisu to Kawaiisu
+T <p><i>Pogostick Man</i>, from Klein, Sheldon (1959), “Comparative Mono-Kawaiisu”. <i>International Journal of American Linguistics</i> 25(4):233 – 238
+T <p>Possible development of vowel harmony
+C hkʷ hʔ (h)S Sː → w ʔ S[+ voiced] S[- voiced - long] / V_V
+C ts → z / V_V
+C hts → z / V_i
+C h → ∅ / V_tsV
+C h → ∅ / _{n,s,ʔ}
+C p → b / m_
+T <p>*nː became “an apical nasal with devoiced release”
+C jː → j
+C a → o / P_
+C uV Vː → uː Vː (not sure if this occurs before or after the previous change)
+C k → ∅ / V_wV
+S 43.5.1.2 Proto-Mono-Kawaiisu to Mono
+T <p><i>Pogostick Man</i>, from Klein, Sheldon (1959), “Comparative Mono-Kawaiisu”. <i>International Journal of American Linguistics</i> 25(4):233 – 238
+C (h)k → (h)q / _{o,a} ! ɨ_
+C kw → q / _a
+C (h)kʷ → hq(ʷ) / _{o,a}
+C m → h / _p
+C nː → h
+C ɨ → i / _h
+C uV → u(i)
+S 43.6 Proto-Uto-Aztecan to Tohono O’odham
+T <p><i>Radius Solis</i>, from from Voegelin, Charles F., Florence M. Voegelin, &amp; Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. <i>International Journal of American Linguistics</i> 28: Memoir 17
+C p → w / {#,Vₛ}_
+C t → tʃ / _V[+high]
+C ts → s / _i
+C kʷ → b
+C h → ʔ / #_
+C s ŋ → h n
+C n → ɲ / _V[+high]
+C l → ɲ / #_ “(in doubt; initial *l occurs in too few cognates to be sure. Apparently PUA initial *l was rare and is of questionable certainty whether it existed at all.)”
+C l → ɭ
+C ɭ → ɖ / _a
+C w → ɡ
+C j → dʒ / _V[+high]
+C j → d / _V[+low]
+C V → ∅ / “when in the first syllable of a bisyllabic morpheme, if after a morpheme boundary in the word (all other first-syllable vowels have non-zero reflexes)”
+C i → ∅ / ts_#
+C l → i / {p,m,k(ʷ),w}_# “in all dialects, and varies by dialect after other consonants”
+T <p>“What happened to PUA */r/ in O’odham is difficult to say. There are only two known cognates, each showing a different reflex: /ɭ/ and /ɖ/”

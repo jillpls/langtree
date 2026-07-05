@@ -1,0 +1,193 @@
+S 21 Lakes Plain
+T <p>Clouse (1993) reconstructs the following phonological inventory for Proto-Lakes Plain:
+<
+R 	 Bilabial 	 Alveolar 	 Velar
+R  Stop 	 p b 	 t d 	 k
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i 	 	 u
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>Additionally, *ɾ is of uncertain reconstruction and is most likely an allophone of *d.
+T <p>For the following sound changes, a circumflexed vowel refers to an “extra-high” or “fricativized” vowel. There are a few cases where I may have either missed, misread, or put in an extraneous sound change to extra-high vowels; many of these were due to my perception of changes involving extra-high vowels being listed without a change creating them.
+T <p>(From Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17)
+S 21.1 Proto-Lakes Plain to Proto-Far West
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C ɾ → ∅
+C ku → ∅ / #_
+C d → ɾ / V_V
+C ∅ → echo vowel / C_CV
+C CV → ∅ / _# (possibly only when CV_#, possibly sporadic)
+C e o → ɛ ɔ (?)
+S 21.1.1 Proto-Far West to Awera
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C k → ɣ / V_V
+C b → β~m / #_V[-high]
+C b d ɡ → β~w ɾ~∅ ɣ / V_V
+C ti → s / #_V
+C t d → t~ɾ~n n / #_
+C iiɛ Vdiɛ → ijɛ βe
+S 21.1.2 Proto-Far West to Saponi
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p d → p~f n / #_
+C ti → s / #_V
+C b → β~m / #_V[+ low]
+C p b d k → p~f w ɾ ɡ~ɣ / V_V
+C iiɛ Vdiɛ → dzɛ ɾɛ
+S 21.1.3 Proto-Far West to Rasawa
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p b d k → ɸ β ɾ x~k / V_V
+C ti → s / #_V
+C b → β~m / #_V[+ low]
+C iiɛ Vdiɛ → ijɛ βie
+S 21.2 Proto-Lakes Plain to Proto-Tariku
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p d → ɸ ɾ / V_V
+S 21.2.1 Proto-Tariku to Proto-Central Tariku
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C ∅ → echo vowel / C_CV
+C ku → b
+C p k → ɸ ∅~k
+C ti → s~ti / _V
+C d → ɾ~d / V_V
+C iC uC → î û / _{C,#}
+C a → e (?)
+C e o → ɛ ɔ
+S 21.2.1.1 Proto-Central Tariku to Edopi
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C C → ∅ / _#
+C ɸ → h
+C b k → m~b ∅ / #_
+C d → d~n~l / #_a
+C d → dz / _i
+C s → s~t
+C ∅ → dz / _î
+C ɛ → e
+S 21.2.1.2 Proto-Central Tariku to Iau
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C CV → ∅ / _#
+C ɸ → ɸ~h
+C b k → m~b ∅ / #_
+C d → d~l~n / #_a
+C ɾ → ∅ / V_V
+T <p>“Some vowel coalescence takes place following the above; the author notes that the vowels often take on the tonal characteristics of the absorbed vowel”
+C au → ɔ
+S 21.2.2 Proto-Tariku to Proto-East Tariku
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C ti → s~ti / _V
+C ɾ → ɾ~∅ / V_V
+C a → e (?)
+C e → ɛ
+S 21.2.2.1 Proto-East Tariku to Biritai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → h~ɸ
+C C → ∅ / _#
+C V → ∅ / di_
+C iC uC → î û / _{C,#}
+C ∅ → dz / î_V
+C ku → b
+C k → ∅ / _V̂
+S 21.2.2.2 Proto-East Tariku to Doutai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → p~ɸ
+C C → ∅ / _#
+C di → dz / _V
+C iC uC → î û / _{C,#}
+C V → dz / _V̂
+C ɾ → ∅ / ! _C
+S 21.2.2.3 Proto-East Tariku to Eritai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → p~h
+C b C → ∅ d / _#
+C diV → dz
+C iC uC → î û / _{C,#}
+C ∅ → dz → î_V
+C iC → iC~i / _{C,#} (not sure how this plays in with the change mentioned earlier about extra-high vowels; I must have misread something)
+S 21.2.2.4 Proto-East Tariku to Kai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ
+C C → ∅ / _#
+C V → ∅ / di_
+C iC uC → î û / _{C,#}
+C ∅ → dz / î_V
+S 21.2.2.5 Proto-East Tariku to Obokuitai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b C → b̚ ɡ̚ / _#
+C V → ∅ / di_
+C iC uC → î û / _{C,#}
+C ∅ → dz / îV
+S 21.2.2.6 Proto-East Tariku to Sikaritai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → p~h
+C b C → b~∅ {d,ɡ} / _#
+C diV → dz
+C iC uC → î û / _{C,#}
+C ∅ → dz / î_V
+C ik → ɡ / {s,k,p}_ ?
+S 21.2.2.7 Proto-East Tariku to Waritai
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p d → p~ɸs d~t
+C V → ∅ / di_
+C C → ∅ / _#
+C iC uC → î û / _{C,#}
+C ɾ → ∅ / ! C_
+C k → ∅ / _V̂
+C ∅ → dz / î_V
+C ik → ɡ / {s,p}_ ?
+S 21.2.3 Proto-Tariku to Proto-West Tariku
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ
+C ɾ → ɾ~∅ / V_V
+C k → k~∅
+C iC uC → î û / _{C,#}
+S 21.2.3.1 Proto-West Tariku to Deirate
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~l~∅ k~x~ɡ~ɣ / V_V
+C b → m / #_a
+C b → b~ᵐb
+C ti di → s dz / _V
+S 21.2.3.2 Proto-West Tariku to Faia
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~∅ k~x~ɡ~ɣ / V_V
+C b d → m n / #_a
+C ti → s / _V
+S 21.2.3.3 Proto-West Tariku to Fayu
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~∅ k~x~ɡ~ɣ / V_V
+C b d → m n / #_a
+C b d → b~ᵐb d~ⁿd
+C ti di → s dz / _V
+S 21.2.3.4 Proto-West Tariku to Kirikiri
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~l~∅ k~x~ɡ~ɣ / V_V
+C b d → m n / #_a
+C b d → b~ᵐb d~ⁿd
+C ti → s / _V
+S 21.2.3.5 Proto-West Tariku to Sehudate
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~∅ k~x~ɡ~ɣ / V_V
+C b → m / #_a
+C b → b~ᵐb
+C ti di → s dz / _V
+S 21.2.3.6 Proto-West Tariku to Tause
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~∅ k~x~ɡ~ɣ / V_V
+C b → m / #_a
+C b d → b~ᵐb d~ⁿd
+C ti di → s j / _V
+S 21.2.3.7 Proto-West Tariku to Weirate
+T <p><i>Pogostick Man</i>, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. <i>IRIAN: Bulletin of Irian Jaya</i> XXI:1 – 17
+C p → ɸ~h
+C b d k → b~β ɾ~l~∅ k~x~ɡ~ɣ / V_V
+C b d → m n / #_a
+C b d → b~ᵐb d~ⁿd
+C ti di → s dz / _V

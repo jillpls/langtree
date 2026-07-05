@@ -1,0 +1,129 @@
+S 20 Khoisan
+T <p>For the following section, all clicks change regardless of secondary articulation or associated articulations with the exception of when such is specifically noted.
+S 20.1 Khoe
+S 20.1.1 Proto-Khoe to Ç̬Ana
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → ǂ̃n
+C ! → !~k
+C !x → x
+C !̬ → ɡ
+C !̃(n) → ŋ
+C ts → {ts~tsʰ,ts,s}
+C h → j / _E
+S 20.1.2 Proto-Khoe to ÇAni
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → ǂ̃n
+C ! !̬ !̃ → !~k !̬~ɡ !̃(n)~ŋɡ
+C !x → !x~x
+C ts → {ts,s}
+C h → j~ʔ / _E
+C h → h~ʔ
+S 20.1.3 Proto-Khoe to Buga
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → ǂ̃
+C ! !ˀ !̬ !̃ → k ∅ ɡ ŋɡ
+C !x → x
+C !̃n → ŋɡj~!̃
+C ts → {ts~tsʰ,ts,s}
+C h → j
+S 20.1.4 Proto-Khoe to Kxoe
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C !̃(n) → ǂ̃
+C ! !ˀ ! !̃ → k ∅ ɡ ŋɡ
+C !x !̃n → x ŋɡj~!̃
+C ts dz → {ç,tç} dʒ
+C kʰ → kx
+C h → j
+S 20.1.5 Proto-Khoe to Nama
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C k → ɡ
+C {ǀˀ,ǀxʼ} → ǀ
+C ǀ̃(n) → {ǂ̃,ǂ}
+C ! !ˀ !̃n → !ɡ ~ !̃ 
+C ǂ {ǂ̃n,ǂˀ,ǂxʼ} → ǂɡ ǂ
+C {ǁˀ,ǁxʼ} → ǁ
+C ts dz kxʼ → {ts,s} d ∅
+S 20.1.6 Proto-Khoe to Naro
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → ǂ̃
+C ts dz → {ts~tsʰ,ts,s} dz~ts
+C kʰ → {kx,k}
+S 20.1.7 Proto-Khoe to !Ora
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → ǂ̃
+C ! !̃n → ! !̃
+C ǂ̃n → ǂ
+C ǁˀ → {ǁˀ,ǁ}
+C ts → {ts,s}
+S 20.1.8 Proto-Khoe to Teti
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → j
+C ! !ˀ !̬ !̃(n) !x → k ∅ ɡ ŋ x
+C ǂ ǂ̃n ǂˀ → c ɲ ʔj
+C ǁˀ ǁxʼ → {ǁˀ,∅} ǁˀ
+C ts dz kxʼ → {ts~tsʰ,ts,s} z kʼ
+C h → j~ʔj / _E
+C h → h~ʔj
+S 20.1.9 Proto-Khoe to TsÊixa
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) ǀxʼ → j ǀˀ
+C ! !ˀ !̬ !̃(n) !x → k ∅ ɡ ŋɡ x
+C ǂ̃n ǂxʼ → ɲ ǂˀ
+C ǁxʼ → ǁˀ
+C ts dz kxʼ → {ts~tsʰ,ts,s} z kʼ
+C h → j~ʔj / _E
+C h → h~j
+S 20.1.10 Proto-Khoe to Ç̬Ui
+T <p><i>Pogostick Man</i>, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In <i>Botswana Notes and Records</i> 16:19 – 35.
+C ǀ̃(n) → ǂ̃n
+C !̃ !x → !̃(n) !x~x
+C ts → {ts~tsɦ,s}
+C h → j / _E
+C h → ɦ
+S 20.2 Kx’a
+S 20.2.1 Proto-Kx’a to ÇHoan
+T <p><i>Pogostick Man</i>, from Heine, Bernd and Henry Honken (2010), “The Kx’a family: A New Khoisan Genealogy”
+T <p>“Something about word-initial glottal stops”
+C ∅ → a / o_m
+C a → ∅ / _e (sporadic)
+C o → ∅ / u_
+C u → ∅ / o_
+C iaɔ → iu
+C o → ∅ / a(C)_
+C Vn ŋ → V[+nas] ∅ / _#
+C t d s → {c,tʃ} ɟ ʃ
+C !! → ǁ
+C ⁿQʰ Q͡ɢ → Qʰ Q
+S 20.2.2 Proto-Kx’a to Northwestern !Xun
+T <p><i>Pogostick Man</i>, from Heine, Bernd and Henry Honken (2010), “The Kx’a family: A New Khoisan Genealogy”
+C a → ∅ / #_m
+C ui → o (?)
+C i → ∅ / V_
+C a → ∅ / _e (sporadic)
+C u → ∅ / _o
+C o → ∅ / _u
+C o → a / _Ca
+C a → ∅ / _(C)o
+T <p>“Some weird stuff with vowel pharyngealization/glottalization; some of the pharyngealized proto-vowels stayed that way, others glottalized”
+C ʕ → ʔ / _m
+C n → ∅ / _#
+C ts(ʼ) s → tʃ(ʼ) ʃ
+C !! ʘ → ǁ ǀ
+C ǂ → !! (dialectal)
+S 20.2.3 Proto-Kx’a to Southeastern !Xun
+T <p><i>Pogostick Man</i>, from Heine, Bernd and Henry Honken (2010), “The Kx’a family: A New Khoisan Genealogy”
+C a → ∅ / #_m
+C ui → o (?)
+C i → ∅ / V_
+C ɛ ɔ → i u
+C u → ∅ / _o
+C o → ∅ / _u
+C o → a / _Ca
+C a → ∅ / _(C)o
+T <p>“Some weird stuff with vowel pharyngealization/glottalization; some of the pharyngealized proto-vowels stayed that way, others glottalized”
+C ʕm → {b,ɓ}
+C n → ∅ / _#
+C ts(ʼ) s → tʃ(ʼ) ʃ
+C !! ʘ → ǁ ǀ
+C ʔ → ∅ / _nQ
+C ⁿQʰ {ǀʰ͜q,ǀʰ͜ɢ} Q͡q → ⁿQ(ʰ) ⁿǀʰ Q[+voiced]

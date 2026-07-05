@@ -1,0 +1,3196 @@
+S 17 Indo-European
+T <p>Wikipedia gives the following phonological reconstruction for Proto-Indo-European, reproduced here with some slight adjustments for presentation’s sake:
+<
+R 	 Labial 	 Coronal 	 Palatovelar 	 Plain Velar 	 Labiovelar 	 Laryngeal 
+R  Nasal 	 m 	 n 	 	 	 	 
+R Plosive 	 p b bʱ 	 t d dʱ 	 ḱ ɡ́ ɡ́ʱ 	 k ɡ ɡʱ 	 kʷ ɡʷ ɡʷʱ 	 
+R Fricative 	 	 s 	 	 	 	 h₁ h₂ h₃ 
+R Approximant 	 	 ɹ 	 j 	 	 w 	 
+R Lat. Approx. 	 	 l 	 	 	 	 
+R  
+>
+T <p>There is some debate as to whether the voiced and voiced aspirate stops were actually glottalized and plain voiced, respectively; the status of the palatovelars, plain velars, and labiovelars as possible plain velar, uvular, and labialized uvular consonants, or as to whether the labiovelars existed at all, are also subjects of much contention.
+<
+R 	 Front 	 Central 	 Back 
+R  Mid 	 e eː 	 	 o oː 
+R Back 	 	 (a) (aː) 	 
+R  
+>
+T <p>It is noted in the source that the nasals, approximants, and potentially laryngeals could also act as vowels; such allophones of /j w/ would then be [i u]. There is some debate over the presence of /a aː/ in the language, although the Wikipedia does mention that if Stang’s law holds, /aː/ at least must have been phonemic.
+T <p>The accentual system was apparently a sort of free pitch accent, heavily related to ablaut and the vestiges of which may be best seen in Vedic Sanskrit, Ancient Greek, and Lithuanian and some West South Slavic tongues.
+T <p>(From Wikipedia contributors (2011), “Pitch accent”. <i>Wikipedia, The Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Pitch_accent&amp;oldid=451210103">http://en.wikipedia.org/w/index.php?title=Pitch_accent&amp;oldid=451210103</a>&gt;; and Wikipedia contributors (2011), “Proto-Indo-European language”. <i>Wikipedia, The Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Indo-European_language&amp;oldid=455124616">http://en.wikipedia.org/w/index.php?title=Proto-Indo-European_language&amp;oldid=455124616</a>&gt;)
+S 17.1 Albanian
+S 17.1.1 Proto-Indo-European to Gheg Albanian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Albanian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Albanian_language&amp;oldid=582390175">http://en.wikipedia.org/w/index.php?title=Albanian_language&amp;oldid=582390175</a>&gt;
+C d dʱ → ð / V_V
+C d dʱ → ð / r_
+C ḱ → s / _{u̯,u,i̯,i}
+C ḱ → k / _R
+C ḱ → {ts,tʃ} (“[a]rchaic relic”)
+C ḱ → θ
+C kʷ → s / _”E? 
+C kʷ → c / _B?
+C kʷ → k / else?
+C ɡ́(ʱ) → d / %_C[+sibilant]
+C ɡʷ(ʱ) → {ɡ,z} 
+C bʱ dʱ ɡ́(ʱ) → b d dh
+C s → ɟ / #_
+C s → ʃ / V{i̯,u̯,r,k}_V
+C sd → θ / medial
+C sḱ → h / medial
+C sp → f / medial
+C st → ʃt / medial
+C s → θ / sometimes, involving “[d]issimilation with following vowel”
+C s → h / V_V
+C i̯ → ɟ / {a,e,i}_
+C i̯ → j / _B
+C i̯ → ∅ / E_
+C i̯ → h / V_
+C u̯ → v
+C Vn → V[+nasal] / _C?
+C n → ɲ (sometimes?)
+C l r → l(ː) r(ː)
+C {m̩,n̩} l̩ r̩ → e uj {ri,ir}
+T <p>Loss of laryngeals, with the possible exception of h₄, if it existed; h₃ and h₄ seem to have possibly fronted a following back vowel
+C eː iː oː uː → o i e {y,i}
+C a e i o → {a,e} (j)e {e,i} a
+T <p>Gheg seems to have maintained or innovated vowel length whereas Tosk has not
+C ə → ∅ / _#
+C c ɟ → tʃ dʒ (for most speakers)
+S 17.1.2 Proto-Indo-European to Tosk Albanian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Albanian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Albanian_language&amp;oldid=582390175">http://en.wikipedia.org/w/index.php?title=Albanian_language&amp;oldid=582390175</a>&gt;
+C d dʱ → ð / V_V
+C d dʱ → ð / r_
+C ḱ → s / _{u̯,u,i̯,i}
+C ḱ → k / _R
+C ḱ → {ts,tʃ} (“[a]rchaic relic”)
+C ḱ → θ
+C kʷ → s / _”E? 
+C kʷ → c / _B?
+C kʷ → k / else?
+C ɡ́(ʱ) → d / %_C[+sibilant]
+C ɡʷ(ʱ) → {ɡ,z} 
+C bʱ dʱ ɡ́(ʱ) → b d dh
+C s → ɟ / #_
+C s → ʃ / V{i̯,u̯,r,k}_V
+C sd → θ / medial
+C sḱ → h / medial
+C sp → f / medial
+C st → ʃt / medial
+C s → θ / sometimes, involving “[d]issimilation with following vowel”
+C s → h / V_V
+C i̯ → ɟ / {a,e,i}_
+C i̯ → j / _B
+C i̯ → ∅ / E_
+C i̯ → h / V_
+C u̯ → v
+C n → ∅ / V_C?
+C n → ɲ (sometimes?)
+C n → ɾ
+C l r → {l,ɫ} {ɾ,r}
+C {m̩,n̩} l̩ r̩ → e uj {ri,ir}
+T <p>Loss of laryngeals, with the possible exception of h₄, if it existed; h₃ and h₄ seem to have possibly fronted a following back vowel
+C eː iː oː uː → o i e {y,i}
+C a e i o → {a,e} (j)e {e,i} a
+C c ɟ → tʃ dʒ (much less widespread than in Gheg)
+S 17.2 Proto-Indo-European to Common Anatolian
+T <p><i>Alces</i>, from <a href="http://www.unc.edu/~melchert/anathistphon.pdf">http://www.unc.edu/~melchert/anathistphon.pdf</a> <i>(link is dead)</i>
+C eh₂ → æː / “tautosyllabic”
+C ei eu → ɛː uː
+C Dʱ → D
+C H → R / VR_V
+C h₁ → ∅
+C h₃ → ∅ / “medially”
+C T h₂ → D h₃ / _#
+C T h₂ → D h₃ / V[-stress]_V[-stress]
+C T h₂ → D h₃ / ”Vː
+C T h₂ → D h₃ / ”W
+C t → z / j “(allophonic)”
+C r → ∅ / #_ (unclear)
+C j → ∅ / #_e (not widely attested)
+C {{h₁,h₃}s,s{h₁,h₃}} → sː (contested)
+S 17.2.1 Common Anatolian to Hittite
+T <p><i>Alces</i>, from <a href="http://www.unc.edu/~melchert/anathistphon.pdf">http://www.unc.edu/~melchert/anathistphon.pdf</a> <i>(link is dead)</i>
+C D T → T T[+lenis] / #_
+C T D → T[+fortis] T[+lenis]
+C h₂ h₃ → hh h
+C Ḱ → K
+C V → Vː / in ”U[+open]
+C e o → eː oː / in ”U[+stress]
+C o(ː) æː → a(ː) eː
+C e → i / _{m,ŋ} when posttonic in U[+closed] or when pretonic
+C e → a / _n in U[+open +posttonic]
+C e → a / _{r,l} (sporadic)
+C t → ts / _i ! s_
+C d → s / #_{i,j}
+C w → m / _u
+C w → m / u_
+C j → ∅ / V_V
+C aj aw → ɛː uː / !_{s,n,r,l}
+S 17.2.2 Common Anatolian to Luwian
+T <p><i>Alces</i>, from <a href="http://www.unc.edu/~melchert/anathistphon.pdf">http://www.unc.edu/~melchert/anathistphon.pdf</a> <i>(link is dead)</i>
+C D T → T T[+lenis] / #_
+C T D → T[+fortis] T[+lenis]
+C h₂ h₃ → hh h
+C ḱː → z
+C kʷ → w
+C {ḱ,k} → j / _e(ː)
+C {ḱ,k} → ∅ / _i(ː)
+C k → ∅ / V_V
+C k → ∅ / _N
+C ɡ → dʒ (sporadic)
+C e → i / j_
+C e → a
+C V → Vː / in ”U[+open]
+C V → Vː / in #”U
+C o(ː) → a(ː)
+C {d,l} → r “in Hieroglyphic Luwian, occasionally”
+C j → ∅ / z_
+C hh h → h ∅ / ”Vː_u
+C hh h → h ∅ / u_”Vː
+C h → ∅ / _w ! at word boundaries
+C hh → ∅ / _{w,m,n,r,l} “medially, and sporadically”
+C D R → Dː Rː / ”e_ in U[+open]
+C {ɛ,e}ː æː → iː aː
+S 17.2.3 Common Anatolian to Lycian
+T <p><i>Alces</i>, from <a href="http://www.unc.edu/~melchert/anathistphon.pdf">http://www.unc.edu/~melchert/anathistphon.pdf</a> <i>(link is dead)</i>
+C D → T / #_
+C D → F[+voice]
+C N{F[+voice],T} → nD
+C d → k / _w
+C kʷ → t / _E
+C kʷ → k / _E, in Milyan
+C {ɡ́,ɡ} → j / _e(ː)
+C {ɡ́,ɡ} → ∅ / _i(ː)
+C ɡ → ∅ / V_V
+C j → ∅ / ts_
+C s → z / _{R,j,w} “(in Milyan, this happened after the change of ḱ to s)”
+C s → h
+C ḱ → s 
+C h₃ → ɡ / _B
+C h₂ → k / E_E (probably a palatal stop)
+C h₂ → q / _E (possibly plain velar stop)
+C h₂ → x / else (possibly a uvular stop)
+C w → b / C_
+C ɡ → dʒ (sporadic)
+C e → i / j_
+C {ɛ,e}ː o æː → iː e aː
+C Vː → V[-long]
+C e → a / _U[+u,a]
+C a → e / _U[+e,i]
+T <p>“[P]lus lots of syncope which he doesn’t elaborate on”
+S 17.2.4 Common Anatolian to Lydian
+T <p><i>Alces</i>, from <a href="http://www.unc.edu/~melchert/anathistphon.pdf">http://www.unc.edu/~melchert/anathistphon.pdf</a> <i>(link is dead)</i>
+C d → tʃ / _{i,u}
+C d → t / {#,N}_
+C p d D → f ð T
+C T → D / N_
+C Ḱ → K
+C Kʷ → K / _V[+round]
+C ʃ → s
+C s → ʃ / _{i,e}
+C s → ʃ / i_
+C {h₂,h₃} → ∅
+C {m,n} → ʋ / _# “(that’s a Greek nu, I’m not sure what it’s supposed to represent)”
+C l → ʎ / _{i,j}
+C w (→ v?) → f / s_
+C j → ∅ / C_
+C j u → ð w / #_
+C j → ð / V_V
+C e → i / j_
+C {e,a,o} → ē / _N in ”U[+closed]
+C {e,a,o} → ā / _N in ”U[+open]
+C {e,o} → a / in U[-stress]
+C n → ∅ / _P “(leaves nasalization on the previous vowel)”
+C o(ː) eː æː → a(ː) iː aː
+C Vː → V[-long]
+T <p>“[P]lus lots of syncope which he doesn’t elaborate on”
+S 17.2.5 Common Anatolian to Palaic
+T <p><i>Alces</i>, from <a href="http://www.unc.edu/~melchert/anathistphon.pdf">http://www.unc.edu/~melchert/anathistphon.pdf</a> <i>(link is dead)</i>
+C D T → T T[+lenis] / #_
+C T D → T[+fortis] T[+lenis]
+C h₂ h₃ → hh h
+C Ḱ → K
+C V → Vː / ”U[+open]
+C e → i / pretonic
+C e → a / posttonic in U[+open]
+C o(ː) → a(ː)
+C a e → aː eː / in ”U[+closed]
+C æː → eː
+C ɡʷ → hʷ / medially
+C hhy → “something like /ʒ/”
+C h → ∅ / ”Vː_u
+C h → ∅ / u_”Vː
+C w → j / “in *díwots &gt; Tiyaz ‘sun-god’; conditioning unknown”
+C ɛː → iː
+S 17.3 Armenian
+S 17.3.1 Proto-Indo-European to Artsakh Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C p t → h tʰ / #_ (?)
+C t → tʰ / {aw,ow}_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C bʱ dʱ ɡ́ʱ ɡʷʱ → p t j k / #_
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.3.2 Proto-Indo-European to Erevan Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C p t → h tʰ / #_ (?)
+C t → tʰ / {aw,ow}_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C ɡʷʱ → ɡʱ / #_
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.3.3 Proto-Indo-European to Istanbul Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C t → tʰ / {aw,ow}_ ! #_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C ɡʷʱ → dʒ / #_{e,i}
+C bʱ ɡ́ʱ ɡ(ʷ)ʱ → b j k / #_
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.3.4 Proto-Indo-European to Kharpert Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C p t → h tʰ / #_ (?)
+C t → tʰ / {aw,ow}_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C bʱ dʱ ɡ́ʱ ɡ(ʷ)ʱ → p t j k / #_
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.3.5 Proto-Indo-European to Sebastia Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C p t → h tʰ / #_ (?)
+C t → tʰ / {aw,ow}_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ / ! _#
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.3.6 Proto-Indo-European to Southeast Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C p t → h tʰ / #_ (?)
+C t → tʰ / {aw,ow}_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C ɡʷʱ → dʒ / #_{e,i}
+C bʱ ɡ́ʱ ɡʷʱ → b j ɡ / #_
+C bʱ dʱ ɡ́ʱ ɡʱ ɡ(ʷ)ʱ → p t j k / #_ 
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.3.7 Proto-Indo-European to Southwest Armenian
+T <p><i>Mecislau &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2013), “Armenian Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933">http://en.wikipedia.org/w/index.php?title=Armenian_language&amp;oldid=582063933</a>&gt;
+T <p><i>NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.</i>
+C {e,i}ː {u,o}ː → i u
+C {e,o}j ɛw → ɛj ow
+C {e,o} → a (rare)
+C aː → a
+C e → ɛ
+C ɛ o → i u / _N
+C ej ia → e ɛa
+C {i,u} → ə / in some unstressed syllables
+C e oj ɛa → i u ɛ / when unstressed
+C p t → h tʰ / #_ (?)
+C t → tʰ / {aw,ow}_
+C kʷ → tʃʰ / _{e,i}
+C t k(ʷ) → d ɡ / {N,L}_
+C p ḱ k(ʷ) → {w,v} s kʰ
+C ɡ́ → ts (?)
+C b d ɡ(ʷ) → p t k
+C ɡʷʱ → dʒ / #_{e,i}
+C bʱ ɡ́ʱ ɡʷʱ → b j ɡ / #_
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+C j → w / _o
+C j → ?
+C {sk,ks} kj → tsʰ tʃʰ (?)
+C {sr,rs} → rː
+C r → rː / _N
+C l → ɫ / {C,lV}_
+C l → ɫ / V_V
+C Ns sN → s N
+C N → w / S_S
+C VN → V[+nasal] → V → (?) / _#, in polysyllables
+C N → n / _#, in monosyllables
+C N̩ → n / _#
+C m̩ n̩ r̩ l̩ → am an ar aɫ 
+C V → (?) / _(C)#
+S 17.4 Avestan
+S 17.4.1 Proto-Indo-European to Avestan
+T <p><i>Pogostick Man, Alex Fink, and Tropylium</i>, the former two citing Wikipedia contributors (2013), “Proto-Indo-Iranian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Indo-Iranian_language&amp;oldid=543625693">https://en.wikipedia.org/w/index.php?title=Proto-Indo-Iranian_language&amp;oldid=543625693</a>&gt;; and Alex Fink citing <a href="https://en.wikipedia.org/wiki/Avestan_phonology">https://en.wikipedia.org/wiki/Avestan_phonology</a>
+T <p><i>NB: Tropylium wishes to note that his sound changes are subject to change.</i>
+C bʱ dʱ ɡ́ʱ → b d z
+C ḱ ɡ́ → s z
+C k(ʷ) ɡ(ʷ)(ʱ) → tʃ dʒ / _E
+C k kʷ ɡ(ʷ)(ʱ) → x k ɡ / else
+C rt → š (Alex Fink says that the realization of /š/ “is unclear”)
+C s → {s,h}
+C u̯ → v
+C l → r
+C {n̩,m̩} → a
+C {l̩,r̩} → ər(ə(r))
+C e eː → a aː
+C o oː → {a,aː} aː
+C h(j) → ŋh / a_a
+C hw → ŋʷh / a_a
+C h → ŋ / a_ra
+C hₓ → ∅
+S 17.5 Proto-Indo-European to Proto-Celtic
+T <p><i>dhokarena56</i>, from Matasović (2009), <i>Etymological Dictionary of Proto-Celtic</i> (ed. Lubotsky).
+T <p>“PIE Dialectal”
+C — h₁e h₂e h₃e → e a o
+C — eh₁ eh₂ eh₃ → eː aː oː
+C — H → a / C_C ! #_
+C — SS → sː
+C — ∅ → a / CR_HC
+C — H → ∅ / V_C when pretonic
+C — H → a / #R_C
+C — Ḱ → K
+T <p>Early Proto-Celtic
+C — ɡʷ → b
+C — h → ∅ / C_
+C — ∅ → i / C{l,r}S
+C — e → a / _Ra (short a only), though “[t]he e was often restored by analogy”
+C — ∅ → a / C_RC
+C — H → ∅ / “if not in a syllabic position”
+C — p…kʷ → kʷ…kʷ
+C — eː → iː
+C — oː → uː / in U#
+C — Vː → V[-long] / _RC
+C — C₁C₂ → xC₂ / if C₂ was a plosive or s
+C — p → b / _{r,l}
+T <p>Late Proto-Celtic
+C — p → w / B_N
+C — p → f 
+C — oː ej → aː eː
+C — e → o / _w
+C — u → o / _wO
+S 17.5.1 Proto-Indo-European to Old Irish
+T <p><i>dhokarena56</i>
+T <p>“Laryngeal rules (the ones common to all branches except Anatolian)”
+C Kʷ → K
+C “The PIE rules for the voicing of s → z, as in [nizdos] for *nisdos, are assumed to apply”
+C Cʱ → C
+C eː → iː / ! _{i,u}
+T <p>Obstruent clusters assimilate in voicing to that of the final obstruent
+C tː → sː
+C p → f / {V,#}_
+C f → x / _O
+C f → ∅ / else
+C r̩ l̩ → {ri,ra} {li,la} / _{S,R} (which vowel crops up is unpredictable)
+C r̩ l̩ → {ra,ar} {la,al} / _{s,CC,V,#} (the results are unpredictable)
+C m̩ n̩ → am an / _{s,({m,j,w)V}
+C m̩ n̩ → em en / else
+T <p>Stress change:
+T <br>— Pronouns, articles, and conjunctions become unstressed.
+T <br>— First syllables stress in all verbal imperatives.
+T <br>— First syllables stress in all other parts of speech except preverbs and the exceptions noted above.
+T <br>— Second syllables receive stress otherwise.
+T <br>— “This, unlike the preceding rules, remained a morphologically conditioned rule in Old Irish.”
+C ɡʷ → b / #_V ! _u(ː)
+C ɡʷ → b / #_N
+C ɡʷ → b / C_V
+C ɡʷ → ɡ
+C p t k kʷ b d ɡ m n l r s → f θ x xʷ v ð ɣ M N L R h / V(#)_{R,V} (“We don’t know the exact values of lenited /m n l r/. We can guess that lenited m became a nasalized labial continuant of some sort, but beyond that, we don’t know.”)
+C k → x / V_t
+C m → n / V_#; “[i]t is thought that the vowel needs to be unstressed, but this is not certain”
+C Vː → V / _N#; “[i]t is thought that the long vowel probably needed to be unstressed- again, this is uncertain”
+C p t k kʷ b d ɡ ∅ → b d ɡ ɡʷ mb nd ŋɡ n / n#_”V
+C oː → uː / _(C…)#
+C oːi → uː / _#
+C oː → aː / else
+C Vː → V[-long] / _H (includes diphthongs)
+T <p>“The following three rules only apply if the vowel is unstressed”:
+C — e → i / _(C…)#
+C — o → a / _{(C…),u}#
+C — {ai,oi} → iː / _#
+T <p>“The following two rules apply if the vowel in question is stressed or follows the stressed syllable”; consonant clusters cannot be /nt nd/:
+C — i u → e o / _C(…C){a(ː),e(ː),o(ː)}
+C — e o → i u / _C(…C){H,j}
+C C → Cʲ / _{F,j}
+C C → Cʷ / _{B,w}
+C Kʷ → K
+T <p>For the following: “The book says nothing about length in the input vowels, but I think they could be either short or long from the examples given.”
+C — n → ∅ / {i,o,u}_{p,t,k,s}
+C — {a,e}n → eː / _{p t k s}
+C w → f / #_
+C w → ∅ / {#,C}C_
+C w → ∅ / {θ,x}_
+C w → ∅ / V_{V,#}
+C w → v / else
+T <p>“The following changes. . .are, quoth the book, ‘somewhat approximative’”:
+C — {p,t} → ∅ / #s_r
+C — {p,t} → ∅ / #s_ “(although it says that occasionally st &gt; t / #_)”
+C — s → ∅ / [anything]{l,r}_O
+C — hn hm → nː mː / [anything]_ (“[t]his change is a bit speculative”)
+T <p>— “[A] sequence of two plosives becomes a geminate of the second one”
+C — st zd → sː dː / [anything]_
+C — {l,h}l {l,h}r l{p,s,n} r{p,s} ln → lː rː lː rː (lː?) / [anything]_
+C — Cː → C[-long]
+C V → ∅ / C_# when unstressed ! C = j
+C C(…C) → ∅ / _# ! /l r/ and clusters containing them; “[t]his remained a phonologically conditioned rule in OIr”
+C {au,eu,ou} → oː
+C ei → eː
+C oː → ua / _[anything], when stressed
+C eː → ia / _{#,Cʲ} when stressed; “ai and oi remain, but are written as &lt;ae ai oe oi&gt; seemingly randomly”
+C j → ∅
+T <p>The second and third rule below “may well have been for the most part optional”; every one of the three “only applies to unstressed vowels” and “remained as a phonologically conditioned rule”:
+C — Vː → V[-long]
+C — a → e / _#
+C — {e,o} → a / _[anything]
+C V → Vː / _#, when stressed; “[t]his remained as a phonologically conditioned rule in OIr”
+C VOR → VːR; “this is a tad unclear, because in some instances it didn’t seem to apply”
+C V → ∅ / #UU(_)U(U(_)U) / unstressed; this “remained as a phonologically conditioned rule in OIr”; “[t]hat’s a little unclear, so let me try and enumerate: in words of more than three syllables, every other vowel (only the even ones) dropped, if it’s unstressed. In some words, syncope didn’t apply because it would create an unwieldy consonant cluster: so PIE *komaktyom → OIr cumachte, not *cumchte”
+S 17.5.2 Proto-Celtic to Middle Welsh
+T <p><i>Dewrad &amp; Pogostick Man</i>, the latter citing Willis (David), “Old and Middle Welsh”
+C kʷ → p
+C Vː → V / _#
+C ei → eː
+C st → sː (with some exceptions)
+C ai → ɛ
+C s → ∅ / V_V
+C V → ə / _(C)#, also in proclitics
+C s → ∅ / x_
+C {au,eu,ou} → ∅
+C uː {oi,ɔː} → yː uː
+C j → ð / V_
+C i u → e o / _Ca
+C yː → ɨ
+C p t k {b,m} d ɡ → b d ɡ v ð ɣ / _V
+C aː → ɔː
+C a o → ei {ɨ,ei} / _(C…)j(C…)#
+C a → {ɨ,ei} / _(C…)j(C…)#
+C V → ɨ / _(C…)j(C…)#
+C {a,o} → e / _(C…)i(ː)
+C {a,e,o} → ei / _(C…)j
+C V → ∅ / _#
+C mb nd ŋɡ → mː nː ŋː
+C e → i / _N
+C $ → h / V_ (what $ is is unclear)
+C V → ∅ / _[+intertonic]
+C pː tː kː → f θ x
+C p t k → f θ x / {r,l}_
+C ɣ → i / _C
+C xt → iθ
+C ɣ → i / C_V
+C ɛː → ui
+C ɔː → au / when stressed
+C l → ɬ / _t
+C w → ɡw / #_
+C mp nt ŋk → m̥ n̥ ŋ̊
+C ɔ → ə / #_sC
+C l r → ɬ r̥ / #_
+C ɣ → ə / _#
+S 17.6 Proto-Indo-European to Dacian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Dacian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Dacian_language&amp;oldid=582406161">https://en.wikipedia.org/w/index.php?title=Dacian_language&amp;oldid=582406161</a>&gt;
+C o → a
+C e → je / in open syllables, when stressed
+C e → ja / in closed syllables, when stressed
+C eː → aː
+C oi wo wj ow → ai wa vi aw
+C ei → {ei,i} (“PIE <b>*ei</b> evolution is not well reconstructed yet”)
+C bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → b d ɡ́ ɡ ɡʷ
+C ḱ ɡ́ → ts dz
+C {kʷ,kw} {ɡʷ,ɡw} → tʃ dʒ (→ s~z z ?) / _E
+C {kʷ,kw} {ɡʷ,ɡw} → k ɡ / else
+S 17.7 Proto-Indo-European to Common Germanic
+T <p><i>Siride</i>
+C bʱ dʱ ɡʱ → β ð ɣ
+C b d ɡ → p t k
+C p t k → f θ x
+C f θ s x → β ð z ɣ “(Except initially or following IE stress)”
+C {i,j} {u,w} → j w / V[+short]C_
+C {i,j} {u,w} → ij uw
+C aː → oː
+C e → i
+C eː → æː
+C o → a
+C ei oi → iː ai
+C eːi {oːi,aːi} → eː oː (?)
+C eu ou → iu au
+S 17.7.1 Common Germanic to Gothic
+T <p><i>Pogostick Man</i>, from Wright, Joseph (1910). <i>Grammar of the Gothic Language</i>, 2nd Ed.; and Wikipedia contributors (2014). “Gothic language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Gothic_language&amp;oldid=635946920">http://en.wikipedia.org/w/index.php?title=Gothic_language&amp;oldid=635946920</a>&gt;
+T <p><i>NB: Wright seems to regard Germanic labiovelars as sequences of velar + w if I’m reading this right; additionally, it looks like some of what Wright considers diphthongs may have been long monophthongs.</i>
+T <p>Stressed vowels:
+C — o e → u i
+C — u → ɔ / _{r,h} (unless this r “arose from older <b>s</b> by assimilation”)
+C — i → ɛ / _{r,h,ʍ}
+C — æː → eː
+C — ew → iw
+T <p>Unstressed vowels:
+C — V[- long] → ∅ / _# ! V = u
+C — V[- long] → ∅ / U_C# ! V = u
+T <p>— Inherited “long final vowels…became shortened in polysyllabic words, when the vowels in question originally had the ‘broken’ accent, but remained unshortened when they originally had the ‘slurred’ accent”
+C — aj → a / U_#
+T <p>— “Originally long diphthongs became shortened in final syllables”
+C iw → ju / [- stress]
+C w → u̯ / V[- long]_{#,C}
+C w → ∅ / oː_j
+C oːw æːj → ɔː ɛː / _V
+C j → i / C_# “after the loss of a final vowel or syllable”
+C ij → iː / _s “after the loss of a vowel in final syllables”
+C ij → i / _# “after the loss of a final vowel or syllable”
+C Vw → u / _s (to wit, the vowel is deleted and the *w syllabifies)
+T <p>“In a few instances medial <b>-w-</b> (or <b>-ww-</b> the origin of which is uncertain) after short vowels became <b>-ggw-</b> in Gothic…”; similarly, medial *-j(j)- became -ddj- in uncertain conditions
+C iji → iː / U[- stress](C…)_
+C iji → iː / U[+ long + closed]_ in the stem
+C i → ∅ / _ji
+C m → β / C[- voiced]_n, when medial
+C m → ɸ / C[+ voiced]_n, when medial
+C nː → n / _C ! _j
+C β → b / {r,l}_
+C ð → d / C[+ voiced]_
+C β ð ɣ → ɸ θ x / V_(s)#
+T <p>“The final <b>-h</b> [= /h/?] in unaccented particles was often assimilated to the initial consonant of the following word”
+C ɣ → ɡ / #_
+C ɣ → ɡ / C_V
+T <p>“In the forms of the strong verbs, medial <b>z</b> was supplanted by <b>s</b> through the levelling out of the <b>s</b>-forms…<b>z</b> was also supplanted by <b>s</b> in several weak verbs, which in some cases was due to the influence of the corresponding strong verbs”
+C z → s / _#, though “[t]his <b>s</b> was dropped when it came to stand after an original <b>s</b> through the loss of a vowel”, though it “remained when protected by a particle”
+C s → ∅ / V[- long]r_#
+C s → r / in “[t]he prep[osition]. <b>us</b>…before <b>r</b> in compounds”
+C s → ∅ / in “[t]he prep[osition]. <b>us</b>…in compounds before <b>st</b>”, though this seems to have been less common
+S 17.7.2 Common Germanic to West Germanic
+T <p><i>Siride</i>
+C β ð ɣ → b d ɡ / {#,”V}_
+C z → {r,∅}
+C C → Cː / _j ! C = r
+C i u → e o / _%{a,o}
+C oː → uː / _#
+S 17.7.2.1 West Germanic to Anglo-Frisian
+T <p><i>Siride? &amp; Pogostick Man</i>, the latter citing Wikipedia contributors (2014), “Anglo-Frisian languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Anglo-Frisian_languages&amp;oldid=602286013">https://en.wikipedia.org/w/index.php?title=Anglo-Frisian_languages&amp;oldid=602286013</a>&gt;; Wikipedia contributors (2014), “Old Frisian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Old_Frisian&amp;oldid=559739599">https://en.wikipedia.org/w/index.php?title=Old_Frisian&amp;oldid=559739599</a>&gt;; and Wikipedia contributors (2014), “Old English phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Old_English_phonology&amp;oldid=602537992">https://en.wikipedia.org/w/index.php?title=Old_English_phonology&amp;oldid=602537992</a>&gt;
+C a → ɑ̃ / _N (short only)
+C VN → Ṽː / _F
+C a → æː / short only, includes diphthongs ! B or *ã in next syllable
+C k ɡ → tʃ j(?)
+C æː → aː “under to [<i>sic</i>] the influence of neighboring consonants”, but the article doesn’t elaborate
+C æː → eː
+C æu → au (æ → a / _B in general?)
+C aː → æː / ! _N or if nasalized
+C i o → e a / unstressed
+C ai au eu → {eː,aː} aː ia
+C ia iu → jaː juː
+C a → æ / ! _N or if nasalized, or if *B or *ã in next syllable
+C h → ∅ / V_V
+C {i,u} → ∅ / -# ! VC_
+T <p>θ resists change to d until the 14th Century
+S 17.7.2.1.1 Anglo-Frisian to Old English
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Phonological history of English”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Phonological_history_of_English&amp;oldid=453796112">http://en.wikipedia.org/w/index.php?title=Phonological_history_of_English&amp;oldid=453796112</a>&gt;
+C ɑ̃ː → õː
+C V[+nas] → V[-nas]
+C {i,u} → ∅/ _# ! V[-long]C_#
+C k ɣ ɡ → tʃ ʝ dʒ / “in certain complex circumstances”
+S 17.7.2.1.2 Old English to Kentish Middle English
+T <p><i>Pogostick Man</i>, from Moore, Samuel (1919), <i>Historical Outlines of English Phonology and Midd le English Grammar for Courses in Chaucer, Middle English, and the History of the English Language</i>; and Wikipedia contributors (2011), “Middle English phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605">http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605</a>&gt;
+C Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+C eɑ eːɑ eo eːo → ɑ ɛː e eː
+C æj → aj → ej
+C {æːj,e(ː)j} → ej
+C ɑɣ → ɑw
+C {eɑh,eɑç,eɑx,eɑʝ,eɑɣ} → ɑw
+C eːɑw iːw → ew ju
+C {ɑːw,ɑːɣ,oːw} → ɔːw
+C oɣ → ɔːw / _V
+C {o(ː)ht,ɑːht} → ow
+C ɑː y(ː) → ɔː e(ː)
+C ɑ e o → ɑː ɛː oː / in U[+open] ! in #U with the following U containing /iː/ or ending in one of /m n r l/
+T <p>eːɑ eːo iːe become sounds of uncertain identity; Moore says they were probably diphthongs
+C Vː → V[-long] / in #U before a U with /iː/
+C m → n → ∅ / _# when unstressed
+C hn {wl,hl} hr → w l r
+C ɣ → ɡ / #_
+C ɣ → w / C_V
+S 17.7.2.1.3 Old English to Midlands Middle English
+T <p><i>Pogostick Man</i>, from Moore, Samuel (1919), <i>Historical Outlines of English Phonology and Midd le English Grammar for Courses in Chaucer, Middle English, and the History of the English Language</i>; and Wikipedia contributors (2011), “Middle English phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605">http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605</a>&gt;
+C Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+C eɑ eːɑ eo eːo → ɑ ɛː e eː
+C æj → aj → ej
+C {æːj,e(ː)j} → ej
+C ɑɣ → ɑw
+C {eɑh,eɑç,eɑx,eɑʝ,eɑɣ} → ɑw
+C eːɑw iːw → ew ju
+C {ɑːw,ɑːɣ,oːw} → ɔːw
+C oɣ → ɔːw / _V
+C {ɑːht,o(ː)ht} → ow 
+C ɑː y(ː) → ɔː i(ː)
+C ɑ e o → ɑː ɛː oː / in U[+open] ! in #U with the following U containing /iː/ or ending in one of /m n r l/
+C Vː → V[-long] / in #U before a U with /iː/
+C m → n → ∅ / _# when unstressed
+C hn {wl,hl} hr → w l r
+C ɣ → ɡ / #_
+C ɣ → w / C_V
+C {e,ɑ,o} → ə → ∅ / _#
+S 17.7.2.1.4 Midlands Middle English to Early Modern English
+T <p><i>Pogostick Man</i>, from FireSpeakerWiki contributors (2013), “English sound changes”. <i>FireSpeakerWiki</i>. &lt;<a href="http://wiki.firespeaker.org/English_sound_changes">http://wiki.firespeaker.org/English_sound_changes</a>&gt;
+C ʊ → ɤ ! P_ and _l
+C mb ŋɡ → m ŋ / _#
+C tj sj dj zj → tʃ ʃ dʒ ʒ / ! _uː (perhaps only before stressed uː?)
+C a ɑ {ɛ,ɪ,ɤ} → ɑː ɔː ɜː / _ɹ{C,#}
+C ɑʊ → ɑː / _P
+C ɑʊ → ɑː / _N (sometimes)
+C ɑʊ → ɔː / else
+T <p>“[A] large number of cases that were ɑː have become ɔː subsequently for non-phonetic reasons, like laundry”
+C a → ɑː / “in a few words, like ‘father’”
+C a → æ / else
+C əɪ əʊ → ɑi æʊ / “in some parts of South-Eastern England”
+C əɪ əʊ → aɪ aʊ / “in most of Britain”
+C eː oː → eɪ oʊ / ! _ɹ
+S 17.7.2.1.5 Early Modern English to American English
+T <p><i>Pogostick Man</i>, from FireSpeakerWiki contributors (2013), “English sound changes”. <i>FireSpeakerWiki</i>. &lt;<a href="http://wiki.firespeaker.org/English_sound_changes">http://wiki.firespeaker.org/English_sound_changes</a>; and my Phonetic Description class&gt;
+C æ → æː (e.g., NYC) or ɑː (e.g., Boston) / _{F[-voiced],N[-voiced]} (“words which change vary between dialects”)
+C ɒ → ɒː → ɔː / _F[-voiced]
+C æː ɑː ɔː → æə~eə ɑ ɔ
+C ʍ → w (regional)
+C l → ɫ / “in some conditions”
+C ɪ → i / _# when unstressed
+C {t,d} → ɾ / V_V[-stress]
+C i u e → ɪ ʊ ɛ / _ɹ
+C o ɔ → ɔ ɒ / _ɹ (most dialects have at least one if not both)
+C æ → ɛ / _ɹ
+C j → ∅ / {θ,s,z,l,n,t,d}_ when in onset position
+C ɒ → ɔ / _K “(partial)”
+C æ → ɛə / _{n,m} “and others depending on dialect”
+C eə → eː
+C iə → ɪ (ongoing)
+C w → ∅ / C_ɹ for some C (toward(s), quart(er), sword)
+C t → ∅ / f_n̩
+T <p>Stuff regarding syllabification (e.g., of /ɹ/) and hiatus
+T <br>Loss of pretonic /ə/ in #U (ongoing)
+S 17.7.2.1.6 Early Modern English to Australian English
+T <p><i>Pogostick Man</i>, from FireSpeakerWiki contributors (2013), “English sound changes”. <i>FireSpeakerWiki</i>. &lt;<a href="http://wiki.firespeaker.org/English_sound_changes">http://wiki.firespeaker.org/English_sound_changes</a>&gt;; and my Phonetic Description class
+C ɜːɹ ɑːɹ ɔːɹ eːɹ oːɹ iːɹ uːɹ → ɜː ɑː ɔː ɛə ɔə ɪə ʊə / syllable-finally
+C ɑ → ɒ
+C æ → æː → ɑː / _{F[-voiced],N[-voiced]}
+C ɒ → ɒː → ɔː / _F[-voiced]
+C ʍ → w
+C l → ɫ (the conditions of this are not elaborated upon)
+C oʊ iː → ɔʊ ɪə / _ɫ
+C oʊ iː → əʊ ɪi / else
+C uː → ʊə → uː / _ɫ ! in Queensland and New South Wales
+C uː → ʊʉ → ʉː / else
+C ɫ → əɫ / ! if one of the above vowel changes after the formation of /ɫ/ apply
+C ɪ → iː / _# when unstressed
+C ɪ → iː / “unstressed foot-finally if the next syllable is stressed and begins with /k ɡ tʃ dʒ ʃ ʒ/”
+C ɪ → ə / unstressed
+C ə → ɪ / _{k,ɡ,tʃ,dʒ,ʃ,ʒ,v}
+C t d → ɾ / V_V[-stress]
+C ɔə → ɔː
+C ɛə ʊə → ɛː ɔː (ongoing)
+C ʊə → oː / ! {j,dʒ}_
+C ʊə → ʉːwə / “almost always otherwise, but see [above vowel changes after /ɫ/ is formed]”
+C oə → oː
+C j → ∅ / %{θ,s,z,l}_”V
+C sj zj lj → ʃ ʒ j~ɫj / else “(j~ɫj fluctuation is formality)”
+C ɫj → ɫi / “after any segment after which coda-/ɫ/ is forbidden, e.g. failure [fæiɫiɐ]”
+C tj dj → tʃ dʒ
+C ɔː → ɔ / _ɹV[-stress]
+C ɔː → ɔ / _F[-voiced]
+C ɔ → ɔː / “in ‘gone’ and some derivatives”
+C æ → æː / _{n,m,ɡ,ɫ% ! _n,m,ɡ,ɫ}%{j,w} or a form of a strong verb
+C æ → æː / _d (rare) ! form of a strong verb
+S 17.7.2.1.7 Early Modern English to British English
+T <p><i>Pogostick Man</i>, from FireSpeakerWiki contributors (2013), “English sound changes”. <i>FireSpeakerWiki</i>. &lt;<a href="http://wiki.firespeaker.org/English_sound_changes">http://wiki.firespeaker.org/English_sound_changes</a>&gt;
+C ɜːɹ ɑːɹ ɔːɹ eːɹ oːɹ iːɹ uːɹ → ɜː ɑː ɔː ɛə ɔə ɪə ʊə / syllable-finally
+C ɑ → ɒ
+C æ → æː → ɑː / _{F[-voiced],N[-voiced]}
+C ɒ → ɒː → ɔː / _F[-voiced]
+C ʍ → w
+C l → ɫ / “in coda”
+C oʊ → əʊ
+T <p>“LOT-CLOTH split reversed properly”
+S 17.7.2.1.8 Old English to Northern Middle English
+T <p><i>Pogostick Man</i>, from Moore, Samuel (1919), <i>Historical Outlines of English Phonology and Midd le English Grammar for Courses in Chaucer, Middle English, and the History of the English Language</i>; and Wikipedia contributors (2011), “Middle English phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605">http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605</a>&gt;
+C Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+C eɑ eːɑ eo eːo → ɑ ɛː e eː
+C æj → aj → ej
+C {æːj,e(ː)j} → ej
+C ɑɣ → ɑw
+C {eɑh,eɑç,eɑx,eɑʝ,eɑɣ} → ɑw
+C eːɑw iːw → ew ju
+C {ɑːw,ɑːɣ,oːw} → ɔːw
+C oɣ → ɔːw / _V
+C {ɑːht,o(ː)ht} → ow 
+T <p>ɑː most likely became one of {eː,ɛː}
+C ɑ e o → ɑː ɛː oː / in U[+open] ! in #U with the following U containing /iː/ or ending in one of /m n r l/
+C y(ː) → i(ː)
+C Vː → V[-long] / in #U before a U with /iː/
+C n → ∅ / _# when unstressed (not clear as to whether m → n beforehand in this position or not)
+C j tʃ → ɡ k
+C ʃ → s / in unstressed syllables
+T <p>ʍ became a sound spelled 〈qu〉
+C hn {wl,hl} hr → w l r
+C ɣ → ɡ / #_
+C ɣ → w / C_V
+C {e,ɑ,o} → ə → ∅ / _#, when unstressed (it appears this sound may also have gone to /ɪ/)
+S 17.7.2.1.9 Early Northern Middle English to Scots
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Phonological history of Scots”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Phonological_history_of_Scots&amp;oldid=582962563">https://en.wikipedia.org/w/index.php?title=Phonological_history_of_Scots&amp;oldid=582962563</a>&gt;; and Wikipedia contributors (2014), “Scottish Vowel Length Rule”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Scottish_vowel_length_rule&amp;oldid=589349104">https://en.wikipedia.org/w/index.php?title=Scottish_vowel_length_rule&amp;oldid=589349104</a>&gt;
+C b → ∅ / m_l
+C t → ∅ / {p,k}_# (“except in some inflected forms” for *kt)
+C d → ∅ / n_
+C d → ∅ / l_#
+C s → ʃ / _E (E_ also?)
+C f → ∅ “in certain contexts”
+T <p>/k ɡ/ remain unpalatalized when E_
+C {ɸ,x} → ∅ / _# (seems to be sporadic)
+C ʍ → xw (some speakers seem to have resisted this)
+C oɡ → ʌu
+T <p>ul became some sort of diphthong or vowel (possibly one of uː, uw, ʌw), but the article isn’t very clear
+C ol al → ou ɑː → ʌu {ɑ,ɔ}
+T <p>Vowel shift:
+C — ai → ɛi → əi / when stem-final
+C — uː → ʌu / when-stem final, in northern varieties
+C — øː → wi / {k,ɡ}_ (in Mid Northern dialects)
+C — øː → i (in northern dialects)
+C — øː → (j){u,ʌ} / _{k,x} (outcome varies depending upon dialect)
+C — a → i / _n (in northern varieties)
+C — a → e / _n (otherwise)
+C — a → {ɛ,e} / _rC
+C — ai oi ui ei au ou iu ɛ(o)u → eː oe əi iː {ɑː,ɔː} ʌu ju j(ʌ)u
+C — ɛː → ɛi (→ əi?) / in some northern varieties
+C — iː eː ɛː aː oː uː {øː,yː} → əi i {i,e} e o u ø
+C — æ → ɛ / _C[+alveolar]
+C — a ɔ u → {a,ɑ} ɔ ʌ
+T <p>Application of the Scottish vowel-length rule:
+C — V → Vː / _{r,F[+voiced],$,#}
+C — əi → aɪ / _{r,F[+voiced],$,#} (pursuant to the above)
+S 17.7.2.1.10 Old English to Scots
+T <p><i>Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill</i>, from personal research
+T <p><i>NB: This is an alternate listing of sound changes from Old English to Scots presented by a native speaker, which leads into a listing of sound changes to the Falkirk dialect.</i>
+C æː → ɛː
+C ɑ → a / ! _{l,r} (sporadic)
+C oː → ju / {n,x}_
+C oː → iu / _K
+C oː → ø
+C øː → eː “(not a thorough change)”
+C ø → ɪ
+C æː(ɑ) eː(o) → ɛ iː
+C ɛ → ɜi → i / _{m,ɲ}
+C ai → aː
+C e → ɛ / _nt
+C {y,i} → ɪ
+C ɪ → ɜ / _{K,r}
+C e(o) → ɛ
+C u → ʊ → ɵ → ʌ
+C uː → u
+C o → ʌ / P_r
+C æ → ɑ / _{x,l}
+C æ(ɑ) → e
+C ɔ{ɡ,j} → ʌu
+C ɑː → e / ! _{ŋ,n}
+C ʌ → ɪi (sporadic)
+C a → ɪ / “unstressed and/or final”
+C N → ∅ / _C ! _%C
+C xw → ʍ
+C S[+ voice] → S[- voice] / _#
+C d~ð → d / V_u
+C d~ð → ð / V_V
+C t → ∅ / p_
+C dʒ → tʃ / _#
+C {f,v} → ∅ / {l,r,V}_ (sometimes blocked)
+C ð → ∅ / {l,r,V}_C
+C θ → h / _ɪ
+C θ → f / {V,r}_# (sometimes blocked)
+C θ → ∅
+C V → Vː / _{r,F[+ voice],V,#}
+C m → n / _f
+C e → ɛ / “unstressed”
+C ∅ → ə̆ / _{n,r}
+C k → ∅ / n_t (sporadic)
+C m → ∅ / _n
+C l → ∅ / u_
+C l → u / {ɔ,ɑ}_
+C {ɔu,ɑu} → ɑ
+C t → d / r_
+C {w,k} → ∅ / _{n,r}
+C m → n / _f
+C s → ʂ / _{t,r}
+C t → ʈ / _r
+C t → ʔ / V_V
+C t → ʔ / _#
+C u → ʏ
+S 17.7.2.1.11 Scots to Falkirk Scots
+T <p><i>Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill</i>, from personal research
+C pVn tVn kVn → ʔm̩ ʔn̩ ʔŋ̩ / _#
+C V → Ṽː / _nC “(works across word boundaries)”
+C n → ∅ / V_C (in words of more than one syllable)
+C k → ç / V_# ! _C “(sometimes)”; “(except when phonemic)”
+C ɡ → ʝ / V_# ! _C “(most times)”
+C p b → ɸ β / {#,V}_ ! _C
+C V → Ṽ / N_
+C n → ∅ / V_V# “in some disyllabic words”
+C l → ʟ
+C ʟ → ʊ / {a,ɛ}_, typically ! _V
+S 17.7.2.1.12 Old English to Southern Middle English
+T <p><i>Pogostick Man</i>, from Moore, Samuel (1919), <i>Historical Outlines of English Phonology and Midd le English Grammar for Courses in Chaucer, Middle English, and the History of the English Language</i>; and Wikipedia contributors (2011), “Middle English phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605">http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&amp;oldid=456896605</a>&gt;
+C Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+C eɑ eːɑ eo eːo → ɑ ɛː e eː
+C æj → aj → ej
+C {æːj,e(ː)j} → ej
+C ɑɣ → ɑw
+C {eɑh,eɑç,eɑx,eɑʝ,eɑɣ} → ɑw
+C eːɑw iːw → ew ju
+C {ɑːw,ɑːɣ,oːw} → ɔːw
+C oɣ → ɔːw / _V
+C {ɑːht,o(ː)ht} → ow 
+C ɑː → ɔː
+C ɑ e o → ɑː ɛː oː / in U[+open] ! in #U with the following U containing /iː/ or ending in one of /m n r l/
+C y(ː) → i(ː)
+C Vː → V[-long] / in #U before a U with /iː/
+C m → n → ∅ / _# when unstressed
+C hn {wl,hl} hr → w l r
+C f θ s ɣ → v ð z ɡ / #_
+C ɣ → w / C_V
+C {e,ɑ,o} → ə / _#
+C e → ∅ / if another /e/ one syllable previous
+S 17.7.2.1.13 Middle English to Yola
+T <p><i>Pogostick Man and Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill</i>, the former from Wikipedia contributors (2016), “Forth and Bargy dialect”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Forth_and_Bargy_dialect&amp;oldid=703468711">https://en.wikipedia.org/w/index.php?title=Forth_and_Bargy_dialect&amp;oldid=703468711</a>&gt;; and the latter from personal research
+C C → ∅ / C_%
+C t d → θ ð (conditioning unclear)
+C ∅ → ɛ / uː_d
+C F → F[+ voice] / #_ ! F = ʍ
+C ʍ → f (at least one instance of → w, before a high front vowel)
+C U → U[+ stress] / #U_ (often)
+S 17.7.2.1.14 Anglo-Frisian to Old Frisian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Old Frisian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Old_Frisian&amp;oldid=461768402">http://en.wikipedia.org/w/index.php?title=Old_Frisian&amp;oldid=461768402</a>&gt;
+C k ɡ → tʃ j / _E
+C ɡ → j / E_
+C aj aw ew → {eː,aː} aː ja
+C h → ∅ / V_V
+S 17.7.2.1.15 North Frisian Lenition
+T <p><i>TzirTzi</i>, from Goblirsch, Kurt Gustav (2002), “The North Frisian lenition and Danish linguistic hegemony”. In Carr, Gerald F., and Irmengard Raugh (2002), <i>New Insights in Germanic Linguistics</i> III:46 – 65
+C p t k → b d ɡ → v r ɣ / Vː_{V,#}
+T <p>Vowel length neutralized (to long vowels?)
+S 17.7.2.2 West Germanic to Old Low Franconian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Old Dutch”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Old_Dutch&amp;oldid=588537679">https://en.wikipedia.org/w/index.php?title=Old_Dutch&amp;oldid=588537679</a>&gt;; and Wikipedia contributors (2014), “Germanic umlaut”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&amp;oldid=602634218">https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&amp;oldid=602634218</a>&gt;
+C eː oː → ie uo
+C ai au → eː oː
+C h → ∅ / #_C
+C jan → en / CC_#
+C j → ∅ / CC_
+C h → ∅ / V_V
+C xs → sː
+T <p>Final obstruents devoice
+C a → ɒ? (→ o) / _ɫ
+T <p>Some vowel reduction seems to have occurred in unstressed syllables
+C ai u → ei ʏ / _(C…){i(ː),j} (short only; in the case of [ʏ] at least this was not yet phonemic)
+C a → ɛ / _(C…){i(ː),j} (conjectured based on date from the “Germanic umlaut” article)
+C uː → ʉw / _V (probably, in most areas)
+C uː → ʊw / _V (probably, in areas that did not undergo the above change, such as Limburg)
+C uː → ʉː (probably, in areas with uː → ʉw / _V)
+C ei ou → eː oː (except in southeastern dialects; *ei as a result of the umlaut of *ai was not affected)
+S 17.7.2.2.1 Old Low Franconian to Middle Dutch
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Middle Dutch”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Middle_Dutch&amp;oldid=602536434">https://en.wikipedia.org/w/index.php?title=Middle_Dutch&amp;oldid=602536434</a>&gt;; and Wikipedia contributors (2014), “Hieronymous Bosch”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Hieronymus_Bosch&amp;oldid=601403790">https://en.wikipedia.org/w/index.php?title=Hieronymus_Bosch&amp;oldid=601403790</a>&gt;
+C uː → yː
+C iu → ju / #_ (in some northern dialects)
+C iu → {yː,io} (outcome varies depending upon dialect; the former seems more typical)
+C iw → yw (dialectal)
+C {ie,ia,io} uo → iə uə
+T <p>Umlaut phonemicizes, but only for umlauts of non-dipthongal short vowels (except in extreme eastern dialects); [ʏ] becomes a phoneme
+C f θ s → v ð z / syllable-initially (h → ɦ?)
+C V → ə / if short and unstressed
+C f → {x,ç} / _t (the former seems to have occurred in northern dialects, the latter in southern ones)
+C θ ð → t d
+C {uː,uw} u → ɔw o (except in the southeast)
+C {ol,al} {ar,er} or → ɔu aːr oːr / _C[+dental]
+C V[-long +stress] → Vː / in open syllables (ʏ → {œː,øː} here but this is not phonemically important; there seem to have been qualitative differences between original long vowels and long vowels resulting from this change—lengthened iː seems to have become eː, but lengthened aː merged with original aː); does not affect original long vowels or vowels in diphthongs
+S 17.7.2.2.2 Middle Dutch to Modern Dutch
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Dutch Phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868">https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868</a>&gt;; and Wikipedia contributors (2014), “Hard and soft G in Dutch”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Hard_and_soft_G_in_Dutch&amp;oldid=594028971">https://en.wikipedia.org/w/index.php?title=Hard_and_soft_G_in_Dutch&amp;oldid=594028971</a>&gt;
+T <p><i>NB: This is likely highly incomplete, but the source materials did not have much to say.</i>
+C l → u / o_{t,d}#
+T <p>The change of /f/ to a velar fricative is often reverted by analogy
+C iː yː → ɛi œy
+C uː → ʌu (? conjectured based on the above diphthongization and on developments in Polder Dutch vowels)
+T <p>Hard-vs.-soft-G phenomena:
+C — x ɣ → {x,χ} {ɣ,x,χ} / in northern dialects
+C — x ɣ → ç ʝ / in southern dialects (the articles use velar phonemes here but describes them as “front velar”; based on the description and on representations in other articles, the palatal phonemes are used here)
+S 17.7.2.2.3 Modern Dutch to Polder Dutch Vowel Shift
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Dutch Phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868">https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868</a>&gt;
+C ɛi œy ʌu → ai ay au
+C eː øː oː → ɛi œy  ɔu
+S 17.7.2.2.4 Belgian and Netherlandish Dutch Monophthongization
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Dutch Phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868">https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868</a>&gt;
+C ɛi œy ɔu → ɛː œː ɔː
+S 17.7.2.3 Middle High German to Standard German
+T <p><i>Paweł Ciupak</i>, from Behr, Hans-Joahim, Ingrid Bennewitz, <i>et al.</i> (2004). <i>Die Bamberg (BA)-Braunschweiger (BS) Grammatik des Alt- und Mittelhochdeutschen im Internet</i>. &lt;<a href="https://www.tu-braunschweig.de/Medien-DB/germanistik/babs260304.pdf">https://www.tu-braunschweig.de/Medien-DB/germanistik/babs260304.pdf</a>&gt;; Kundert, Ursula (2009). <i>Einführung in das Mittelhochdeutsche</i>. &lt;<a href="http://www.germsem.uni-kiel.de/mediaevistik/materialien/Kundert_Mhdreader_090330.pdf">http://www.germsem.uni-kiel.de/mediaevistik/materialien/Kundert_Mhdreader_090330.pdf</a>&gt;; and Anonymous (2009). <i>Mittelhochdeutsche Kurzgrammatik</i>. &lt;<a href="https://www.uni-frankfurt.de/47053276/Kurzgrammatik-HA_09_2009.pdf">https://www.uni-frankfurt.de/47053276/Kurzgrammatik-HA_09_2009.pdf</a>&gt;
+C s → ʃ / #_{l,m,n,w,p,t}
+C s → ʃ / r_
+C t → {ts,k} / _w
+C x → k / _s
+C {h,j} → ∅ / V_V
+C w j → b ɡ / {l,r}_ (occasionally otherwise)
+C w → ∅ / {ou,øy,yː}_
+C w → v
+C aː → oː / _{N,C[+ dental],P,h} (sporadic?)
+C aː → oː / {N,C[+ dental],P,h}_ (sporadic?)
+C e(ː) i → ø(ː) y / _C[+ affricate]
+C e(ː) i → ø(ː) y / _{P,l,ʃ} (sporadic?)
+C e(ː) i → ø(ː) y / {P,l,ʃ}_ (sporadic?)
+C y(ː) yə ø(ː) øy → i(ː) iə e(ː) ei (intermittent)
+C uː yː iː → ou øy ei, except in certain unstressed endings and monosyllables, _C{C,V,#} (“especially before /xt/”), and Low German borrowings
+C uə yə iə → uː yː iː
+C ou øy ei → au oy ai
+C u y → o ø / _N (with some occasional exceptions)
+C aːw → au
+C Vː → V[- long] / _CC (some exceptions; the change was more common around _xt and _rC)
+C Vː → V[- long] / _%Cə{r,l,n}# (some exceptions)
+C V → Vː / _%, when stressed (except for /ə/?)
+C V → Vː / _r{t,d,s,ts} (except /ə/)
+C V → Vː / in some monosyllables ending in alveolar resonants or vowels
+C V → Vː / by analogy in some cases
+C ə → ∅ / unstressed, but not in every case
+C ∅ → ə / M_r% (I don’t know what Mr. Ciupak means by 〈M〉)
+S 17.7.2.4 High German Cosonant Shift and Umlaut
+T <p><i>Pogostick Man</i>, from &lt;<a href="http://en.wikipedia.org/wiki/High_German_consonant_shift">http://en.wikipedia.org/wiki/High_German_consonant_shift</a>&gt;; and Wikipedia contributors (2014), “Germanic umlaut”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&amp;oldid=602634218">https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&amp;oldid=602634218</a>&gt;
+C p t k → fː zː xː / V_V
+C p t k → f z x / _#
+C p t k → pf ts kx / #_
+C p t k → pf ts kx / {L,N}_
+C pː tː kː → pf ts kx
+C b d ɡ → p t k
+C ɣ → ɡ
+C β → b / V_V
+C β → b / _l
+C s → ʃ / #_{p,t}
+C sk → ʃ / #_
+C {θ,ð} → d
+C a u o → e y ø / _(C…){i(ː),j}
+S 17.7.2.5 West Germanic to Old Low German
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Old Saxon phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Old_Saxon_phonology&amp;oldid=598609310">https://en.wikipedia.org/w/index.php?title=Old_Saxon_phonology&amp;oldid=598609310</a>&gt;; Wikipedia contributors (2014), “Old Saxon”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Old_Saxon&amp;oldid=598557577">https://en.wikipedia.org/w/index.php?title=Old_Saxon&amp;oldid=598557577</a>&gt;; and Wikipedia contributors (2014), “Germanic umlaut”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&amp;oldid=602634218">https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&amp;oldid=602634218</a>&gt;
+C ai au → eː oː
+C β → v
+C vː ɣː hː → bː ɡː xː (perhaps not strictly a sound change, but worth noting)
+C f θ s → v ð z / syllable-initially
+C v → f / _C ! _d
+C b d → p t / _C[-voice]
+C k → ts / _E (ɡ → dz here?)
+C n → ŋ / _{k,ɡ}
+C ɡ → k / ŋ_#
+C ɡ → ʝ / _E (singleton only)
+C ɡ → ɣ / _V (singleton only)
+C ɡ → x / _#
+C F[-voice] → F[+voice] / X[+voiced]_X[+voiced]?
+C Umlaut applies; going by the orthography, only a → e / _(C…){i(ː),j} is often marked (and even then haphazardly), but based upon reflexes in the daughter languages it seems that the umlaut had to apply to the other back vowels too
+S 17.7.3 Common Germanic to Proto-Norse
+T <p><i>Pogostick Man</i>, from Theiling, Henrik, <a href="http://www.kunstsprachen.de/s17/rules.sch">http://www.kunstsprachen.de/s17/rules.sch</a>
+C wi → u / Ci_C
+C Eβu Eβo → juː joː
+C aβ{u,o} → au
+C β → ∅ / V_B
+C {æ,e}ː(w(a)) → aː
+C oː → a / _n%
+C z x → ʀ h
+C i → j / _V ! in #U
+C j → i / C_
+C n → ∅ / V{ː,V}_hV
+C Vn → Vː / _hV
+C (w)u(ː) i(ː) → (w)o(ː) e(ː) / _(C)(C)a ! CC = NC or one C = {ʀ,j}
+C iu → yː
+C {æ,e}ːuː {æ,e}ːiː → eu ai
+C w{o,u}ːwuː j{e,i}ːjiː → uː iː
+C w → ∅ / _w
+C j → ∅ / _i
+C o(u) {ɔ,ɑ,au,ai,æ} {ja,jE,æ(i),e(i),y} → u a i
+C Vː → V[- long] / ! #U, U#
+S 17.7.3.1 Proto-Norse to Old Norse
+T <p><i>Pogostick Man</i>, from Theiling, Henrik, <a href="http://www.kunstsprachen.de/s17/rules.sch">http://www.kunstsprachen.de/s17/rules.sch</a>
+C θ → f / _l
+C i → ɪ / _NS[- voice] ! _NS(C){o,i,j}
+C i → eː / _ʀ#
+C b {w,v} d ð ɡ → p f t θ k / _#
+C j → ∅ / #_
+C EːBː Eːaː → joː jaː / {v,w}_
+C BːB aː{o,a,æ,e} {æ,e}ː{æ,e}ː {æ,e}ːi iːEː → oː aː eː eː iː
+C e → i / #(C)(C)(C)_(C)(C)(C){i,j}
+C e → ja / ! {{h,k,ŋ}n,w,v,l,r}_, _{u,o,i}
+C a(i) {e,w{æ,i}} {we,ei} (w)ɪ → ey ø y ʏ / w_ ! hw_
+C a → ∅ / C(C)_{ʀ,s,t,θ}#
+C VN → Ṽ / _# ! in #U
+C u {o,ɒ} a au juː → y ø æ y yː / _(C)(C)(C)j
+C a → ∅ / _{ʀ,s,t,θ}#
+C oː → u / _#
+C ʀ → r_n
+C ʀ → r / C_n
+C ʀn → nː
+C w → ∅ / C_o
+C a → ∅ / CC_U#
+C a → u / %u / ! in #U
+C waː naː → oː noː / %u in #U
+C a(ː) ae → o(ː) ɒø / #(C)(C)(C)_(C)(C)(C)u
+C a → ∅ / _U#
+C {(j)u,we}ː {o,ɒ}ː aː au → yː øː æː æy
+C u {o,ɒ} a → y ø æ / _(C)(C)(C)i
+C {B,E} → ∅ / CC_{ʀ,s,t,θ}# ! B = ɒ
+C u {o,ɒ} a au juː → y ø æ æy yː / _(C)(C)(C)i
+C E → ∅ / _{ʀ,s,t,θ}
+C u → o / _m#
+C u → ∅ / _({ʀ,s,t,θ})#
+C {B,E} → ∅ / CC_U# ! B = ɒ
+C V → Vː / _l{P,w,k,#}
+C {a,æ,e}ːhiː → æː
+C ɒːh{u,a} aːh{u,a} → ɒː aː
+C {B,E} → ∅ / _U# ! B = ɒ
+C u → o / _m#
+C Vː → V[- long] / ! in #U
+C {u,we,wi} {o,ɒ} a au juː → y ø æ æy yː / _(C)(C)(C)i
+C wa we wi → ɒː øː yː / #P_
+C w → ∅ / #P_Vː
+C e → jɒ / _(C)(C)(C)u ! {{h,k,ŋ}n,w,v,l,r}_
+C e → ja / _(C)(C)(C)u ! {{h,k,ŋ}n,w,v,l,r}_
+C au {ai,ey,ei} æ{y,i} øy Vː → o e æ ø V / #(C)(C)(C)_CC
+C V[- long] → ∅ / #U_UU
+C u {o,ɒ} a au juː → y ø æ æy yː / _(C)(C)(C)j
+C u {o,ɒ} a au juː → y ø æ æy yː / #(C)(C)_ʀ
+C b → ∅ / m_s
+C d → ∅ / {l,m}_{b,ɡ,k,l,m,n,s}
+C ð → ∅ / n_ ! ɡ_
+C ð → ∅ / r_{m,l,ɡ,n}
+C {f,β,p} → ∅ / r_n
+C {f,β,p} → ∅ / l_{d,ɡ,n,ð,t}
+C {ɡ,ɣ} → ∅ / l_{ð,t}
+C {ɡ,ɣ} → ∅ / r_{d,n,t}
+C k → ∅ / l_s
+C k → ∅ / r_{m,s,t}
+C k → ∅ / s_l,t
+C l → ∅ / ŋ_s
+C l → ∅ / r_{m,s}
+C l → ∅ / s_t
+C n → ∅ / f_{d,s,t}
+C n → ∅ / l_b
+C n → ∅ / m_{s,b}
+C n → ∅ / ŋ_{s,w}
+C n → ∅ / r_{s,t,w}
+C n → ∅ / t_s
+C r → ∅ / {ð,f}_{ɡ,ɣ}
+C r → ∅ / k_{n,s}
+C r → ∅ / m_m
+C r → ∅ / t_{k,s}
+C t → ∅ / {ɡ,ɣ}_s
+C t → ∅ / p_{ɡ,ɣ,n}
+C t → ∅ / r_k
+C t → ∅ / s_{k,l,n,s}
+C {s,z} → ∅ / {r,ʀ}_N
+C {v,w} → ∅ / #_V[+ round]
+C rː{r,ʀ} sʀ → rː sː
+C l(ː)ʀ n(ː)ʀ → lː nː / ”Vː_ (or all V_ ?)
+C {l(ː),n}{r,ʀ} → ∅ / V{ː,V}_
+C nː lː rː sː → n l r s / C_
+C {t,θ,d,ð} → ∅ / n_l
+C {t,θ,d,ð} → ∅ / l_n
+C lː nː → l n / C_#
+C ai wi (w)V → eː weː (w)Vː / _h#
+C ɒ → oː / n_h
+C {æ,e}i ai au w{ɪ,i} wy wV iu Vː → eː aː oː weː woː wVː eː oː V
+C ey → {jo,æ}ː / _ʀ
+C i → eː / _#
+C ðl(ː) ðn(ː) → lː nː
+C ʏ ɪ → ø e
+C V{θ,ð} → Vː / #(C)(C)(C)_{l,r}
+C ai → aː / _r
+C ai → aː / _h{C,V}
+C æ → e
+C lθ nθ → lː nː
+C Ṽ → Vː / in #U (maybe only ı̃?)
+C Ṽ → V[- nas]
+C β ð ɣ → f θ k / _{p,t,k,s}
+C β ð ɣ → b d ɡ / #_
+C β ð ɣ → b d ɡ / {m,n,ŋ,l}_
+C β ɣ → b ɡ / r_
+C ɣ → ɡ / _{r,ʀ,θ,ð}
+C β ɣ → f h / _%
+C ɣ → ɡ / _{E,j}
+C β ð ɣ → v θ h
+C (Vː)θt → (V)tː
+C Eː{u,o}ː Eːaː → joː jaː / {v,w}_
+C θ → t / {p,t,k}_
+C θː ðː → tː dː
+C θ f → ð v / {V,C[+ voiced]}_{V,C[+ voiced]}
+C h → ∅ / C_t
+C ht → tː
+C hw → ∅ / ! #_
+C F[- voice] → ∅ / {s,f,x,h,t}_{p,t,k}
+C nː → ð / _{r,ʀ}
+C woː wøː jæː Vː → wo wøje V[- long] / _%
+C NS[- voice] → S[- voice]ː
+C {t(ː),ɡː}k → kː
+C ts → sː / V_V
+C uN yN iN VN → o øː eː Vː / _{s,f}
+C Sː → S[- long] / U[- stress]_
+C lθ nθ → lː nː
+C p → f / _{t,k}
+C t → θ / _{p,k}
+C k → x / _{p,t}
+C m → f / _{n,ŋ}
+C n → θ / _{m,ŋ}
+C ŋ → x / _{m,n}
+C s → ts / {l,n}ː_
+C ∅ → t / s_r
+C ɣ → ɡː / _j
+C ʀ → r
+C w → v / #_
+C Sː → S[- long] / _{r}ː
+C ɡ → ∅ / #_n
+C r → ∅ / {p,t,k}_Vr
+C rː lː → r l / {p,t,k,f,s}_
+C o {æ,e} → u i / ! in #U
+C o → u / V_
+C a → e / _i
+C ɪʊ → yː
+C ø øː → e æː
+C e(ː){B,i(ː)} → e(ː)u / {v,w}_
+C eː{Bː,i(ː)} → joː / _C[+ alveolar]#
+C eː{Bː,i(ː)} → juː
+C ∅ → j / {y,e}(ː)_a
+C N(ː) k k(ː) N(ː)ɡ ɡ(ː) ɣ → ɲc(ː) c(ː) ɲɟ(ː) ɟ(ː) ʝ / _{i,j}
+C j → ∅ / Ḱ_
+C a → e / _{i,j,Ḱ}
+C N(ː) k k(ː) N(ː)ɡ ɡ(ː) ɣ → ɲc(ː) c(ː) ɲɟ(ː) ɟ(ː) ɟ / _{i,j}
+C f θ → v ð / #_
+C f → v / _{p,t,k}
+C j → ∅ / {c,ɟ}_
+C j → ∅ / _eː
+C au → ɒ / j_
+C eː → e / Ḱ_
+C eː j → e ∅ / Cw_
+C k → h / #_{v,n}
+S 17.7.3.1.1 Old Norse to Early Icelandic
+T <p><i>Pogostick Man</i>, from Theiling, Henrik, <a href="http://www.kunstsprachen.de/s17/rules.sch">http://www.kunstsprachen.de/s17/rules.sch</a>
+C k → ç / _#
+C n → ŋ / _{k,ɡ}
+C t → ð / V_# “in some verbal endings”
+C ∅ → u / C_r#
+C waː → wo
+C ɒ ɒː → ø aː
+C øː → æ
+C u o a ø y e i → uː oː aː øi yː ei iː / _{ɲc,ɲɟ,ŋk,ŋɡ}
+C ɡ ɟ → ɣ j / V_V
+C ɡ → ɣ / V_#
+C hj → ç
+C u o a øː eː y i → ʏɪ oi ai øi ei yː iː / _j
+C aː → ai / _j
+C e → ei / _{ɣ,j}
+C O → ∅ / {F[- same POA],r,l}_O
+C S → ∅ / N[+ same POA]_S
+C {l(ː),rl} → ɬ / v_#
+C N → N[- voice] / O_#
+C {l(ː),rl} C → ɬ C[- voice] / _{S[- voice],s}
+C r → r̥ / S[- voice] / _#
+C {l(ː),rl} C → ɬ C[- voice] / S_ ! Sː_
+C {l(ː),rl} rː → dɬ r̥ / _#
+C S[- voice]ː S[+ voice]ː → ʰS S[- voice]ː
+C S[- voice] → ʰS / _{l,ɬ,m,n}
+C S[- voice] → Sʰ / #v_V
+C S[+ voice] → S[- voice]
+C p t k → f θ x / _{S,F[- voice]}
+C b d {ɡ,ɣ} → p t k / _S
+C F → S[- voice] / _{l,N}
+C u oː aː ʏɪ {y,i} {y,i}ː æː eː ey → ʏ ou au ai y ɪ i je ei
+C w → v
+C V → Vː / _(C)#, in monosyllables
+C V → Vː / ! _CCV, in polysyllables
+C {n̥n,nn̥ → tn̥ / V_
+C nː → tn̥ / V_#
+C nː → tn / V_
+C nn̥,n̥n → n̥
+C nː → n
+C {r̥n,r̥n̥,rn̥ → tn̥
+C rn → tn̥ / _#
+C r → t / _n
+C {r,r̥,l}ɬ → tɬ
+C {ɬl,ɬː → tɬ
+C r̥l → tɬ
+C {lː,rl} → tɬ / _#
+C {lː,rl} → tl
+C h → k / #_{v,w}
+C hl → ɬ / #_
+C hr hn → r̥ n̥ / #_
+C v → ∅ / {u,o,a}ː_
+C n̥ → m̥ / p_#
+C Cː → C[- long]
+S 17.7.3.1.2 Old Norse to Orkney Norn
+T <p><i>Pogostick Man and Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill</i>, from <a href="http://nornlanguage.x10.mx/index.php?ork_phon">http://nornlanguage.x10.mx/index.php?ork_phon</a>, citing Marwick, Hugh, “Orkney Norn”
+T <p><i>NB: For the most part, these changes are not in chronological order and are often tendencies more than strict sound-change laws.</i>
+C ny → in
+C f → m / _n
+C n → ∅ / m_
+C p(ː) t(ː) k(ː) → b(ː) d(ː) ɡ(ː) / {V,R}_{V,R}
+C {t,d}j → tʃ
+C d → ∅ / n_# (sometimes)
+C b d ɡ → p t k / #_
+C k → s / _n
+C ɡ → k / _# (sporadic)
+C ɡn ɡl → nj lj
+C k ɡ → c ɟ / _{E,j}
+C f → ∅ / _{l,b,v,n,#}
+C f → ∅ / Vː_V
+C fd → dː
+C h → ∅ / _{l,n,r}
+C hw hj → {w,ʍ} ʃ
+C h → x / _i
+C θ → h / #_B
+C θ → ð / V_V
+C θ → t
+C ð → θ / _#
+C ð → ∅ /{a,E}_
+C ð → d / ! V_V
+C sk → {sk,ʃ,ks}
+C s → ∅ / {t,k,r}_l
+C s → ʃ / _Vr ?
+C ɣ → ∅
+C l → ∅ / V_V
+C l → ∅ / _{m,s,k}
+C l → ∅ / _# ?
+C lm → ml (sporadic)
+C lː → ʎ
+C v → w
+C u a e eː → ʌ ɑ ɪ ɛ / _Cː
+C u → ø / _l(ː)
+C u → ʌ / _C{ː,CC}
+C uː → øː / _CC
+C o a → ø ɛ / _(C)(C)i
+C o → ø / _Cr
+C oː → øː / _(C)(C)#
+C oː → u(ː)
+C joː → {u,o,ø} (looks like being in the ultima or the penult may have had something to do with it, but it isn’t clear to me)
+C ɒ → ɔ / _C(ː)C
+C ɒ → ʌ / _r(ː)
+C ɒ → {ɛ,e} / _CːV (V can be a syllabic consonant)
+C ɒ → ɪ / _rC
+C au → (ɔ)u
+C a aː → ɛ øː / _r
+C a → ɔ / _{l,nd}C
+C ja → i
+C æ → eː / _{ð,r}
+C æ → ɛː
+C œ → ɛː / _CC
+C œ → ø / _l
+C œ → iː / _N
+C œ → eː
+C yː → ø / _j
+C yː → i
+C y → {ɪ,i}
+C e iː → ɛ i(ː)
+C ey → eː / _F
+C ey → ɛ / _r
+C ey → ai
+C ei → eː / _C(ː,V)# (V can be a syllabic consonant)
+C e → a / _i
+C i → ɪ / _CC
+C V[- long] → ∅ / _#
+S 17.7.3.1.3 Old Norse to Shetland Norn
+T <p><i>Pogostick Man and Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill</i>, from <a href="http://nornlanguage.x10.mx/index.php?shet_phon">http://nornlanguage.x10.mx/index.php?shet_phon</a>, citing Jakobsen, Jakob, <i>An Etymological Dictionary of the Norn Language</i>
+T <p><i>NB: For the most part, these changes are not in chronological order and are often tendencies more than strict sound-change laws. Further, I’m assuming that 〈ä〉 is /æ/ and that 〈o̧〉 and 〈ȯ〉 are /ɒ/, and since I’m not sure what the conditions are for (apparent) reflexes with long vowels, I’m ignoring the vowel length in the Shetland Norn reflexes.</i>
+C p t k → b d ɡ / V_V (the second V at least can be a syllabic consonant)
+C b d → p t / N_
+C b → v / #_ (sporadic?)
+C lm → ml
+C ∅ → b / m_l
+C nd ld (→ nː lː ?) → ɲ ʎ
+C dj → dʒ
+C ɡ(ː) → dʒ / _iV
+C k ɡ → c ɟ / _E
+C tr → rd
+C pː tː kː → b d {ɡ,ɣ} / V_V
+C tː → {tʲ,dʲ}
+C tj → tʃ / _#
+C tj → ʃ
+C ɡl → lɡ
+C f → v / #_ (sporadic?)
+C f → m / _n
+C f → p / _t
+C v → w / #_
+C n → ∅ / _m#
+C vl → lv
+C θ → {t,d}
+C ð → ∅ / _#
+C ð → d
+C s → ∅ / k_l
+C ∅ → h / #_V
+C h → ∅ / _{V,w,j} (sporadic)
+C h → ∅ / _l
+C h → {∅,h,k} / _r
+C h → {∅,h,k,s} / _n
+C hv → {h,k,s}w
+C hj → ʃ
+C n l → ɲ ʎ / _C
+C nː → ɲ(d)
+C rn {lː,rl} → ɲ ʎ
+C ms → ŋ(k)s
+T <p>r alternates with l
+C {u,o}(ː) a aː {ɒ,œ,y} e i(ː) → {o,ɔ}(i) æ(i) {ɔ,ɒ}(i) {o,ɔ}(i) {æ,e}  / _{Ḱ,Cʲ}
+C u → {o,ɒ} / _CC
+C uː → {u,o,ɒ,ø} (conditioning unclear; it seems the presence of a velar consonant may have helped to retain the quality of /u/)
+C oː → u
+C ɒ → ɛ / _Cː
+C ɒ → ø / _O[+ dental/alveolar]
+C {ɒ,ey} j{u,o,a}ː yː → o ø u / Ḱ_
+C j{u,o,a}ː → ø
+C a → ∅ / C[+ dental/alveolar]_u
+C a → {o,ɔ} / _{K,r} (! K = w ?)
+C aː → wo (dialectal)
+C aː → ɔ(u) / _{l,r}
+C au → {o,ɔ,ɒ} / j_
+C au → j{o,ɔ}
+C y → ə / _r(ː)
+C yː → ø / _O[+ dental/alveolar]
+C æ → e / ! _{Ḱ,Cʲ}
+C e → {o,ɒ} / _w
+C eː → {ɒ,ə} / w_
+C e eː → {æ,ɛ,e} {(j)ɛ,je}
+C ey → ø
+T <p>Final short vowels drop
+S 17.7.4 Common Germanic to Vandalic
+T <p><i>Jaceb Kilpatrick &amp; Pogostick Man</i>, from Wikipedia contributors (2015), “Vandalic language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Vandalic_language&amp;oldid=686359598">https://en.wikipedia.org/w/index.php?title=Vandalic_language&amp;oldid=686359598</a>&gt;
+T <p><i>NB: This is likely incomplete.</i>
+C h → ∅ / #_
+C eː → i / unstressed
+C e → i / ! {w,r,h}_
+C oː → u
+C wː → ɡ
+C w → {ɡw,v} / #_
+C tj → tsj
+C θ ð → t d (not a complete change; apparently due to Latin)
+C z → ∅ (seems to have been complete by the Sixth Century)
+S 17.8 Greek
+T <p>It is entirely possible that I utterly failed to interpret the source documents correctly. If so, please do not hesitate to correct me.
+S 17.8.1 Proto-Indo-European to Aeolian Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → Vːs
+C n → ∅ / _s
+S 17.8.2 Proto-Indo-European to Attic Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C ɑː → æː
+C Vns → Vːs
+C n → ∅ / _s
+C tʃ → t / #_
+C tʃ → tː / medial
+C w → ∅
+T <p>Vowel contraction (on which the author does not elaborate much)
+T <br>Some “metathesis of quality as well as of quantity” with regards to vowels
+C u(ː)(j) → y(ː)(j)
+C æː → ɛː (includes diphthongs)
+C ej ow → eː oː
+C eː → iː / _C
+C j → ∅ / Vː_
+C eː → iː / _V
+C ɛː → eː
+C ɑj → ɛː
+C h → ∅
+C oj → øj → yj (→ yː sometimes)
+C e o → ɛ ɔ
+C pʰ tʰ kʰ → f θ x
+T <p>Pitch-accent lost
+C b d ɡ → v ð ɣ / V_V
+C dz → z
+C Vː → V[-long]
+C Cː → C[-long]
+C ɑu ɛu eu → ɑv ɛv ev
+C ɔ → ∅ / in the suffixes <i>-ios</i> and <i>-ion</i>
+C n → ∅ / _#
+C e → i
+C p t k → b d ɡ / N_
+C y → i
+C ɡ x → j ç / _{ɛ,i}
+C p k → f x / _t
+C ”{i,e}V → j”V
+S 17.8.3 Proto-Indo-European to Boeotian Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → Vːs
+C n → ∅ / _s
+C {eː,ej} ɛː ɑ(ː)j {oj,ɔːj} → iː eː ɛː {y,ø}
+C oː → uː
+S 17.8.4 Proto-Indo-European to Coan Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+T <p><i>NB: This assumes that the adjective “Coan” refers to the “Ceos” Tucker mentions in the source.</i>
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → Vːs
+C n → ∅ / _s
+C æː → ɛː
+S 17.8.5 Proto-Indo-European to Cretan Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → Vːs
+C n → ∅ / _s
+S 17.8.6 Proto-Indo-European to Doric Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → V(ː)s (Tucker says that “[i]n a few Doric dialects the lengthening did not occur”)
+C n → ∅ / _s
+C tʃ → t / #_
+C tʃ → tː / medial
+C h → ∅ (in those “dialects of the western fringe of Asia Minor and the near-by islands”)
+T <p>Vowel contraction (on which the author does not elaborate much)
+S 17.8.7 Proto-Indo-European to Elian Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → Vːs
+C n → ∅ / _s
+C h → ∅
+S 17.8.8 Proto-Indo-European to Ionic Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C ɑː → æː
+C Vns → Vːs
+C n → ∅ / _s
+C tʃ → s / #_
+C tʃ → sː / medial
+C VCw → VːC
+C w → ∅
+C h → ∅ (in Eastern Ionic)
+T <p>Vowel contraction (on which the author does not elaborate much)
+C æː → ɛː
+C ej ow → eː oː happened “in the various Ionic dialects at various dates”
+T <p>Some “metathesis of quality as well as of quantity” with regards to vowels; did not occur to the same degree as it did in Attic
+C u(ː)(j) → y(ː)(j)
+C oː → uː (?)
+C j → ∅ / Vː_
+C eː → iː / _V
+C ɛː → eː
+C ɑj → ɛː
+C h → ∅
+C oj → øj → yj (→ yː sometimes)
+C e o → ɛ ɔ
+S 17.8.9 Proto-Indo-European to Laconian Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+C Vns → Vːs
+C n → ∅ / _s
+C pʰ tʰ kʰ → f θ x
+S 17.8.10 Proto-Indo-European to Mycenaean Greek
+T <p><i>Pogostick Man</i>, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. <i>The American Journal of Philology</i> 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271">https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&amp;oldid=575325271</a>&gt;
+C {Hₓ,m̩,n̩} → a
+C bʱ dʱ ɡʱ → pʰ tʰ kʰ
+C s → h / #_
+C s → h / V_V
+C t → ts / _i
+C j → h
+C kʷ kʰʷ ɡʷ → t tʰ d / _E
+C kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+C kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+C ts → s
+C h → ∅
+S 17.9 Proto-Indo-European to Hittite
+T <p><i>Goatface</i>
+C ḱ ɡ́ ɡ́ʱ → k ɡ ɡʱ
+C bʱ dʱ ɡʱ → p t k
+C kʷ ɡʷ ɡʷʱ → ku ɡu ku
+C t → ts / _{i,e}
+C m → ∅ / _#
+C e(ː) → a(ː) / _h₂
+C e(ː) → a(ː) / h₂_
+C e(ː) → o(ː) / _h₃
+C e(ː) → o(ː) / h₃_
+C h₃ → ∅ / _o <i>“(according to Kortlandt)”</i>
+C h₂ → x (or some sort of dorsal or laryngeal fricative?)
+C o(ː) → a(ː)
+C {uː,eu,au} → u
+C m̩ n̩ r̩ l̩ → am an ar al
+C w → m / u_
+T <p><i>“Changes I’m less sure of”</i>
+C — r → ∅ / #_
+C — r → ∅ / _# <i>“sometimes??”</i>
+C — e(ː) → a(ː) / _R <i>“sometimes??”</i>
+C — e(ː) → a(ː) / <i>“when unstressed?”</i>
+S 17.10 Proto-Indo-European to Proto-Indo-Iranian
+T <p><i>Tropylium</i>, from Kobayashi, Masato (2004), <i>Historical Phonology of Old Indo-Aryan Consonants</i>
+C e → a / _{h₂,h₃}
+C e → a / {h₂,h₃}_
+C p → b / _h₃
+C H → ə / “syllabic”
+C ə → ∅ / #_
+C {h₁,h₃} → *H
+C *H → ∅ / S_
+C Kʷ → K
+C s → ʃ / {u,i,l,r,K,Ḱ}
+C Ḱ → TŠ
+C Bʱ₁P₂ → B₁Bʱ₂ / “includes s ʃ &gt; zʱ ʒʱ”
+C BʱBʱ → BBʱ
+C ptʃ → pʃ
+C ttʃ ddʒʱ → t.ʃ d.ʒʱ
+C t → ∅ / _ʃt
+C d → ∅ / _ʒdʱ
+C tʃʃ → ʃː
+C k ɡ ɡʱ → c ɟ ɟʱ / _e,i,j
+C o → aː / _CV, “does not affect o₂ &lt; eh₃”
+C {e,o,o₂,N̊} → a
+S 17.10.1 Proto-Indo-Iranian to Proto-Indo-Aryan
+T <p><i>Tropylium</i>, from Kobayashi, Masato (2004), <i>Historical Phonology of Old Indo-Aryan Consonants</i>
+C ə → i
+C Sh₂ → S[+ aspirated]
+C h₂ → *H
+C VH → Vː / _{C,#}
+C R̊H → {u,i}R / _V (sporadic)
+C R̊H → {u,i}ːR / _C
+C ʃ ʒ → ʂ ʐ
+C n → ɳ / R(V)_
+C t d(ʱ) n → ʈ ɖ(ʱ) ɳ / C̣_ ! _r
+C s t d(ʱ) n → ʂ ʈ ɖ(ʱ) ɳ / _C̣
+C ls lt ld(ʱ) ln → ʂ ʈ ɖ(ʱ) ɳ / “disputed”
+C s → ʂ / _V{ʂ,ʈ,ɖ(ʱ)}
+C ∅ → a / #_z
+C uʐ aʐ iʐ → uː əː iː
+C əː → oː / w_
+C əː → eː
+C tʃ dʒ(ʱ) → tɕ dʑ(ʱ) → ɕ ɟ(ʱ)
+C tst dzdʱ → tː dʱː
+C k → ∅ / #_t
+C p → ∅ / #_st
+C ɟʱ → ɦ
+C dʱ → ɦ / (unclear environment)
+C bʱ → ɦ (very rare)
+C Vm → Ṽ / _(#){s,ɕ}
+C n → ɲ / ɟ_
+S 17.10.1.1 Proto-Indo-Aryan to Central Middle Indo-Aryan
+T <p><i>Pogostick Man</i>, from Shukla, Shaligram (1974), “Phonological change and dialect variation in Middle-Indo-Aryan”. In Anderson, J., and C. Jones (Eds.), <i>Historical Linguistics</i> II:391-401.
+C C(C) → ∅ / C_#
+C VN VC[-nas] → V[+nas] Vː / _#
+C a{i,j}(a) a{u,w}(a) → e o
+C j w → dʒ b / V_V
+C C → C[+voiced] / V_V
+C {bʱ,dʱ,ɡʱ} {j,v} → h ∅ / V_V
+C Vm → Vv → V[+nas]v / _V
+C e o → i u / _#
+C Vː → V[-long] / _#
+C ah → o 
+C ɽ → i
+C ʂ → x / k_
+C {ʂ,ç} → s
+C v → ∅ / {t,d}_
+C C₁C₂ → C₂C₂ / V_V
+C Cn → CC / V_V ! C = dʒ
+C dʒɲ → ɳː / V_V
+S 17.10.1.2 Proto-Indo-Aryan to Eastern Middle Indo-Aryan
+T <p><i>Pogostick Man</i>, from Shukla, Shaligram (1974), “Phonological change and dialect variation in Middle-Indo-Aryan”. In Anderson, J., and C. Jones (Eds.), <i>Historical Linguistics</i> II:391-401.
+C C(C) → ∅ / C_#
+C VN VC[-nas] → V[+nas] Vː / _#
+C a{i,j}(a) a{u,w}(a) → e o
+C j w → dʒ b / V_V
+C C → C[+voiced] / V_V
+C {bʱ,dʱ,ɡʱ} {j,v} → h ∅ / V_V
+C b {d,dʒ,ɡ} → v j / V_V
+C Vm → Vv → V[+nas]v / _V
+C e o → i u / _#
+C Vː → V[-long] / _#
+C ah → e 
+C ɽ → i
+C kʂ → hk
+C ʂ s → s ç
+C r → l
+C v → ∅ / {t,d}_
+C C₁C₂ → C₂C₂ / V_V
+C Cn → CC / V_V ! C = dʒ
+C dʒɲ → ɲː / V_V
+S 17.10.1.3 Proto-Indo-Aryan to Northwestern Middle Indo-Aryan
+T <p><i>Pogostick Man</i>, from Shukla, Shaligram (1974), “Phonological change and dialect variation in Middle-Indo-Aryan”. In Anderson, J., and C. Jones (Eds.), <i>Historical Linguistics</i> II:391-401.
+C C(C) → ∅ / C_#
+C VN VC[-nas] → V[+nas] Vː / _#
+C a{i,j}(a) a{u,w}(a) → e o
+C j w → dʒ b / V_V
+C C → C[+voiced] / V_V
+C {bʱ,dʱ,ɡʱ} {j,v} → h ∅ / V_V
+C Vm → Vv → V[+nas]v / _V
+C e o → i u / _#
+C Vː → V[-long] / _#
+C ah → o 
+C ɽ → i
+C kʂ → tʃː
+C {ʂ,ç} → s
+C sC → Ch
+C v → ∅ / {t,d}_
+C C₁C₂ → C₂C₂ / V_V
+C Cn → CC / V_V ! C = dʒ
+C dʒɲ → ɳː / V_V
+S 17.10.1.4 Proto-Indo-Aryan to Western Middle Indo-Aryan
+T <p><i>Pogostick Man</i>, from Shukla, Shaligram (1974), “Phonological change and dialect variation in Middle-Indo-Aryan”. In Anderson, J., and C. Jones (Eds.), <i>Historical Linguistics</i> II:391-401.
+C C(C) → ∅ / C_#
+C VN VC[-nas] → V[+nas] Vː / _#
+C a{i,j}(a) a{u,w}(a) → e o
+C j w → dʒ b / V_V
+C C → C[+voiced] / V_V
+C {bʱ,dʱ,ɡʱ} {j,v} → h ∅ / V_V
+C Vm → Vv → V[+nas]v / _V
+C e o → i u / _#
+C Vː → V[-long] / _#
+C ah → o 
+C ɽ → i
+C kʂ → tʃː
+C {ʂ,ç} → s
+C tv dv → p b
+C C₁C₂ → C₂C₂ / V_V
+C Cn → CC / V_V ! C = dʒ
+C dʒɲ → ɳː / V_V
+S 17.10.1.5 Proto-Indo-Aryan to Vedic Sanskrit
+T <p><i>Tropylium</i>, from Kobayashi, Masato (2004), <i>Historical Phonology of Old Indo-Aryan Consonants</i>
+C {s,ʂ} → h / _#C[- voice]
+C {s,ʂ} → r / _#C[+ voice]
+C l → r
+C ɖ(ʱ) → ɭ(ʱ)
+C sɕ ɕʂ → ɕː ʂː
+C sː ʂː ɕː → t.s t.ʂ t.C
+C t.ʂ t.ɕ → kʂ cʰː
+C cʰː → cʰ / C_
+C bzʱ → ps
+C {pʂ,cʂ,ɟʐʱ,ɡʐʱ} → kʂ
+S 17.10.1.5.1 Vedic Sanskrit to Classical Sanskrit
+T <p><i>Tropylium</i>, from Kobayashi, Masato (2004), <i>Historical Phonology of Old Indo-Aryan Consonants</i>
+C ɭ(ʱ) → ɖ(ʱ)
+C H → ∅
+C au aːu ai aːi → au oː ai eː / ! _V
+C w → v
+S 17.11 Proto-Indo-European to Proto-Slavic
+T <p><i>Hwhatting</i>
+T <p><i>NB: “Not in chronological order”</i>
+C bʱ dʱ {ɡʱ,ɡ́ʱ} ɡʷʱ → b d ɡ ɡʷ
+C Kʷ ḱ ɡ́ → K s z
+C s → x / {i,u,r,k}_
+C k ɡ x → tʃ ʒ ʃ / _{e(ː)(i),i(ː)}
+C {a,o,ə} → e / j_
+C {a,o,ə} → o
+C i u → ь ъj
+C iː uː → i ɨ
+C u → ь / j_
+C e(ː)i → i
+C {ai,oi} → i / j_
+C {ai,oi} → æː
+C {aːi,oːi} → {æː,a} (the former seems to be more common)
+C {a(ː)u,o(ː)u} e(ː)u → u ju
+C e → ь / _jV
+C e → o / _wV
+C w → v
+C l̩ r̩ → {ьl,ъl} {ьr,ъr}
+C {m̩,n̩} → {ẽ,õ} / _C$
+C m̩ n̩ → {ьm,ъm} {ьn,ъn}
+C æː → a / “After palatal fricatives and affricates”
+C {e(ː),i(ː)} {a(ː),o(ː),u(ː)} → ẽ õ / _N$
+C oi o → i ъ / “Sometimes in final syllables”
+C {O,N} → ∅ / _$
+C k ɡ x → ts dz s / _{æː,i}
+C k ɡ x → ts dz s / “After some syllables with front vowels”
+C sj zj → ʃ ʒ
+C kj ɡj xj → tʃ ʒ ʃ
+S 17.11.1 Proto-Slavic to Polish
+T <p><i>Xiądz Faust</i>, in <a href="http://pittmirg.ovh.org/inne/psc.pdf http://pittmirg.ovh.org/inne/psc.pdf">http://pittmirg.ovh.org/inne/psc.pdf http://pittmirg.ovh.org/inne/psc.pdf</a>, mainly citing Klemensewicz <i>et al.</i> (1955), “Gramatyka historyczna języka polskiego”, and Dubisz and Długosz-Kurczabowa (2003?), “Gramatyka historyczna języka polskiego”
+T <p><i>NB: The original document heavily uses Slavistic notation as opposed to IPA; I’ve done the best I could in figuring this stuff out but be warned of possible errors.</i>
+C sk x → ɕtɕ ɕ / _E
+C x → ɕ / E_
+C ɛl → lɔ / T_T “in certain cases (mostly after a PSl. palato-alveolar”)
+C ɔl ɔr ɛl ɛr → lɔ rɔ lɛ rɛ / T_T
+C ɔr ɔl → ra la / #_T “in syllables with long vowels”
+C ɔr ɔl → rɔ lɔ / #_T
+C C → Cʲ / _E ! /j ɕ ʑ
+C j → lʲ / {p,b,m,v}_ (sporadic)
+C ɛ ɛ̃ ɛː → ɔ ɔ̃ a / _C[-palatalized +dental] (also sporadically before plain non-dentals)
+C ɛː → ɛ
+T <p>Havlik’s law:
+C — {ь,ъ} → e / iambic counting from U# or a syllable not containing a yer
+C — {ь,ъ} → ∅] / in even syllables counting iambic from U# or a syllable not containing a yer
+T <p>— “[H]owever: in the vicinity of *j the development of yers did not comply with the aforementioned law”
+C ъ → aː / _r
+C ъl → ɔ(ː)ɫ / P_
+C ъl → ɛɫ / K_
+C ъl → ɫu / else
+C ьl → ɫu / C[+dental]_
+C ьl → ɛɫ / P_C[+dental -palatalized]
+C ьl → il / P_
+C ьl → ɔ(ː)ɫ
+C ь → aː / r_C[+dental -palatalized]
+C ьr → i(ː)ʐ → {ɛ(ː)r,ɛ(ː)ʐ} → {ɛr,ɛʐ}
+C {ɛ̃,ɔ̃} → ã
+C a ɛ i ɔ u ɨ ã → aː ɛː iː ɔː uː ɨː ãː / _{C/U}[+voiced][lost yer] (i.e., a voiced consonant or a cluster with one)
+C ajɛ → ɛː in adjectives, aː in verbs
+C {aja,ɔja} {ɔjɛ,ɨjɛ} ɨjɛ → aː ɛː iː
+C {ɛ(ː)jɛ,ьjɛ,ɔjɛ,ujɛ,ɨjɛ} → ɛː
+C {ɔjɔ̃,ɔ̃jɔ̃,ьjɔ̃} → ɔ̃ː
+C ьjь ъjь → i ɨ
+C jь → i / utterance-initially (cf. English utterance-initial glottal stops before vowels)
+C ь ъ → i ɨ / _j
+C ji → i / #_
+C {aja,ɛja,ьja,ɔja} → aː
+C iji ɨjɨ → i ɨ
+C ɔvi → ∅
+C O[+voice] → O[-voice] / _# (unless followed by some type of voiced consonant, be it any type of consonant or just an obstruent—this differs by location)
+C ɔ → ɔː / _{r,l} (sporadic, perhaps analogical)
+C ∅ → h / _ъ
+C Mobile stress → initial stress → penultimate stress (in most areas)
+C V → ∅ / unstressed (sporadic)
+C i → ∅ / _# “in the infinite and imperative desinences. . .some verbs have never been affected due to a potential ‘difficult’ cluster that would result, instead they got an analogical final -j extension”
+C tsi ʐi → tɕ ʐ / V_
+C i u → u i / {lʲ,j}_ (sporadic)
+C tʲ dʲ sʲ zʲ nʲ rʲ l lʲ → tɕ dʒ ɕ ʑ ȵ r ɫ l (this last probably not before /i/)
+C iː uː ɨː → i u ɨ
+C ã → ɛ̃ / short only
+C ãː → ã → ɔ̃
+C aː ɔː ɛː → ɒ o e
+C Vː → V in certain frequently-used words
+T <p>Sporadic (de)nasalization of vowels; “there were certain environments which favoured nasality changes: in the vicinity of nasal consonants. . .and before sibilants”
+C {i,ɨ} → ɛ / _C[+rhotic]
+C k ɡ → kʲ ɡʲ / _ɛ where the vowel is from a yer or a borrowing
+C kɨ ɡɨ → kʲi ɡʲi
+C ʃi ʒi tʃi dʒi ɕi ʑi → ʂɨ ʐɨ ʈʂɨ ɖʐɨ tsɨ ʒɨ
+C ʃ ʒ tʃ dʒ ɕ ʑ → ʂ ʐ ʈʂ ɖʐ ts ʒ
+C r̝ → ʂ / C[-voiced]_
+C r̝ → ʂ / _C[+voiced]
+C ŕ → ʐ / else
+C ɛ → ɔ / _ɫ (if the vowel was from a yer)
+C {ɛ,a} → ɔ (sporadic)
+C V → ɛ (sporadic, analogical)
+C ɫ → w
+C ɒ e → a ɛ
+C o → ɔ / _N
+C o → u / else
+C u → ɔ (rare, sporadic)
+C pʲ mʲ fʲ → p m f / _#
+C {i,ɨ} → ∅ / _jV when unstressed
+C ɛ̃ → ɛ / _{#,l,ɫ}
+C ɔ̃ → ɔ / _{l,ɫ}
+C ɔ̃ → ɔ / _# (in some regions or dialects)
+C ɛ̃ ɔ̃ → ɛ̃N ɔ̃N / _{S,A}
+C ɛ̃ ɔ̃ → ɛɰ̃ ɔɰ̃ / _F[-palatal]
+C ɔ̃ → ɔɰ̃ / _# (in standard registers/pronunciations)
+C ɛ̃ ɔ̃ → ɛj̃ ɔj̃ / _F[+palatal]
+C ȵ → j̃ / _F
+C n → ŋ / _S[+velar] (regional)
+T <p>“The following sections are structured according to respective sound change types without much chronology, as the sound changes tend to sporadic, irregular or inconsistent or to be trends spreading over considerable time spans.”<br>
+C Cʲ → C / _C[+dental] with developments of yers in ablaut environments
+C Cʲ → C in select words due to prestige influence of Czech in the Middle Ages
+C Cʲ → C in select words otherwise, possibly by analogy
+C t → r / tV_
+C n → m / {b,p}{l,r,ʐ}V_
+C j → ∅ / _ɛ “in participial and deverbal forms originally with alveolopalatal consonants in the onsets of two consecutive syllables”
+T <p>Oscillations involving:
+T <br>— Dentals and postalveolars
+T <br>— Postalveolars and alveolopalatals
+T <br>— Voicing
+C OR → RO / V_C
+C RO → OR / C_V
+C vC → Cv / _V
+C Cv → vC / _C
+C tɕts ʑr̝ → jts jr̝
+C ɕtɕ → js / _{t͜s,s}
+C zʐ → ʐɖʐ
+C ʑ z → dʑ dz / _v
+C ∅ → d / r_z
+T <p>Regressive voicing/devoicing of obstruents in consonantal clusters
+C v r̝ → f r̥ / C[-voiced]_
+C v r̝ → f r̥ / _{C[-voiced],#}
+C r̝̊ r̝ → ʂ ʐ
+C Lv → L[-voiced]f / O[-voiced]_ “for many speakers”
+C v → ∅ / x_o
+C {xv,pv} → f
+C plv → pf
+C p → ∅ / #_p
+C ʈʂs → ts
+C {z,s,ʂ} → ∅ / _sC
+C x → ∅ / _r “in the word ‘robak’”
+C r̝ → r / {ɕ,ʑ}_
+C ʐr → ʑr
+C ɕr̝ ʑr̝ → ʂr ʐr / “‘szron’ and ‘żreć’”, respectively
+C t → ∅ / s_{ɫ,w}
+C ʈʂ → t / _r̝
+C ɕ → ∅ / tr̝_tɕ
+C ɡ → ∅ / _d
+C w → ∅ / {r,b}_
+C d → ∅ / ɫ_ɲ
+C d → ∅ / r_ts
+C d → ∅ / _n “in arch. ‘jeno’”
+C ∅ → t / s_r “in ‘stręczyć’”
+C st ʂʈʂ → z ʐ / _b
+C {b,p} → ∅ / _n “in verbs in -nąć”
+C v → ∅ / _stv
+C t → ∅ / ʈʂ_v in “czworo”
+C s → ∅ / _ɫza in “słza”
+C trk → kr / in the name of the river “Skrwa”
+C zdʲ stʲ → {ʑ,ɕ} {s,ɕ} / _n
+C dʲ → ∅ / r_n
+C stʲ → ɕ / _l
+C slʲ → ∅ / _s
+C pv → f
+C ʈʂ → ʂ / _p
+C stʲkl → ɕtɕkl → {ɕ,s}kɫ → ʂkɫ
+C dz ts → d͜z t͜s
+C C[+sibilant]P → C[+alveolopalatal] / _C[+coronal]
+C C[+sibilant]P → C[+dental]
+C w → ∅ / C_#
+C w → ∅ / C_C (sporadic)
+T <p>“Oscillations between dental and alveo[lo]palatals” / _C
+C n → s → ɕ / k_ɛ̃ where the vowel was from Proto-Slavic
+C n → s / k_Vn
+C d → ɡ / _n
+C ʈʂ → t / _r
+C ɕ → ∅ / t_ɕtɕ
+T <p>“Insertion of epenthetic vowels” in some situations, typically one of /ɛ u/, the latter written as either 〈u〉 or 〈ó〉
+T <br>Epenthetic d ɡ appears in some circumstances
+C Pʲ → P / _C
+C rʲ → r / _{s,t͜s,l,w,n,ɲ}
+C tʲ dʲ → t d / _{l,n,ɲ,r,ʐ}
+C ɕ ʑ → s z / _C (sometimes)
+S 17.11.2 Proto-Slavic to Old Russian
+T <p><i>Hwhatting</i>
+T <p><i>NB: “Not in chronological order”</i>
+C {t,d} → ∅ / V_lV
+C or ol er el → oro olo ere ele / _$
+C mj pj bj → mlʲ plʲ blʲ
+C tj dj → tʃ, ʒ
+C kt ɡd → _E
+C ẽ õ → ja u
+C je → o / #_
+C je → o / V_ (sporadic)
+C j → ∅ / #_u
+C j → ∅ / V_u (sporadic)
+C jь → i
+C ∅ → j / #_a
+S 17.12 Proto-Indo-European to Proto-Italic
+T <p><i>Pogostick Man</i>, from <a href="http://gillesquentel.org/docs/PIE_to_Italic_C.pdf">http://gillesquentel.org/docs/PIE_to_Italic_C.pdf</a> and <a href="http://gillesquentel.org/docs/PIE_to_Italic_V.pdf">http://gillesquentel.org/docs/PIE_to_Italic_V.pdf</a>
+T <p><i>NB: This is likely incomplete.</i>
+C p → {p,kʷ}
+C ḱ ǵ → k ɡ
+C ǵʰ gʷʰ → ɡʰ xʷ
+C bʰ dʰ gʰ → pʰ tʰ dʰ → ɸ θ x
+C s → z / medial (I’m assuming between vowels or when *s voiced in PIE)
+C eu → ou
+S 17.12.1 Proto-Italic to Proto-Latino-Falsican
+T <p><i>Pogostick Man</i>, from <a href="http://gillesquentel.org/docs/PIE_to_Italic_C.pdf">http://gillesquentel.org/docs/PIE_to_Italic_C.pdf</a> and <a href="http://gillesquentel.org/docs/PIE_to_Italic_V.pdf">http://gillesquentel.org/docs/PIE_to_Italic_V.pdf</a>
+T <p><i>NB: This is likely incomplete.</i>
+C x → h
+C ɡʷ → w
+C ɡʰ → f / #_
+C ɡʰ → {d,h,ɡ}
+C {ɸ,θ} → f / #_
+C ɸ θ → b {d,b} / V_V
+C z → r
+C xʷ → f
+C xʷ → {w,ɡʷ}
+C l̥ r̥ → ol {or,er} / _#
+C m̥ n̥ → em en
+C e → {e,i}
+S 17.12.1.1 Proto-Indo-European to Latin
+T <p><i>Mecislau</i>, from Ramat, Anna Giacrole and Paolo Ramat, <i>The Indo-European Languages</i>, and other sources
+C e o → i u / _ŋ
+C e → o / _ɫ
+C o → u / _{mb,mk,ɫ}
+C o → e / w_{r,s,t}
+C oː → uː / _r
+C aj → ai → eː (in rustic dialects)
+C aj → ai → ae
+C oj → oi → oe → uː
+C aw → oː (in rustic dialects)
+C aw → au
+C {ew,ow} → ou → uː
+C V → i / %(C)(C)_% when unstressed
+C V → o / %(C)(C)V_% when unstressed 
+C V → e / %(C)(C)_%r when unstressed (with some exceptions)
+C V → {i,u} / %(C)(C)_%P when unstressed
+C a o → e u / %(C)(C)_C(C)% when unstressed
+C a → e → i / %(C)(C)_ŋ when unstressed
+C a → e → u / %(C)(C)_ɫ when unstressed
+C e → u / %(C)(C)_ɫ when unstressed
+C ai → ei → iː / %(C)(C)_ when unstressed
+C ei oi ou → iː eː uː / %(C)(C)_ when unstressed
+C {i,o} → e / _#
+C {i,e} → ∅ / _# (sometimes)
+C a → e / _C(C)#
+C e → i / _{s,t}#
+C o → u / _C(C)# ! {u,w}_
+C {ai,ei,oi} → ei → iː / _(C)(C)#
+C Vː → V[-long] / _{m,(n)t,l,r}#
+C Vː → V[-long] / _#
+C j → i / C_
+C w → u / t_
+C e → o / _w
+C e → o / w_
+C w → ∅ / s_o
+C m̩ n̩ → em en
+C n̩ː → n
+C l̩ l̩ː r̩ r̩ː → ol l or r
+C bʱ → h / #_ (in rustic dialects)
+C {bʱ,dʱ,ɡʷʱ} → f / #_
+C h → ∅ / b_
+C t → k / _l
+C t → ∅ / C_#
+C t → d / V_
+C dw → b
+C d → ∅ / Vː_#
+C d → ∅ / C_
+C d → l “in many dialects”
+C dʱ → b / rV_
+C dʱ → b / _Vr
+C dʱ → b / _l
+C dʱ → b / uː_
+C dʱ → d
+C ḱ ɡ́ → k ɡ
+C ɡʱ → ɡ / ŋ_
+C ɡ → ∅ / _h
+C kʷ → ∅ / C_C
+C kʷ → k / _{o,i,C}
+C ɡʷ(ʱ) → ɡu / ŋ_
+C w → ∅ / ɡV_{l,r}
+C ɡʷ → v
+C ɡʷʱ → f / _r
+C ɡʷʱ → v / V_V
+C s → z → r / V_V
+C s → θ → f / #_r
+C s → θ → b / _r
+C s → z / _C[+voiced]
+C V → Vː / _zC[+voiced]
+C z → ∅ / _C[+voiced]
+C p…kʷ → kʷ…kʷ
+C V₁…V₂ → V₂…V₂ (rare)
+C V → Vː / _S[+voiced]{S[-voiced],F[-voiced]}; “(i, e, and o sometimes bypass this)”
+C S[+voiced] → S[-voiced] / _{S[-voiced],F[-voiced]}
+C S[-voiced] → S[+voiced] / _N
+C s → z / _{N,l,r}
+C V → Vː / _z{l,r}
+C z → ∅ / _{l,r}
+C S → f / _f
+C {t,d} → s / _s
+C {p,b} {t,d} → m n / _{m,n}
+C {k,ɡ} → ŋ / _n
+C mː → n / {W,Vː}_
+C {d,n,r} → l / _l
+C n → r / _r
+C s → z → l / l_
+C s → z → r / r_
+C n → l / l_
+C V → Vː / _{t,d}t
+C {t,d}t → tst → sː
+C ∅ → t / sː_r
+C ∅ → p / m_{s,t,l}
+C sː → s / _#
+C sː → s / {W,Vː}_
+C l → r → _Vl
+C l → r / lV_ “(in suffixes with l if root already has l)”
+C r…r → r…∅
+C {n,d}…r → r…r
+C Vː → V / _C(C)# “(irregular: often before -m, -t, -nt, but never before ?s)”
+C V → {Vː,V[+nas]} / _n{f,s}
+C n → ∅ / V[+nas]_
+C C₁C₂C₃C₄ → (C₃)C₄
+C C₁C₂C₃ → C₁C₃
+S 17.12.1.1.1 Classical Latin vs. Vulgar Latin
+T <p>“The following relate to the changes of vowels as found in the evolution to the written medieval languages of Iberia, Gallia and Italia (Anglo-Norman, Old Spanish, etc.). The Latin of Africa, Sardinia and the easternmost parts of the Empire exhibited different mergers.”
+C {e,i} → j / C_V when unstressed
+C {e,ai} → ɛ
+C {i,eː,oi} → e
+C iː → i
+C o → ɔ
+C {u,oː} → o
+C uː → u
+C aː → a
+C m → n / _# “(in certain common monosyllabic words, as well as some common compounds of them)”
+C m → ∅ / _#
+C h → ∅
+C w → β
+C ɛ ɔ → e o / when unstressed
+C j → ʝ / #_V
+C j → ʝː / V_V
+C “In contrast, Romanian exhibits u, uː → u (and ultimately also ɔ, oː → o); and Sardinian and African Latin underwent a straight merger of the vowels by length without considering quality (e, eː → e; i, iː → i; u, uː → u; etc.)”
+S 17.12.1.1.2 Latin to Catalan
+T <p><i>Mecislau</i>
+T <p><i>NB: Due to problems when the board migrated to a different system, a lot of the special characters were replaced with 〈?〉. In many cases these have been replaced with 〈∅〉 because it was likely that this was what was meant, but conditional 〈?〉 has either been left alone or attempted to have been filled in from context. In some cases, conditional 〈?〉 may have been used to mark stress or syllable boundaries. Take such changes with a grain of salt and use at your own risk.</i>
+C h → ∅
+C n → ∅ / _s
+C {m,n,t} → ∅ / _#
+C V → ∅ / ”V%C_L(C)V(C)# (irregular)
+C V → ∅ / ”V%L_C(C)V(C)# (irregular)
+C V → ∅ / ”V%s_t(C)V(C)# (irregular)
+C u → w → ∅ / (“when in unstressed penult or between first and tonic syllables; irregular”)
+C iː → i / stressed
+C iː → i / _%”V
+C {i,eː} e → {e,ɛ} {ɛ,e} / stressed
+C {i,eː,e} → e / _%”V
+C i → j / ”V_#
+C uː → u / stressed
+C uː → u / _%”V
+C au → a / _%”u
+C {u,oː} o → o ɔ / stressed
+C {u,o(ː)} → u / _%”V in East Catalan
+C {u,o(ː)} → o / _%”V else
+C u → w / ”ɛ_#
+C aː → a
+C oe → {e,ɛ}
+C ae au → e ɔ / stressed
+C ae au → e o / _%”V
+C o → u / _a
+C o → u / _%”V (irregular)
+C VV → Vː (“For outcomes of word-final vowels, see down below”)
+C ndj → ɲ
+C dj → dʒ → ʒ
+C ∅ → e / #_sC
+C l → ∅ / {o,u}_CV
+C l → w / V_CV (“although l was usually restored later”)
+C mn → nː → ɲ
+C p b t d k ɡ → β {β,w} ∅ {j,w} ɣ {j,∅,ɡ} / V_rV
+C ŋ → ɲ / _{i,e}
+C p b → b w / V_lV (the latter is irregular)
+C {kl,ɡl} → ʎ / V_V (the latter is irregular)
+C sk → ʃ / V_{i,e}
+C p k → ∅ j / V_tV
+C k → ∅ / Vn_tV
+C ks → ʃ / V_V
+C k → j / _s#
+C ɡn tj → ɲ ∅ / V_V
+C stj → ʃ
+C tj → s / C_
+C sj ssj jn → js jʃ ɲ / V_V
+C mnj → {mni,ɲ} / V_V
+C lj rj kj ɡj → ʎ jr ts ʒ / V_V
+C {bj,vj} → wʒ / _%”V
+C b → v / V̈%_j
+C ja → je / #_ (irregular)
+C V → ∅ / _%”V (rare)
+C ∅ → {e,o} / CL_#
+C ∅ → {e,o} / rː_#
+C a → e / “in the penult”
+C V → ∅ / ”V%_(C)(C)V(C)# (“irregular; e is kept before n”)
+C b → v / V_V
+C p t → b d / V_V
+C f → v / V_V (irregular)
+C s → z / ”V%V_V
+C s → ∅ / V_V%”V
+C k ɡ → ∅ {∅,ʒ} / V_{i,e} (ɡ → ʒ is learned)
+C ɡ → ∅ / V_V%”V
+C k j → ɡ ʒ / V_V
+T <p>“These next two changes are awkward - Basically, when the final vowel drops off down below, the newly-final d should become w; BUT d should also have become z and disappeared before the final vowels drop off, leaving a dilem[m]a... I’m not certain how this should be [interpreted]”
+C — d → z → ∅ / V_V
+C — d → w / _V#
+C iː → ∅ / _#
+C {i,e(ː),ae} → ∅ / _(C)#
+C {u(ː),o(ː)} → ∅ / _#
+C V → ∅ / “between first and tonic syllables; except when C_CC, _n”; “if there are multiple vowels between the initial and tonic syllables, the vowel directly before the tonic is usually dropped” ! V = a
+C w → ∅ / u_#
+C j ɡj ts z n → tʃ i w s ∅ / _#
+C t → ∅ / V_sV
+C {b,v} → w / V_#
+C d → t / _#
+C l → ʎ / #_
+C k → ts → s / #_{i,e}
+C ɡ → ʒ / #_{i,e}
+C j → dʒ → ʒ / #_
+C kʷ ɡʷ → k ɡ / #_{i,e}
+C kʷ → k / C_V
+C kʷ → ɡ / V_{i,e}
+C kʷ → k / #_a%”V
+C kʷ → ɡw / V_a
+C kʷ → kw / #_”a
+C ɡʷ → ɡw / #_a
+C ɡʷ → ɡ / C_{i,e}
+C ɡʷ → ɡw / C_a
+C b → m → ∅ / Vm_V
+C n → r → br / m_
+C k → w / V_rV
+C {b,v} → w / V_tV
+C ɡ → ∅ / V_dV
+C lː nː → ʎ ɲ
+C ʎ → l / ”i_
+C C → ∅ / C₁_C₂ ! C₂ = L
+C {a,o} → ∅ / #_ (rare)
+C ɔ → o / _N$C
+C e → ɛ / _v
+C o → u / _{ɲ,nk,ŋ} when stressed
+C e → i / _{nk,ŋ} when stressed (irregular)
+C aj → ej → ee → e (irregular)
+C aj → ej / _ʃ when stressed (irregular)
+C ɛj ɔj → jɛj uei / i {u,ui} / stressed
+C ɛ → e / ! _{rː,l,rC[-labial],nr} or _ ? w#
+C e → ɛ (in Eastern Catalan)
+S 17.12.1.1.3 Latin to French
+T <p><i>pharazon</i>
+T <p><i>NB: The vowels here marked 〈ó〉 and 〈ò〉 seem to have had some sort of open-close distinction similar to /o ɔ/.</i>
+T <p>Vulgar Latin:
+C — h → ∅
+C — V0V0 → V0ː
+C — n → ∅ / _{f,v,s}
+C — r → s / _s
+C — {m,n} → ∅ / _# in polysyllables
+C — m → n / _#
+C — u → ∅ / CC_V
+C — w → ɡu / “from Germanic loanwords”
+C — V → ”V / ”VSr_
+C — V → ”V / _C*”{i,e}V
+C — {i,e} → j / _V
+T <p>Stressed vowels:
+C — aː → a
+C — (a)e → è
+C — {eː,i,oe} → é
+C — iː oː → i ó
+C — o → ò
+C — u → ó / !_iː
+C — uː → u
+T <p>Initial vowels (first vowel of a word):
+C — aː → a
+C — {e(ː),i,ae,oe} → e
+C — iː → i
+C — {o(ː),u} → o
+T <p>Final vowels:
+C — aː → a
+C — {e(ː),i,ae,oe} → e
+C — iː oː → i o
+C — u(ː) → o / except _V (?)
+C k ɡ → tj dj / _E
+C è → iɛ / in U[+open]
+C è → iɛ / _C#
+C è → ɛ / in U[+closed]
+C ò → uo → uɛ / in U[+open] ! _N
+C ò → ɔ / in U[+closed]
+C dj → dʒ / r_
+C d → ∅ / _j
+C j → ∅ / V_”E
+C j tj → dʒ ts / #_
+C j → dʒ / V_V (rare)
+C ∅ → s / t_j
+C t → s / s_j
+C {ɡn,nj} → ɲ
+C nk → ɲ / _t
+C V → ∅ / in the unstressed penult
+C V → ∅ / intertonic ! V = a
+C a → ə / intertonic
+C ∅ → b / m_{r,l}
+C ∅ → d / {n,l,ɲ,z_r
+C ∅ → t / s_r
+C k ɡ → t d / {n,r}_r
+C n → r / {ɡ,p}_
+T <p>“[T]wo obstruents in contact with different voicing assimilate to the voicing of the second”
+C C → ∅ / C₁_C₂ ! C₂ = {r,l}
+C t → s / _{n,m}
+C {kl,ɡl,lj} → ʎ
+C {p,b} {t,d} → v ð / V_{V,r}
+C v → ∅ / V_B
+C p → b / _l
+C ð → ∅ / _r
+C (t)s → (d)z / V_V
+C k → js / V_sV
+C k → j / _s#
+C {k,ɡ} → ∅ / V_B
+C {k,ɡ} → ∅ / B_a
+C {k,ɡ} → j / _{a,C}
+C kʷ → {v,u} / V_E
+C kʷ → j{v,u} / V_a
+T <p>“[N]ote that the [following] clusters are the only case where a consonant does not receive intervocalic treatment before /j/”:
+C — (k)kj → ts
+C — ɡ → ∅ / _j
+C — pj → tʃ
+C — {b,v}j → dʒ
+C — m{ɲ,j} → ndʒ
+C V”e → ”Vi
+C V0V0 → V0
+C ∅ → e / #_sC
+C k ɡ → tʃ dʒ / _a
+C t → ∅ / {ʃ,s}
+C d → ∅ / _{z,ʒ}
+C ɛ ɔ → iɛ uɛ / _{Cj,jC}
+C ∅ → j / {ʃ,ʒ,sj,zj}”{a,é}_ in U[+open]
+C sːj zj rj → jsː jz jr
+C j → ∅ / s_ (sː_?)
+C ɛ → ɛa / _l{C,#}
+C l → u / _{C,#}
+C l → ∅ / {i,u}_
+C {lːe,lːo} → u / {e,o}_# “[this is actually an analogical development, but it applies as regularly as a sound law]”
+C (ɛ)au → ɔ
+C é → ɛi / in U[+open]
+C é → ɛ / in U[+closed]
+C ó → ou → ɛu / in U[+open]
+C ó → ɔ / _N
+C ó → ou / in U[+closed]
+C e → ə / #(C…)_(%…)” in U[+open]
+C e → ɛ / #(C…)_(%…)” in U[+closed] or _V (?)
+C o → {ou,ɔ} “(the outcome fluctuates, but ɔ is often the result of analogy rather than strict sound change; always ou before another vowel)”
+C a → ə / #{tʃ,dʒ}_(%…)” in U[+open]
+C a → ɛ / in U[+open] “(but a following ʎ creates a [closed] syllable)”
+C kʷ ɡʷ → k ɡ
+C C0C0 → C0
+C t → ∅ / V_#
+C ɛ → i / _C(C…)i#
+C V → ∅ / _# “(except in monosyllables or after another vowel)” ! V = a
+C a → ə
+C V → ə / _{CC,tʃ,dʒ} ! _{nt,nɡ,mp,rt,rd}
+C s → ∅ / _C
+C {p,b} → ∅ / _{t,d}
+C v → ∅ / _C
+C v → ∅ / C_
+C ð → ∅
+C uɛ → ɛu
+C ai → e / _#
+C ai iɛɪ → ɛ i
+C ou ɛu u uɛi → u œ y yi
+C {ei,ɔi} → oi / C[-nas]
+C ɔ → u / _”V
+C V[-high] → ə → ∅ / _V “(except that a is kept before o)”
+C ɲ → in / _{C,#}
+T <p>V{n,m} / V[+nas] / _{C,#}
+C ɛ̃ → ã
+C {aı̃,eı̃} → ɛ̃
+C ỹ → œ̃
+C O[+voiced] → O[-voiced] / _#
+C {t,s} → ∅ / _#
+C k → ∅ / V[+nas]_#
+C {n,m} → ∅ / C_#
+C j → ∅ / {ʃ,ʒ}_V[-nas]
+C ʎ r → j ʁ
+C oi → wɛ → wa
+C oı̃ → wɛ̃
+T <p>“([pharazon has] omitted the loss of ə in various contexts, since it often resurfaces)”
+S 17.12.1.1.4 Vulgar Latin to Italian
+T <p><i>Dewrad</i>, from Boyd-Bownam, P. <i>From Latin to Romance in Sound Charts</i>
+T <p><i>NB: Dewrad says, “It should be noted that due to my source they are not in any sort of chronological order, nor do they indicate some of the more sporadic changes.”</i>
+C r → ∅ / a_ju#
+C tVk → dʒ / unstressed
+C au → u / #_ (sporadically, e.g. audire → udire)
+C au → o
+C k ɡ → tʃ dʒ / _E
+C kVl → kːj / unstressed
+C kt → tː
+C ɛ → jɛ / unstressed ! _{dʒ,ʎ,ɲ}
+C ɡ → ∅ / a_V
+C j → dʒ / #_
+C j → dʒ / V_V
+C {dj,ɡj} lj {nj,ɡn} → dʒ ʎ ɲ
+C ɔ → uo / stressed ! j_ or _{dʒ,L}
+C b → v / V_
+C l → j / #C_
+C C → Cː / V_jV
+C sj → dʒ
+C {t,d,k,m,n,s} → ∅ / _#
+C r → ∅ / _# (in polysyllables only)
+C taːte → ”ta / _#
+C t k → d ɡ / V_r
+C {skj,stj,sːj → ʃ
+C tj ks w → ts sː ɡw
+S 17.12.1.1.5 Latin to Portuguese
+T <p><i>Mecislau</i>
+T <p><i>NB: Due to problems when the board migrated to a different system, a lot of the special characters were replaced with 〈?〉. In many cases these have been replaced with 〈∅〉 because it was likely that this was what was meant, but conditional 〈?〉 has either been left alone or attempted to have been filled in from context. In some cases, conditional 〈?〉 may have been used to mark stress or syllable boundaries. Take such changes with a grain of salt and use at your own risk. Further, Mecislau gives some dual-output changes, which distinguish between vulgar and “semi-learned” outcomes.</i>
+C h → ∅
+C rs → sː
+C n → ∅ / _s
+C V0V0 → V0ː
+C V → ∅ / ”V%L(C)(C)V(C)# (irregular)
+C V → ∅ / _L(C)(C)V(C)# (irregular)
+C V → ∅ ”V%s_t(C)V(C)# (irregular)
+C u → w / _V (between first and stressed syllables)
+C w → u / _”V
+C w → ∅ / _V
+C au → a / _%”u
+C au → o
+C e → iː / ”_%ɪː#
+C iː {i,eː} e → i e ɛ / stressed
+C iː {i,e(ː)} → i e / _%”V
+C iː → ∅ / {k,s}_#
+C {i(ː),e(ː),ae} → e / _#
+C uː → u
+C uiː → ui / _#
+C {u,oː} o → o ɔ / stressed
+C {u,o(ː)} → o / _%”V
+C {u(ː),o(ː)} → o → u / _#
+C aː oe → a e
+C ae → ɛ / stressed
+C ɛ ɔ → e o / _(”u)#
+C {olt,okt} → ujt → ut
+C aɫ → o
+C ɫ → w / V_Ca
+C o → u / _(”V)
+C e → ∅ / el_#
+C V → a / _{n,r}(C)V(C)# (irregular)
+C V → V[+nas] / _N$C when stressed
+C ɔ̃ → õ
+C N → ∅ / V[+nas]_$C ! C = S
+C V → V[+nas] / _N$V
+C V → V[+nas] / #N_ (rare)
+C N → ∅ / V[+nas]_$V
+C {ã,ãe,õe} → ão / _#
+C V[+nas] → V[-nas] / unstressed
+C V[+nas] → V[-nas] / in U#
+C V0[+nas]V0[-nas] → V0[+nas]
+C ı̃ → iɲ
+C e V → o ∅ / _? (irregular)
+C e → o / _m”V (irregular)
+C V → ∅ / _”V (irregular)
+C e → ∅ / {l,n,r,s,k}_#
+C e → ∅ / ”{i,e}_#
+C e → i / _(C)(C)V(C)#
+C {e,i} → ∅ / {l,m,r}_ when between #U and U[+stress]
+C {e,i} → ∅ / k_t when between #U and U[+stress]
+C o → ∅ / _{r,l} when between #U and U[+tonic]
+T <p>“[I]f there are multiple vowels between the initial and tonic syllables, the vowel directly before the tonic is dropped”
+C k → ts → s / #_{i,e}
+C k → ɡ / #_{a,r} (rare)
+C ɡ → ɡʲ → dʲ → dʒ → ʒ / #_{i,e}
+C j → dʒ → ʒ / #_
+C pl → {ʃ,pr} / #_
+C l → r / b_
+C fl → {ʃ,fr} / #_
+C {fl,skl} → ʃ
+C nɡi → ɲ
+C s → ʃ / V_C[-voiced]V
+C s → ʒ / V_C[+voiced]V
+C kl → kʎ → tʃ → ʃ / #_
+C {kl,ɡl} → ʎ
+C ɡ → ∅ / #_l
+C kʷ → kw / #_”a
+C kʷ ɡʷ → k ɡ / #_{i,e,o}
+C kʷ → ɡ / V_{i,e}
+C kʷ → k / VC_{a,i,e}
+C kʷ → ɡw / V_a
+C ɡʷ → ɡw / #_
+C ɡʷ → ɡw / C_a
+C b → v / V_{V,r}
+C d → ∅ / V_V
+C ɡ → {∅,ʒ} / V_{i,e} (ɡ → ʒ is learned)
+C ɡ → j / V_r
+C pl bl p t → br {br,l} b d / V_V (bl → l is learned)
+C p t k → b d ɡ / V_r
+C p → ∅ / V_{t,s}V
+C k → j / V_tV
+C k → ∅ / Vn_tV
+C ks ɡn tj → ʃ ɲ {z,s} / V_V (tj → s is learned)
+C tj → s / C_V
+C dj → dʒ → ʒ / V_V
+C dj → dz → ts → s / r_V
+C ndj → nts → ns → ɲ / V_V
+C sj → jʒ / V_V
+C j → ∅ / i_ʒV
+C sːj (m)nj lj rj → jʃ ɲʎ jr / V_V
+C kj → ts → s / V_V
+C ɡj → {ʒ,j} / V_V (ɡj → j is learned)
+C pj {bj,vj} → jb jv / V_V
+C mj → jm (irregular)
+C C0C0 → C0 / ! C = r
+C C → ∅ / C₁_C₂ ! C₂ = L
+C k → j / _s#
+C f → v / V_V (irregular)
+C s l → z ∅ / V_V
+C a → ∅ / ”ɔ_#
+C sk k → jʃ z / V_{i,e}
+C k → ɡ / V₁_V₂ ! V₂ = ɔ
+C j → {∅,ʒ} / V_V (j → ʒ is learned)
+C b → v / VL_V
+C m → ∅ / _n
+C {e,i} → ∅ / {L,N}_(C)(C)V(C)#
+C o → ∅ / _(C)(C)V(C)#
+C e → j / {a,o,u}_
+C a → e / _j when stressed
+C o → u / _ɲ when stressed
+C V0V0 → V0 (irregular)
+C d → ∅ / V_V (in Portugal)
+S 17.12.1.1.6 Vulgar Latin to Old Provençal
+T <p><i>Pogostick Man</i>, from Grandgent, Charles Hall (1905), <i>An outline of the phonology and morphology of old Provençal</i>, Revised Edition
+T <p><i>NB: Use at your own peril. Trying to put a chronology to this is sort of like what I imagine undergoing a root canal would be like, as is figuring out the conditioning on a lot of these things because of the convention Grandgent uses. Nevertheless, I have triedâand probably largely failed. In any case the sections regarding the development of the vowels are placed first, because the source does that and other Romance changes posted here do similarly, and the grouping of the consonants is in large part informed by the surce. Also, I use % here to denote a syllable boundary because I didn’t want to have to open yet another window so I could throw a sigma into my document.</i>
+T <p>Stress shift: Secondary stress shifts to two syllables away from the penult. If the secondary tonic precedes the tonic, that vowel is considered stressed for the purpose of subsequent sound changes, and at some point the intervening vowel drops. Vowel changes assume the changes in Vulgar Latin as listed elsewhere in this thread.
+C VN → Vː / _S (except for the prefixes con-, in-); I’m assuming this change happened in Vulgar Latin and then vowel length went to quality
+T <p>STRESSED VOWELS
+C — ɪ → e
+C — ʊ → o (this change seems to have happened later, hence is listed separately)
+C — ɔ → y / _{u,P,k,ɡ,i} (in northwestern dialects)
+C — ɔ → ɥe / _{u,P,k,ɡ,i} (in western dialects, Limousin, and Auvergne)
+C — ɔ → ɥo / _{u,P,k,ɡ,i} (in Languedoc)
+C — ɔ → {ɥe,ɥo,ɔ} / _{u,P,k,ɡ,i} (in southern dialects)
+C — a → a / _N (Rouergue, Limousin, Auvergne, Dauphiné)
+C — a → a / _# in monosyllables and oxytones (Rouergue, Limousin, Auvergne, Dauphiné)
+C — a → å (I have no idea what is going on here. Grandgent seems to distinguish an open and close /a/, and I have listed his open a as /å/, which seems to have been distinct from /ɔ/, but beyond this section it doesn’t really seem to matter very much)
+C — å ɛ ɔ → a e o / _N (in Limousin and neighboring regions, the last two particularly in Limousin, Languedoc, and Gascon, though when _ɲ this change may have been blocked)
+C — ɛ ɔ → jɛ wɔ (intermittent, “least common in the southwest”)
+C — e → i / _V (and possibly V_?)
+C — e → i / _(C…)i{C(C…)V,#}
+C — ɛ → jɛ / _{u,i,ʎ,rʲ,ʃ,ʒ,j,tʃ,dʒ} (except in some northern and western dialects, or if this u ← l or if this i ← ð)
+C — ju → jeu
+C — o → y / _{tʃ,dʒ,it,id} (did not occur in Dauphiné)
+C — o → y / _ɲ (in northern and western dialects)
+C — o → y / _i# (in Bordeaux, Auvergne, and some of Languedoc)
+C — ɔ → {ɔ,we} (in southwestern dialects)
+C — u → y
+C — o → u (during the literary period)
+T <p>UNSTRESSED VOWELS
+C — E → ∅ / _e
+C — B → ∅ / _o
+C — E → j (presumably in the vicinity of another vowel)
+C — V → ∅ (though /a/ seemed to resist this)
+T <p>INITIAL-SYLLABLE VOWELS
+C — {a,œ,e,i} → e (here, 〈œ〉 denotes the reflex of the Latin vowel written this way, not a front rounded vowel)
+C — u → o
+C — au → a / _(C…)u
+C — V → ∅ / _r (seemed to be an intermittent change)
+T <p>— Lots and lots of analogical formations<br>
+T <br>INTERTONIC VOWELS
+C — V → ∅ (again, /a/ seemed to resist this change, which was itself generally blocked by analogy)
+T <p>PENULT VOWELS
+C — V → ∅ / “penult of paroxytones”, though /a/ often remained “as an indistinct e”, probably /ə/
+T <p>— V often remained when {tʃ,dʒ,j}_, especially if CC_, or when {(k)s,sː,sj}_
+T <br>— V is retained when P_C[+dental]
+C — CVK → CVj (intermittent if C was a resonant)
+C — V → ∅ / lv_r (dialect-dependent)
+C — e → i / _(C…)i(C…)#
+T <p>FINAL VOWELS
+T <br>— (Again, /a/ seems to be a persistent exception to these)
+C — V → ∅ / R_(C…)
+T <p>— Grandgent remarks that /i/ was probably the last vowel to drop out
+C — a → o in most dialects except Gascon and Languedoc; final -as remained in “Limousin and some others”
+C — /i/ and /u/ remain when ”V_ (then u is subject to the changes listed above—u → y, &amp;c.)
+C — e u → e o / _nt#
+T <p>— -os remains “in the extreme east”
+T <br>— Final -i remains “as late as the 12th century” in some regions (Aude, Tarn, Aveyron, Corrèze, and some pockets of Haute-Garrone)
+T <br>— Epenthesis of /e/ in 2<span class="smallcaps">sg</span> “of some verbs”
+C — V → “indistinct e” (probably /ə/) if dropping it would create ugly consonant clusters:
+T <p>—— C_L, P_C[+dental], C_tʃ, C_k, C_m, C_n where “originally separated by the vowel of the penult” (proparoxytones)
+T <br>—— Ḱ_r (paroxytones)
+T <br>—— Where the cluster would be unwieldy otherwise, apocope happened
+T <br>—— Final /(m)bj mnj pj mj/ “required a supporting vowel” (dialect-dependent)
+C — V → e “in many late words”
+C K → ∅ / _l (not always, but this was a general change)
+C v → b / r_ (sporadic)
+C h → ∅
+C d → ∅ / V_V (seems to have happened in the north and northeast at some point)
+C b d ɡ → β ð ɣ / V_V
+C βj → j (in forms of <i>habeo</i> and <i>debeo</i>)
+C k ɡ → tʃ dʒ / _E
+C tʃ → ts (sometimes)
+C ɡ → ∅ / V_(VC…)”V
+C j → ∅ / V_”E
+C N → ∅ / _#, in polysyllables
+C kʷ ɡʷ → k ɡ / _B
+C rs → sː
+C sː → s / Vː_
+C p t k s → b d ɡ z / V_V (this b → v?)
+C ∅ → i / #_sC
+C w → v → ∅ / _u (“restored by analogy in many words”)
+C w → v → ∅ / _”o
+C w → v → β
+C β → w / V_C
+C w → ∅ / C_B (when from earlier B?)
+C k → ∅ / _s{C,#} (the latter in polysyllables only)
+C {d,ɡ} → ∅ / _j
+T <p>Loan phonemes:
+T <br>— Loaned /b/ did not lenite
+T <br>— Loaned /k/ did not palatalize
+C — Loaned w → ɡw
+C Original z (/ts/?) → dj → j
+T <p>Greek /k/ shows up variously as /k ɡ/
+C pʰ → f
+T <p>Some reanalysis of initials as medials if a prefixed form was reanalyzed as a single morpheme
+C (s)k ɡ → (s)tʃ dʒ / #_a (in the north and northeast)
+C tʃ → ts → s / #_
+C j → dʒ / #_ (but not in Béarn)
+C f → h (in Béarn and Gascon)
+C β → b (in Béarn, Gascon, and Languedoc)
+C β → v (though sometimes → ɡw instead if analogy interfered)
+C kʷ ɡʷ → kw ɡw (in western dialects)
+C kʷ ɡʷ → k ɡ (else)
+C ∅ → k / #s_l
+C i → e / #_sC
+C b {d,dz,dʒ} z ʒ ɡ → p {t,ts,tʃ} s ʃ k / _(s)#
+C tʃs → {ts,tʃ} (varies)
+C j → i / _(s)#
+C ð → ∅ / _#
+C ð → t / _s#
+C β → u / V_(s)#
+C β → {∅,f} / C_(s)# (the latter is rare)
+C n → ∅ / V_# (did not occur in extreme western areas, some northern areas, the southeast, and the east)
+C n → ∅ / _s# (except for eastern and southeastern dialects)
+C n → ∅ / r_(s)#?
+C kː → tʃ / _a (in the east and northeast)
+C lː → l (in the south)
+T <p>rː~r stuff—not sure what was going on here, but it seems like this distinction lingered on into the literary period, but the two may have been in the process of merging
+C mn → mpn → nː (dialectal)
+C Cː → C
+C ɡ → k / B_ (your guess is probably better than mine)
+C ɡ → {k,j} / V_ (if /j/ resulted, it dropped after /i/; forms with k are “most persistent in the west” and more common overall)
+C l → w / V_s
+C ms ns → mps nts (sporadic?)
+C {p,b} → ∅ / R_s# (unless blocked by analogy)
+C ts → s / _# (Provence, Limousin, some Languedoc and Gascon)
+C β → ∅ / when pretonic and immediately adjacent to a back vowel
+C β → b / V_V (in western and some central dialects)
+C β → v (otherwise)
+C tʃ → i / _C
+C tʃ → i / C_
+C tʃ → jdz → jz / V_V (in the south and northwest)
+C tʃ → dz → z / V_V (otherwise)
+C ð → i / C_
+C ð → i / _C ! _s#
+C ð → z (except in some northern and eastern dialects where → ∅)
+C ɡ → j / _a (in the north and east; further → dʒ in the north)
+C ɡ → ɡ / _{o,u/y}
+C ɡ → j → dʒ / “[b]etween the last two vowels of a proparoxytone”, though it dropped early in some dialects
+C dʒ → j
+C l → u / _s# (in many dialects)
+C s → r / _n (in a few dialects)
+C j → dʒ / _”E (in the west)
+C j → ∅ / _”E (else)
+C j → i / _C
+C j → dʒ / V_V (did not occur in the northeast and some northern dialects)
+C β → u / _l
+C {t,d}l {k,ɡ}l → lː ʎ
+C ∅ → b / m_l
+C p j → b i / _l
+C p k tʃ b ɡ β j → b ɡ i {b,u,u→y→i} ∅ {u,u→y→i} i / _r
+C {t,d} → ð → i / _r
+C ð → ∅ / au_
+C ∅ → d / z_r
+C ∅ → b / m_r
+C ∅ → t / s_r
+C βw tw → wː dw → ɡʷ ɡʷ → ɡ ɡ
+C {d,k}w → ɡʷ → ɡ
+C (kʷ → ɡʷ → ɡ ?)
+C {l,r}w {n,ŋk,ŋɡ}w → lɡʷ ŋɡʷ → lɡ ŋɡ
+C pw → upw → up → ub
+C w → ∅ / s_ ?
+C βj → {udʒ,uj} (in northern dialects)
+C β → u / _j (in western dialects)
+C β → {b,v} / _j (in southern and eastern dialects)
+C ktj klj → is ʎ
+C {tʃ(ː),kʷ}j → ts
+C dVɡ (n)dVɡ → dʒ(?) ndʒ
+C l{tj,tʃj} ldʒ → lts ldz → uts udz → us uz
+C lː{j,Vdʒ} lnj → ʎ ɲ
+C lvj → lbj → ubj
+C j → ∅ / n_# (in many dialects)
+C nj → ɲ
+C mbj → {mbj,mdʒ,ndʒ}
+C mnj → ɲ (Limousin, as well as extreme eastern and southwest dialects)
+C mnj → ndʒ (else)
+C mj → {mj,ɲ}
+C {ntʃj,ndj} → nts → ns
+C {ndj,ndʒj} ndʒ → ɲ {ɲ,ndʒ}
+C p → b / _rj
+C ptj → ts → s
+C pj → ptʃ → tʃ (except in western and some southern dialects)
+C rtʃj → rts (→ rs ?)
+C rdj rVɡ → rdz rdʒ
+C rdʒ → {rdʒ,rdz(→ rz)}
+C rtj → rts → rs
+C rːVɡ rːj → rdʒ ir
+C rtVɡ → {rdʒ,rts(→ rs)}
+C rtj → rts → rs
+C v → {v,b} / r_j
+C rj → rʲ → ir / V_V
+C rj → rʲ → r / _#
+C {sːj,stʃj,stj} → ʃ → is (except in the west or extreme east, where the outcome was some flavor of (i)(t)ʃ)
+C sj → ʒ → (i)(d)ʒ (in some northeastern, northern, and western dialects)
+C sj → ʒ → {r,z} (rare)
+C sj → ʒ → iz (the usual outcome)
+C tVɡ trj → dʒ ir
+C tːj → ts → s
+C tj → tʃ → dj → djʒ (?) → dz (in the north and west) or idz (in the south and east)—medial (i)dz became (i)z; i-less forms “prevail in the literary language” and seem to have become common if the dz follows the stress
+C l → u / _{t,s} (Languedoc)
+C l → u / _{d,s} (Rouergue)
+C l → u / _{t,d,s} (else)
+C ndt ndtʃ ntʃ nkt nf → n{d,t} {nts,ndz(→ nz),ndʒ} n(t)s {ɲ,(i)nt,ntʃ} {nf,fː(→ f)}
+C nt nd → {∅,n} ∅ / _# (in some Languedoc and Gascon areas)
+C nd → n / _# (in western areas and for some speakers of Limousin)
+C d → t / n_#
+C rtʃ rdtʃ → r(t)s {rdz(→ rz),rts,rdʒ}
+C rdɡ → r{ɡ,dʒ} / _a
+C t → ∅ / rd_
+C t → ∅ / r_m (sometimes)
+C stʃ → s (in some northern and northeastern dialects)
+C stʃ → (i)(t)ʃ (for western and extreme eastern regions)
+C stʃ → is (otherwise)
+C k → ∅ / s_b (sporadic?)
+C {p,t} → ∅ / s_m (sporadic?)
+C p → ∅ / s_t
+C stɡ → s{ɡ,dʒ}
+C bk → pts / _a
+C b → {∅,u} / _rɡ
+C b → ∅ / _s{t,k}
+C b → {∅,b} / _t
+C b → ∅ / _ts
+C β → u / _k
+C βtʃ → u{ts,dz} → u{s,z}
+C βt βd → pt bd (in the west)
+C βt βd → ut ud (else)
+C ktʃ → (i)tʃ (in western and extreme eastern dialects)
+C ktʃ → its → is (else)
+C tʃ k → {i,s} {∅,k} / _m
+C kt ɡd → it id (in the north, northeast, and southwest)
+C {tʃ,k}t ɡd → tʃ dʒ (else)
+C dtʃ → ts (in Auvergne and some western areas)
+C dtʃ → dʒ (for some southeastern and southwestern speakers)
+C dtʃ → dz → z (else)
+C ɡ → ∅ / _m
+C ɡn{d,t} → ŋn{d,t} → ɲ{d,t} → {(i)nd,ɲd,ndʒ} or t(ʃ)
+C ɡn → ŋn → ɲ
+C ksk → stʃ / _a (in the north and northeast)
+C k → ∅ / _sk (else)
+C ks → ʃ → s / _m
+C ksː → is
+C p → ∅ / _f
+C pk → ptʃ / _a
+T <p>The outcome of ps varied; some dialects preserved it, while others changed it to (i)ʃ (typical of the west), us (the east), or is
+C pt → {ut,it} “in a few words”
+C p → ∅ / _t “except in parts of Languedoc and Gascony”
+C td → tː → t
+C jd → {dʒ,id}
+T <p>Some dialects dropped all final k, while others only dropped it when B_#, changing it to i when {a,E}_#
+C {d,l} → ∅ / _#
+C t → ∅ / _# ! “in the preterit of verbs”, though it tended to drop “in strong preterits”
+T <p>The outcome of final nt was usually n, but in the extreme north and some areas of the south, the full cluster was kept as part of the ending -ant; further, “in some dialects the n fell after o, u”
+S 17.12.1.1.7 Vulgar Latin to Rhaeto-Romance
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Rhaeto-Romance languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Rhaeto-Romance_languages&amp;oldid=607581179">https://en.wikipedia.org/w/index.php?title=Rhaeto-Romance_languages&amp;oldid=607581179</a>&gt;
+T <p><i>NB: These are probably very incomplete and too general, but they seem to be the key distinguishing features of Rhaeto-Romance.</i>
+C ɛ e → ej je
+C a → e / stressed, usually when Ḱ_
+C uː → y (→ i in most descendants, with the exception of Engadine)
+C a V → e (= /ə/?) ∅ / in final syllables (though Friulian preserves the ending -is)
+C k ɡ → tʃ dʒ / _a (note the similarity with some varieties of Old Provençal)
+T <p>/pl fl kl/ preserved
+T <br>Germanic loaned /w/ preserved—<i>i.e.</i>, it did not become /ɡw/
+C C[+ voiced] → ∅ / V_V (only for obstruents?)
+C C[- voiced] → C[+ voiced] / V_V
+T <p>Final /s/ preserved
+S 17.12.1.1.8 Latin to Romanian
+T <p><i>pharazon</i>, from Jensen, <i>A Comparative Study of Romance</i>, as well as other sources
+C h → ∅
+C V0V0 → V0ː
+C n → ∅ / _{f,v,s}
+C r → s / _s
+C {m,n,s} → ∅ / _# in polysyllables
+C m s → n i / _#
+C u → ∅ / CC_V
+C V → ”V / ”VSr_
+C V → ”V / _(C…)”{i,e}V
+T <p>“Stressed vowels (note the difference from the French development)”:
+C — aː → a
+C — (a)e → ɛ
+C — eː,i,oe → e
+C — iː o(ː) u(ː) → i o u
+T <p>Word-initial vowels:
+C — aː → a
+C — {e(ː),i,ae,oe} → e
+C — iː → i
+C — {o(ː),u} → o
+T <p>Word-final vowels:
+C — aː → a
+C — {e(ː),i,ae,oe} → e / _#
+C — iː → i
+C — {o(ː),uː} → o
+C — u → o / ! V_
+C s → i / #(C…)V_#
+C k → ∅ / _s#
+C {s,t} → ∅ / _#
+C kʷ ɡʷ → p b / V_a
+C ɡ → m / _n
+C w → ∅ / {k,ɡ}_
+C k ɡ → tʃ dʒ / _E
+C ɛ → ie
+C t d s → ts dz ʃ / _i
+C o e → u i / _N
+C a → ɨ _N ! _{nː,mn}
+C i → ∅ / OL_e
+C e → a / i_(C…){a,e}#
+C i → ∅ / {ts,dz,S}_V
+C li → lj / _V
+C l → lj / _i
+C lː → ∅ / _i
+C ”elːa → e”a / _#
+C {b,v} → ∅ / V_{V,t}
+C l → r / V_V
+C m → u / a_nV
+C b → u / V_{l,r}
+C p → ∅ / _s
+C c → p / _{s,t}
+C {sc,st} → ʃt / _F
+C s → ʃ / _kl
+C c → ∅ / n_t
+C kj ɡj → tʃ {j,∅} (ɡj → ∅ is rare)
+C Pj → ɥ
+C {sj,stj,sːj} → ʃ
+C j → s / t_
+C j → z / rd_
+C dj → ʒ / _”B
+C dj → z / V_V
+C {n,l} → ∅ / _j
+C ja → e / r_#
+C j → ∅ / r_
+C d → ∅ / _z
+C l → j / {k,ɡ}_
+C a → e / C[+palatal]_#
+C a o → ə u / ”U…_#
+C e → ə / ”U…P_(C…)V# ! V = i
+C u → ∅ / o_e
+C e → ə / ou_#
+C u → ∅ / ! {OL,”V}_#
+C a → a / #(C…)V…C[+palatal]_…”U
+C a o → ə u / #(C…)V…_…”U
+C e → i / #(C…)V…_n…”U
+C e → ə / #(C…)V…{t,d,n}_…”U
+C e → ə / P”_(C…)B
+C e → ∅ / P_a
+C e → ə / #{r,P}_…”U
+C o → u / #C…_…”U
+C a → ə #C(C…)_…”U
+C {t,d} → ∅ / n_#
+C Ci → Cʲ / _# ! R…R_#
+S 17.12.1.1.9 Latin to Sardinian
+T <p><i>qwed117</i>, “mainly” from <a href="http://www.sardegnacultura.it/documenti/7_25_20060427093224.pdf">http://www.sardegnacultura.it/documenti/7_25_20060427093224.pdf</a>
+C Vː → V[- long]
+C e → i / C_V
+C i → j / V_V
+C i → j / _V
+C {b,v,w} → ∅ / V_V
+C au ai → o e
+C h → ∅ / {#,C}_
+C m → ∅ / _#
+C ∅ → i / _s (“[m]ainly Logudorese”)
+C nd {lː,ld} → ɳɖ ɖː / V_V
+C t → k / s_l (sporadic)
+C l → ∅ / rk_ (sporadic)
+C r → l / _C (sporadic)
+C l → r / C_ (sporadic)
+C {i,j} → dʒ / Vr_V (“dialectal”)
+C v → b / #_
+C S[- voice] → S[+ voice] / V_”V
+C kw ɡw → pː bː / #_ (“[o]nly Logudorese”)
+C w → ∅ / #k_V
+C k → ts / _i
+C {p,k}s → sː
+C o → u / _k (possibly restricted in occurrence)
+C k → ∅ / _t ?
+C l{i,j} → lː → {ts,dz,ldz,dʒ,lː} (“varies”)
+C e → ∅ / u_#
+C t → d / V_rV
+C sk → sː
+C {i,j} → ɡ / #_e
+C d → ∅ / V_{i,j}
+C n{i,j} t{i,j} → ndʒ ts / _V
+C d → r / V_V (“[s]ome Campidanese”)
+C b d ɡ → β ð ɣ / “except in Nuorese”
+C ɡn → nː
+C r → urː / #_e / Logudorese
+C r → arː / #_(j)B / Logudorese
+S 17.12.1.1.10 Vulgar Latin to Spanish
+T <p><i>? and Serafı́n</i>, the former citing Penny, Ralph (2002), <i>A History of the Spanish Language</i>, 2nd Ed. Cambridge University Press; and Lipski, John (1994), <i>Latin American Spanish</i>. Longman Pub Group.
+C b → β / V_V
+C {tj,kj} {tːj,kːj,ptj,ktj,skj} → ts tːs
+C k ɡ → tʃ dʒ → ts dz / _{j,i,e,ɛ}
+C {t,k} → ∅ / _#
+C V → ∅ / C_{r,l} when unstressed and not at a word boundary
+C V → ∅ / {r,l}_C when unstressed and not at a word boundary
+C V → ∅ / C_s when unstressed and not at a word boundary (sporadic)
+C V → ∅ / s_C when unstressed and not at a word boundary (sporadic)
+C {k,ɡ} → x → j / _{t,s,n,l}
+C pt {ɾs,ps} → tː sː
+C ns → s (with a few exceptions)
+C mb mn → mː nː
+C {jl,lj} {jn,nj} {jɡ,ɡj} → ʎ ɲ ʝː
+C bj → ʝː (sporadic)
+C Raising of e {ɛ,a} ɔ o → i e o u; near j, in particular environments:
+C — e → i / _Cj ! C = p
+C — ɛ ɔ u → e o u / _(C)j
+C — a → e / _j
+C oj → we (sporadic)
+C ɛ ɔ → je we
+C ”je.o ”je.a → {”i.o,”jo} ”i.a
+C jt js → tʃ ʃ
+C f → h / ! _{ue,L}
+C ɾj pj → jɾ jp / V_
+C ʎ → ʒ
+C ʝ → {∅,ʒ} (the latter is rare)
+C ʝː → ∅ / E_
+C d → {∅,ð} / V_V
+C ɡ → {∅,ɣ} / V_V
+C p t k s ts → b d ɡ z dz / V_V
+C pː tː kː sː tːs ʝː → p t k s ts ʝ
+C nː lː ɾɾ → ɲ ʎ r
+C kl pl → ʎ {ʎ,tʃ}
+C fl → ʎ (sporadic)
+C V → ∅ / unstressed ! V = a
+C sj → js / V_
+C i u → e o / _(C)#
+C Vɾ → ɾV / C_#
+C e → ∅ / V{d,s,n,l,ɾ}_#
+C d ɡ → ð ɣ / V_V
+T <p>/ʝ/ “gains a fortified [dʒ] allophone” by analogy with the voiced-stop/voiced-fricative allophony in Spanish
+T <br>“Complex resolution of many consonant clusters created with the previous loss of unstressed vowels”:
+T <p>“With deletion or assimilation or both”:
+C — t → ∅ / _m
+C — d → ∅ / _n (sometimes)
+C — mn → ɲ (sometimes)
+C — tst dzd → ts dz
+C — Vdz → ∅ / {nts,ndz,rdz_
+C — ndzVɡ → nɡ
+C — mpVt skVp spVt stVk → nt sp st sk
+T <p>“With dissimilation”:
+C — n → {l,ɾ} / _m
+C — n → {ɾ,l} / nɡ_
+C — n → ɾ / nd_
+T <p>“With metathesis”:
+C — dn dl → nd ld
+C — ml nɾ → lm ɾn (sometimes)
+C — βɣ → wɣ → ɣw
+T <p>“With epenthesis”:
+C — ∅ → b / m_ɾ
+C — mn ml → mbɾ mbl
+C — ∅ → d / n_ɾ
+C t → ∅ / _#
+C /b/ [b], /β/ [b~β] → /b/ [b~β]
+C b → u / _C
+C l → u / _C (sometimes)
+C ts dz → s̪ z̪ 
+C z̪ z ʒ → s̪ s ʃ  
+C ʃ → {x,χ}
+T <p>“None of the following sound changes is universal to all dialects. If the same sound appears twice or more with an apparent contradiction, this accounts for different dialects. In all cases there are dialects that conserve the original sound at the beginning of the 21st century, with the exception of the old phonemic [s̪ - s] distinction (though kept in another way today, as [θ - s] in many parts of Spain).”
+C h → ∅ “(just a reminder: from the f → h change above)”
+C x → h
+C /dɾ/ [ðɾ] → ɾ / V_V
+C ʎ → /ʝ/ (“merged with”)
+C ʎ → j
+C /ʝ/ [ʝ~dʒ] → [ʒ~dʒ]
+C ʒ → ʃ
+C {s̪,s} → /s/ [s̪] “(merged as)” 
+C {s̪,s} → h / _$ 
+C {s̪,s} → h “(in all environments)”  
+C s̪ → θ  
+C {s̪,s} → θ [θ] “(merged as)”  
+C h → ∅ / _d
+C h → ∅ / _tʰ
+C h → ∅ / _$
+C n → ŋ / _#
+C b ɡ → β ɣ / {l,ɾ}_
+C d → ð / ɾ_
+C tɾ → {tɾ̥,tʃ,tʂ}
+C r → {ʐ,χ}
+C l → ɾ / _$
+C ɾ → l / _$
+C s → ɾ / _θ
+C kθ → θː
+S 17.12.2 Proto-Italic to Proto-Sibellian
+T <p><i>Pogostick Man</i>, from <a href="http://gillesquentel.org/docs/PIE_to_Italic_C.pdf">http://gillesquentel.org/docs/PIE_to_Italic_C.pdf</a> and <a href="http://gillesquentel.org/docs/PIE_to_Italic_V.pdf">http://gillesquentel.org/docs/PIE_to_Italic_V.pdf</a>
+T <p><i>NB: This is likely incomplete.</i>
+C t → f
+C ḱ ɡ́ kʷ ɡʷ → k ɡ p b
+C {ɡ́ʰ,x} {ɸ,θ,ɡʷʰ} → h f
+C r̥ → er / _#
+C eu → ou
+S 17.12.2.1 Proto-Sibellian to Oscan
+T <p><i>Pogostick Man</i>, from <a href="http://gillesquentel.org/docs/PIE_to_Italic_C.pdf">http://gillesquentel.org/docs/PIE_to_Italic_C.pdf</a> and <a href="http://gillesquentel.org/docs/PIE_to_Italic_V.pdf">http://gillesquentel.org/docs/PIE_to_Italic_V.pdf</a>
+T <p><i>NB: This is likely incomplete.</i>
+C z → r
+S 17.12.2.2 Proto-Sibellian to Umbrian
+T <p><i>Pogostick Man</i>, from <a href="http://gillesquentel.org/docs/PIE_to_Italic_C.pdf">http://gillesquentel.org/docs/PIE_to_Italic_C.pdf</a> and <a href="http://gillesquentel.org/docs/PIE_to_Italic_V.pdf">http://gillesquentel.org/docs/PIE_to_Italic_V.pdf</a>
+T <p><i>NB: This is likely incomplete.</i>
+C d → rs / V_V
+S 17.13 Proto-Indo-European to Proto-Tocharian
+T <p><i>Nortaneous</i>, from <a href="http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html">http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html</a> and <a href="https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf">https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf</a>
+C Ḱ → K
+C Ch → C / _(V)Ch
+C d → ∅ / _N
+C dz → ∅ / B_
+C dz → ts
+C Kʷ → K / _{C,o,a} ! C = syllabic
+C Kʷ → ɕ / _e(ː)
+C Kʷy → ɕ
+C p {ts,k(ʷ)} m n l r y → pj sʲ ʂ mj ɲ lj rj wj / _{E(:),y}
+C {t,dʱ} → tʲ / _E(ː)
+C {t,dʱ} → ts / _y
+C D(ʱ) → T
+C n̩ → ə → ∅ / C_#
+C R H → uR ɨ / C_{C,#} when syllabic
+C R Hn̩ → ɛR ɨn / #_C
+C H → ɛ / _R, when R = syllabic
+C H → ∅ / V_V
+C h₂e → ə / _#
+C h₂e a → a ɨ
+C {eh₂,aH} aː → aː ɔ
+C h₃e o → o ɛ
+C {eh₃,oH} → oː
+C oː(s,y) oːn → u {u,õ}
+T <p>Something about *õ and umlaut
+C õ oː → o a
+C u → wə / #_
+C u → {ə,u}
+C uh₁ u{h₂,h₃} → uː → wə wɨ
+C i → ə / {P,K(ʷ),s}_
+C Ci → Cʲə
+C s → sʲ / _tʲ
+C ih₁ i{h₂,h₃} → jə jɨ
+C (h₁)e (h₁)eː → jə jɛː / #_
+C Ce Ceː → Cʲə Cʲɛ
+C eH → eː
+C ow aw ew → ɛu au əw
+C oy ay ey → ɛi ai əj
+C ɛ → o / _$B
+C ɛ → ə / _$ɨ
+C ”ɨ ”ə ɨ[- stress] ə[- stress] → ɨ a a ə
+S 17.13.1 Proto-Tocharian to Tocharian A
+T <p><i>Nortaneous</i>, from <a href="http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html">http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html</a> and <a href="https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf">https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf</a>
+C s → ʂ / _t
+C k → p / _{s,ʂ}
+C Cʲj → Cʲː
+C n → j / V_sV ! E_
+C V → j / V_nʲtʲ ! V = E
+C j → ∅ / w_
+C {a,ɛ}i əj → e i
+C {a,ɛ}u əw → o u
+C {ɔ,ɛ} → a
+C V → [+ round] / Kʷ_
+C {kʷ,kw} → k
+C ə → ∅ / _%
+C V → ∅ / _#
+T <p>“[E]penthesis [of /ə/] to break up ‘difficult’ consonant clusters (mostly in the coda?)”
+S 17.13.2 Proto-Tocharian to Tocharian B
+T <p><i>Nortaneous</i>, from <a href="http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html">http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html</a> and <a href="https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf">https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf</a>
+C {a,ɛ}u əw → au u
+C {a,ɛ}i əj → ai i
+C ɔ ɛ → o e
+C w → ∅ / _j
+T <p>Kʷ “usually but not always retained”
+C C[+ coronal]w → Cː
+C mn → nm / V_V
+C s → ∅ / n_#
+C ∅ → t / {N,L}_S
+C ə → ∅ / _%, when unstressed
+T <p>“[E]penthesis [of /ə/] to break up ‘difficult’ consonant clusters (mostly in the coda?)”

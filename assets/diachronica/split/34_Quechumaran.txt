@@ -1,0 +1,192 @@
+S 34 Quechumaran
+T <p>Orr and Longacre (1968) reconstruct Proto-Quechumaran as having the following inventory:
+<
+R 	 Bilabial 	 Alveolar 	 Postalveolar 	 Retroflex 	 Palatal 	 Velar 	 Uvular 	 Glottal
+R  Nasal 	 m 	 n 	 	 	 ɲ
+R Plosive 	 p 	 t 	 	 	 	 k 	 q 	 ʔ
+R Fricative 	 ɸ 	 s 	 ʃ 	 ʂ 	 	 	 χ 	 h
+R Affricate 	 	 ts 	 tʃ 	 ʈʂ
+R Liquid 	 	 r l 	 ʎ
+R Semivowel 	 	 	 	 	 j 	 w
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i 	 	 u
+R Low 	 	 a
+>
+T <p>(From Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555)
+S 34.1 Proto-Quechumaran to Ayachuco
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C pʼ tʼ tʃʼ kʼ qʼ → p t tʃ k q
+C h → ∅ / {p,t,k,q}_
+C q → χ
+C χ → q / n_
+C ts(h) tʃh → tʃ s
+C ʈʂ → s / _K
+C ʈʂ → tʃ / _V
+C ʈʂʼ → tʃʼ
+C ɸ(ʼ,ʰ) → p
+C ʃ ʂ → s h
+S 34.2 Proto-Quechumaran to Bolivia
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C qh → h / _r
+C ph th kh qh → pʰ tʰ kʰ qʰ
+C {k,q} → h / _{C,#}
+C ts {tsh,tʃh} → tʃ tʃʰ
+C tʃ → ʃ / _q
+C tʃʼ → tʃ
+C ʈʂ → s / _K
+C ʈʂ → tʃ / _V
+C ʈʂʼ → tʃʼ
+C ɸ(ʼ) ɸh → p(ʼ) pʰ
+C ʃ → s
+C ʂ → h / _{a,i}
+C ʂ → ∅ / _u
+C χ → qʰ / #_
+C j → ∅ / i_{a,u}
+C j → ∅ / u_ʎ
+S 34.3 Proto-Quechumaran to Cuzco
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C h → ∅ / nq_
+C h → ∅ / #q_{i,u}
+C ph → p / #_VA
+C ph → p / #_aC[+sibilant]
+C pʼ → p/ #_C[+sibilant]
+C ph → p / a_ (?)
+C ph → pʰ
+C kh → k / r_
+C kh → k / #_a
+C kh → k / #_ “in a word with two back vowels”
+C kh qh → kʰ qʰ
+C ts tsh → tʃ tʃʰ
+C tʃ → s / _q
+C tʃh → s / _E
+C {tʃh,tʃʼ} → tʃ
+C ʈʂ → s / _K
+C ʈʂ → tʃ / _V
+C ʈʂʼ → tʃ / n_
+C ʈʂʼ → tʃʼ
+C ɸ(ʼ) ɸh → p(ʼ) pʰ
+C ʃ ʂ → s h
+C χ → qʰ / #_
+S 34.4 Proto-Quechumaran to Huarás
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C pʼ tʼ tʃʼ kʼ qʼ → p t ts k q
+C h → ∅ / p_
+C tʰ → t
+C q → q͡χ
+C ts(h) tʃ → tʃ ts
+C tʃ → ts / _q
+C ʈʂ → s / _K
+C ʈʂ → tʃ / _V
+C ɸ(ʼ,ʰ) → p
+C ʂ → ʃ / _a
+C ʂ → h / _{i,u}
+C ɲ → n
+C aw aj {uj,ij} → uː eː iː
+S 34.5 Proto-Quechumaran to Putamayo
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C pʼ tʼ kʼ qʼ → p t k q
+C p → b / m_
+C t(ʰ) → d / n_
+C tʰ → t
+C k → ɡ / n_
+C k → ɡ / _{L,j}
+C h → ∅ / ts_
+C tʃʼ → tʃ
+C ʈʂ → tʃ / _V
+C ɸ(ʼ,ʰ) → p
+C ʂ → s
+C h → ∅ / #_
+S 34.6 Proto-Quechumaran to Quito
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C q → h / {r,s}_
+C pʼ kʼ qʼ → p k q
+C p → b / m_
+C t(ʰ) → d / n_
+C tʼ → tʰ / #_i
+C tʼ → t
+C k → ɡ / _#
+C k → ɡ / n_
+C k → ɡ / _{L,j}
+C kʼ → h / j_
+C ts → dz / ! #_
+C h → ∅ / ts_
+C tʃ → ʃ / _q
+C tʃh → ʃ
+C tʃʼ → tʃ
+C ʈʂ → ʃ / _K
+C ʈʂ → tʃ / _V
+C ɸ → p / r_
+C {ɸʼ,ɸh} → ɸ
+C ʂ → ʃ
+C χ → h #_
+S 34.7 Proto-Quechumaran to Riobamba
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C q → k
+C qh → kʰ / _i ! _i{ʃ,tʃ}
+C qh → k
+C pʼ tʼ kʼ qʼ → p t k q
+C p → b / m_
+C t(ʰ) → d / n_
+C tʼ → tʰ / #_i
+C k → h / _#
+C k → ɡ / _{L,j}
+C kh → kʰ / #_{i,u}
+C kh → k
+C k ts → ɡ dz / n_
+C h → ∅ / ts_
+C tʃh → ʃ
+C tʃʼ → tʃ
+C ʈʂ → s / _K
+C ʈʂ → tʃ / _V
+C ʈʂʼ → ts
+C ɸ → pʰ / _V
+C ɸ → b / _j
+C s → ʃ / _C[+alveolar]
+C ʂ → ʃ
+C χ → kʰ #_
+C ɲ → n / ! h_i
+C ʎ → ʒ / _{a,u}
+S 34.8 Proto-Quechumaran to Santiago
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C pʼ tʼ tʃʼ kʼ qʼ → p t tʃ k q
+C h → ∅ / {p,t,k}_
+C {k,q} → h / _{C,#}
+C k → c / j_ (?)
+C ts(h) → tʃ
+C tʃ → ʃ / _q
+C ʈʂ → ʃ / _K
+C ʈʂ → tʃ / _V
+C ɸ(ʼ,ʰ) → p
+C ʃ → s / ! i_i or _S
+C ʂ → ∅ / _{a,i}
+C ʂ → h / _u
+C h → ∅ / #_
+C ʎ → ʒ / _{a,u}
+C w → ∅ / V_V
+C w → m / _%N
+C j → ∅ / i_{a,u}
+C j → ∅ / u_ʎ
+S 34.9 Proto-Quechumaran to Tena
+T <p><i>Pogostick Man</i>, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. <i>Language</i> 44(3):528 – 555
+C q(h) → k
+C pʼ tʼ kʼ qʼ → p t k q
+C p → b / m_
+C t(ʰ) → d / n_
+C tʰ → t
+C k → ɡ / n_
+C k → ɡ / _{L,j}
+C h → ∅ / ts_
+C tʃ → ʃ / _C
+C tʃh → ʃ
+C tʃʼ → tʃ
+C ʈʂ → ʃ / _K
+C ʈʂ → tʃ / _V
+C ʈʂʼ → tʃ
+C ɸ(ʼ,ʰ) → p
+C ʂ → ʃ
+C h → ∅ / #_
+C χ → k / #_
+C ɲ → n / _i
+C w → ∅ / #_i

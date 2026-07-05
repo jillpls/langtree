@@ -1,0 +1,37 @@
+S 40 Totozoquean
+T <p>The following inventory is from Brown, Beck, Kondrak, Watters, and Wichmann, with laryngeal modality on the vowels assumed to be distinctive (the authors consider it an option but do not explicitly propose it).
+<
+R 	 Bilabial 	 Coronal 	 Palatal 	 Velar 	 Uvular 	 Glottal 
+R  Nasal 	 m 	 n 	 nʲ
+R Stop 	 p 	 t 	 tʲ 	 k kʲ 	 q 	 ʔ
+R Affricate 	 	 ts
+R Lateral Affricate 	 	 tɬ
+R Fricative 	 	 s 	 ʃ 	 x 	 	 h
+R Lateral Fricative 	 	 ɬ
+R Resonant 	 w 	 l 	 j
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i iː ḭ ḭː 	 ɨ ɨː ɨ̰ ɨ̰ː 	 u uː ṵ ṵː
+R Mid 	 e eː ḛ ḛː 	 ə əː ə̰ ə̰ː 	 o oː o̰ o̰ː
+R Mid-Low 	 	 	 ɔ ɔː ɔ̰ ɔ̰ː
+R Low 	 	 a aː a̰ a̰ː
+>
+T <p>(From Brown, Cecil H., David Beck, Grzegorz Kondrak, James K. Watters, and SÃ¸ren Wichmann, “Linking proto-Totonacan and proto-Mixe-Zoquean”. &lt;<a href="http://www.ualberta.ca/~dbeck/TzEILNXI.pdf">http://www.ualberta.ca/~dbeck/TzEILNXI.pdf</a>&gt;)
+S 40.1 Proto-Totozoquean to Proto-Mixe-Zoquean
+T <p><i>Pogostick Man</i>, from Brown, Cecil H., David Beck, Grzegorz Kondrak, James K. Watters, and SÃ¸ren Wichmann, “Linking proto-Totonacan and proto-Mixe-Zoquean”. &lt;<a href="http://www.ualberta.ca/~dbeck/TzEILNXI.pdf">http://www.ualberta.ca/~dbeck/TzEILNXI.pdf</a>&gt;
+C l → j
+C q → ʔ
+C nʲ tʲ tʃ kʲ → n t s ts k
+C x {ɬ,tɬ} → h j
+C V[+ creaky voice] → V[- creaky voice]
+C ɨ ɔ → ə o
+S 40.2 Proto-Totozoquean to Proto-Totonacan
+T <p><i>Pogostick Man</i>, from Brown, Cecil H., David Beck, Grzegorz Kondrak, James K. Watters, and SÃ¸ren Wichmann, “Linking proto-Totonacan and proto-Mixe-Zoquean”. &lt;<a href="http://www.ualberta.ca/~dbeck/TzEILNXI.pdf">http://www.ualberta.ca/~dbeck/TzEILNXI.pdf</a>&gt;
+C ʔ → ∅
+C nʲ tʲ kʲ k → l tʃ k q
+C h → ∅ / ! #_
+C j → t
+C o o̰ → u ṵ
+C {ə,ɔ} {ə̰,ɔ̰} → a a̰
+C {e,ɨ} {ḛ ɨ̰} → i ḭ

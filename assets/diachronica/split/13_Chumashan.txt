@@ -1,0 +1,45 @@
+S 13 Chumashan
+T <p>Klar (1977) reconstructs the following phonemic inventory for Proto-Chumashan:
+<
+R 	 Bilabial 	 Dental 	 Palatoalveolar 	 Velar 	 Uvular 	 Glottal
+R  Nasal 	 m ˀm 	 n ˀn
+R Stop 	 p pʼ 	 t tʼ 	 	 k kʼ 	 q qʼ 	 ʔ
+R Affricate 	 	 ts tsʼ 	 tʃ tʃʼ
+R Fricative 	 	 s (sʼ) 	 ʃ (ʃʼ) 	 	 	 h
+R Approximant 	 w ˀw 	 l ˀl 	 j ˀj
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i 	 ɨ 	 u
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>Ablaut and vowel harmony appear to have been productive in the proto-language; it is possible that consonant harmony affecting sibilants was also productive. *ɨ may have been a loan phoneme.
+T <p>(<i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;)
+S 13.1 Proto-Chumash to Barbareño
+T <p><i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;
+C R[- glottalized]VˀR → ˀRVR[- glottalized] / _$
+C R[- glottalized]VOʼ → ˀRVO[- ejective] / _$
+S 13.2 Proto-Chumash to Cruzeño
+T <p><i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;
+C k → tʃ “(‘in certain cases’)”
+S 13.3 Proto-Chumash to Inseño
+T <p><i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;
+C tʼ qʼ → t q
+C ˀN ˀw → N w
+S 13.4 Proto-Chumash to Obispeño
+T <p><i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;
+C Sʼ → ʔ
+C q k → {q,k} {k(ʃ),tʲ} (allophonic)
+C {ˀm,ˀn} → {∅,ʔ} (the former is more likely)
+C ˀw → w (may have remained glottalized)
+C ˀj → ∅
+S 13.5 Proto-Chumash to Purisimeño
+T <p><i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;
+C ˀj → ∅
+C qʼ → q
+S 13.6 Proto-Chumash to Ventureño
+T <p><i>CatDoom</i>, from Klar, Kathryn (1977), <i>Topics in Historical Chumash Grammar</i>. &lt;<a href="http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf">http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf</a>&gt;
+C ʔ → ∅ / _#
+C pʼ kʼ qʼ → p k q
+C ˀm ˀn ˀl ˀj → m n l j

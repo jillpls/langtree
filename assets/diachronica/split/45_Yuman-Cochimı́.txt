@@ -1,0 +1,37 @@
+S 45 Yuman-Cochimı́
+S 45.1 Pai
+S 45.1.1 Proto-Pai to Chapai
+T <p><i>Pogostick Man</i>, from Wares, Alan C. (1954?), “Three Pai Dialects of Lower California”. Summer Institute of Linguistics Bartholomew Collection of Unpublished Materials
+C tʃ → ʃ / _{w,i}
+C tʃ → ∅ / _xʷ
+C tʃ → s
+C t → tʃ / ! n_
+C kʷ → k / _#
+C b → p
+C o → u
+C s → ʂ
+C ʔ → ∅ / _{ɲ,j}
+C {w,j} → ∅ / a_
+C Vː → V ?
+T <p>Stress lost?
+S 45.1.2 Proto-Pai to Paipai
+T <p><i>Pogostick Man</i>, from Wares, Alan C. (1954?), “Three Pai Dialects of Lower California”. Summer Institute of Linguistics Bartholomew Collection of Unpublished Materials
+C b → β
+C xʷ → w / tʃ_
+C kʷ xʷ → k x / _#
+C ʃ ɬ → ʂ l
+C i → ə / unstressed
+C n → ∅ / _t
+C ʔ → ∅ / _ɲ
+C aw aj → o e
+S 45.1.3 Proto-Pai to Tipai
+T <p><i>Pogostick Man</i>, from Wares, Alan C. (1954?), “Three Pai Dialects of Lower California”. Summer Institute of Linguistics Bartholomew Collection of Unpublished Materials
+C kʷ xʷ → q χ / _# (the paper calls these “back velars”)
+C b → p
+C i → ə / unstressed
+C u → o / _K
+C t → ∅ / n_
+C tʃ → ∅ / _xʷ
+C ɲj → n ∅ / ʔ_
+C Vː → V (sporadic? conditioned?)
+T <p>Contrastive stress lost?

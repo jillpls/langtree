@@ -1,0 +1,69 @@
+S 24 Macro-Pama-Nyungan
+T <p>Wikipedia gives the following reconstruction for the phonological inventory of Proto-Pama-Nyungan, citing Alpher (2004). The particulars of the presentation have been modified somewhat from that presented in the article.
+<
+R 	 Bilabial 	 Alveolar 	 Retroflex 	 Palatal 	 Velar 
+R  Plosive 	 p 	 t 	 ʈ 	 c (cʲ?) 	 k
+R Nasal 	 m 	 n 	 ɳ 	 ɲ 	 ŋ
+R Rhotic 	 	 r 	 ɽ
+R Lateral 	 	 l 	 ɭ 	 ʎ
+R Semivowel 	 w 	 	 	 j
+>
+<
+R 	 Front 	 Central 	 Back 
+R  High 	 i iː 	 	 u uː 
+R Low 	 	 a aː
+>
+T <p>(From Wikipedia contributors (2014), “Pama–Nyungan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Pama%E2%80%93Nyungan_languages&amp;oldid=605755580">https://en.wikipedia.org/w/index.php?title=Pama%E2%80%93Nyungan_languages&amp;oldid=605755580</a>&gt;, presumably citing Alpher, Barry (2004), “Proto-Pama-Nyungan etyma”. In Bowern, Claire, and Harold Koch (eds.), <i>Australian Languages: Classification and the Comparative Method</i>)
+S 24.1 Paman
+T <p><i>NB: These changes are most likely largely incomplete, especially for languages with fewer changes shown.</i>
+S 24.1.1 Proto-Paman to AritinÅitiÉ£
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C C → ∅ / #_
+C i[-long]C → Cj / #_ ! _i
+C u[-long]C → Cw / #_
+C a[-long]C → Ca / #_ (! _a?)
+C u i → w j / a_ when this a is a result of metathesis (?)
+C Vː → V[-long] / in #U
+S 24.1.2 Proto-Paman to AwÅtim
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C iC aC uC → Cj Ca Cw / #_ ! before an identical vowel
+C u i → w j / a_ when this a is a result of the preceding metathesis
+C (N)S → F / #(C)V_
+C ∅ → j / #(C)iː(C)_V ! _i
+C ∅ → w / #(C)uː(C)_V ! _u
+C ∅ → a / #(C)aː(C)_V ! _a
+C C → ∅ / #_
+C Vː → ə / in #U
+S 24.1.3 Proto-Paman to LinÅitiÉ£
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C (N)S → F / #(C)V_
+C N → ∅ / #NV_SV
+C C → ∅ / #_
+C Vː V[-long] → V[-long] ∅ / in #U
+S 24.1.4 Proto-Paman to Mbiywom
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C C → ∅ / #_
+C i[-long]C → Cj / #_ ! _i
+C u[-long]C → Cw / #_
+C a[-long]C → Ca / #_ (! _a?)
+C u i → w j / a_ when this a is a result of metathesis (?)
+C Vː → V[-long] / in #U
+S 24.1.5 Proto-Paman to Mpalican
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C NVS → VⁿS / #_
+C C → ∅ / #_
+C Vː → V[-long] / in #U
+S 24.1.6 Proto-Paman to UraÃ°i
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C (N)S → F / #(C)V_
+C Vː → V[-long] / in #U
+S 24.1.7 Proto-Paman to Yinwum
+T <p><i>Pogostick Man</i>, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. <i>Oceanic Linguistics</i> Vol. 3, No. 2, 248 – 265
+C a → i / #C[+palatal]V[-long]C_
+C i → e / #(C)aC[-palatal]_
+C #”UU → #U”U
+C NVS → VⁿS / #_
+C C → ∅ / #_
+C ∅ → j / #iː(C)_a
+C ∅ → w / #uː(C)_a
+C Vː → V[-long] / in #U

@@ -1,0 +1,57 @@
+S 25 Macro-Panoan
+S 25.1 Tacanan
+T <p>Ritchie (1968) gives the following phonology for Proto-Tacanan. The alveolopalatal series is inferred from the notation and may be incorrect.
+<
+R 	 Bilabial 	 Alveolar 	 Alveolopalatal 	 Palatal 	 Velar 	 Glottal
+R  Nasal 	 m 	 n
+R Stop 	 p b 	 t d 	 	 	 k 	 ʔ
+R Affricate 	 	 ts 	 tɕ 	 tʃ
+R Fricative 	 	 s 	 ɕ 	 ʃ
+R Approximant 	 w 	 r 	 *ŕ 	 j
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>(From Key, Mary Ritchie (1968), <i>Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship</i>)
+S 25.1.1 Proto-Tacanan to Cavineña
+T <p><i>Pogostick Man</i>, from Key, Mary Ritchie (1968), <i>Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship</i>
+C k → kʷ
+C {ɕ,tɕ} → h
+C x → k
+C *ŕ → r
+S 25.1.2 Proto-Tacanan to Chama
+T <p><i>Pogostick Man</i>, from Key, Mary Ritchie (1968), <i>Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship</i>
+C b d → ɓ ɗ
+C ɗ → {ʔ,∅} / ! #_
+C t k → k kʷ
+C tʃ → s / _i
+C tɕ → ʃ
+C s ɕ → ð h
+C n → ɲ / i_{o,a} (the former is conjectured)
+C {r,*ŕ} → {∅,w,j}
+S 25.1.3 Proto-Tacanan to Reyesano
+T <p><i>Pogostick Man</i>, from Key, Mary Ritchie (1968), <i>Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship</i>
+C k → kʷ
+C b d → ᵐb ⁿdz
+C ts → tʃ / #_
+C tʃ ɕ → ts ʃ
+C ɕ x → ð h
+C w → β / _E ?
+C *ŕ → ∅
+C j → tʃ / V_V
+S 25.1.4 Proto-Tacanan to Tacana
+T <p><i>Pogostick Man</i>, from Key, Mary Ritchie (1968), <i>Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship</i>
+C k → kʷ / _a
+C k → kʷ / #_i
+C ∅ → j / k_e
+C tɕ → dʑ
+C tʃ → ts / _E
+C ɕ → s
+C x → h / #_
+C x → {h,∅}
+C w → β / _E
+C j → tʃ / V_V
+C *ŕ → ∅

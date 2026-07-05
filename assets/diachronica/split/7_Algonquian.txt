@@ -1,0 +1,462 @@
+S 7 Algonquian
+T <p>Proto-Algonquian is believed to have had the following phonology, as provided for by the Wikipedia:
+<
+R 	 Labial 	 Alveolar 	 Palatal/Postalveolar 	 Velar 	 Glottal 
+R  Nasal 	 m 	 n 	 	 	 
+R Plosive 	 p 	 t 	 	 k 	 ʔ 
+R Fricative 	 	 θ s 	 ʃ 	 	 h 
+R Affricate 	 	 	 t͜ʃ 	 	 
+R Rhotic 	 	 r 	 	 	 
+R Approximant 	 w 	 	 j 	 	 
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 i iː 	 	 
+R Mid 	 e eː 	 	 o oː 
+R Open 	 	 a aː 	 
+>
+T <p>The phoneme denoted as /θ/ may well have been actually /ɬ/ instead. Also, some debate exists as to whether or not /r/ was originally an /l/.
+T <p>(From Wikipedia contributors (2011), “Proto-Algonquian language”. <i>Wikipedia, The Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Algonquian_language&amp;oldid=440788532">http://en.wikipedia.org/w/index.php?title=Proto-Algonquian_language&amp;oldid=440788532</a>&gt;)
+S 7.1 Proto-Algonquian to Kennebec River Abenaki
+T <p><i>Pogostick Man with acknowledgment to dhok</i>, from Warne, Janet Leila (1973), “A Historical Phonology of Abenaki”. &lt;<a href="http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&amp;object_id=46078&amp;local_base=GEN01-MCG02">http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&amp;object_id=46078&amp;local_base=GEN01-MCG02</a>&gt;
+C hl → sː
+C ʔ → h / _l
+C l → n / #_
+C l → r
+C nr → rː
+C N → ∅ / _O
+C aː → a / _OO
+C a → e / #C_OO
+C a → ∅ / #_OO
+C V → ∅ / _#
+C iw → o / _#
+C w → ∅ / _# ! k(ː)_
+C j → ∅ / _# ! P_
+C w → ∅ / C_ ! C = K
+C j → ∅ / _C
+C i → ∅ / #w_
+C θ → n / #_
+C θ → s / _k
+C θ → r
+C ʃ tʃ → s ts
+C {x,h}S → Sː
+C sk → kː / ! _a
+C ʔs ʔts → sː tsː
+C oː aː eː iː → o ɔ̃ a i
+S 7.2 Proto-Algonquian to St. Francis Abenaki
+T <p><i>Pogostick Man with acknowledgment to dhok</i>, from Warne, Janet Leila (1973), “A Historical Phonology of Abenaki”. &lt;<a href="http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&amp;object_id=46078&amp;local_base=GEN01-MCG02">http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&amp;object_id=46078&amp;local_base=GEN01-MCG02</a>&gt;
+C nθ nl → sː {sː,hl}
+C ʔ → h / _l
+C N → ∅ / _RO
+C aː → a / _OO
+C aː → ɔ̃
+C V[- high - long] → ∅ / #C_OO
+C a → ∅ / #_OO
+C V → ∅ / _#
+C iw → o / _#
+C w → ∅ / _# ! k(ː)_
+C j → ∅ / _# ! p_
+C w → ∅ / C_ ! C = K
+C j → ∅ / C_
+C {R,h} → ∅ / V_V (sporadic?)
+C θ → n / #_
+C θ → s / _k
+C θ → l
+C ʃ tʃ → s ts
+C nj → i / #_
+C {x,h}S → Sː
+C ʔs ʔts → sː tsː
+C sk → kː / ! _a
+C i → e / _R
+C oː eː iː → o a i
+S 7.3 Proto-Algonquian to Proto-Arapaho-Atsina
+T <p><i>Whimemsz</i>, from Goddard, Ives 
+T (1974), “An Outline of the Historical Phonology of Arapaho and Atsina”. <i>International 
+T Journal of American Linguistics</i>, 40:102 – 116
+C (W)V → ∅ / _#
+C we → o
+C o(ː) → i(ː)
+C W → ∅ / C_i(ː)
+C e → i / #_
+C θ → ʃ / C_
+C θ h {s,m,n,r} → ʃ ∅ ʔ / _C
+C tʃ → ʃ / _p
+C W → j / C_
+C W → n / {#,V}_
+C p k → k ∅
+C s → n / #_
+C s → h / {V,C}_
+C r → n / {#,V}_
+C r → h / C_
+C tʃ → θ
+C Vː → V[-long] / _CC
+C a(ː) → o(ː)
+S 7.3.1 Proto-Arapaho-Atsina to Arapaho
+T <p><i>Whimemsz</i>, from Goddard, Ives 
+T (1974), “An Outline of the Historical Phonology of Arapaho and Atsina”. <i>International 
+T Journal of American Linguistics</i>, 40:102 – 116
+C hʔ → ʔh
+C ({C,#}V)ʔ → ({C,#}Vː)∅ / _C
+C i(ː) → u(ː) / o(ː)(C[-dental])(C[-dental])_
+C ∅ → ʔ / CV[-long]_#
+C ʃ m → x w / _B
+C ʃ m → x w / B_#
+C ʃ m → x b / o(ː)_e(ː)
+C ʃ k m → s tʃ b / _{E,j}
+C ʃ k m → s tʃ b / E_#
+C (V[-long])N → ∅ / _#
+C ∅ → h / #_V
+C eː → ei / j_
+C o(ː) → e(ː) / Cj_ (sporadic)
+C n → ∅ / _j
+C j → ∅ / C_
+C h → ∅ / _#
+S 7.3.2 Proto-Arapaho-Atsina to Gros Ventre
+T <p><i>Whimemsz</i>, from Goddard, Ives 
+T (1974), “An Outline of the Historical Phonology of Arapaho and Atsina”. <i>International 
+T Journal of American Linguistics</i>, 40:102 – 116
+C hʔ → ʔh
+C ({C,#}V[-long])ʔ → ({C,#}Vː[+falling tone])∅ / _C
+C j → ∅ / {ʃ,θ}
+C i → u / o(ː)_
+C ʃ θ m → θ t w / _o(ː)
+C ʃ θ m k → θ t b tʃ / _e(ː)
+C ʃ {θ,t} m k → s ts tʲ bʲ / _{i(ː),j,#}
+C (V[-long])N → ∅ / _#
+C ∅ → ʔ / #_V
+C n → ∅ / _j
+S 7.4 Proto-Algonquian to Blackfoot
+T <p><i>Whimemsz</i>, from Proulx, Paul (1989), “A Sketch of Blackfoot Historical Phonology”. <i>International Journal of American Linguistics</i>, 55:43 – 82
+C {θ,tʃ,ʃ,r} → t / unless adjacent to another consonant
+C ∅ → x / _s ! _C{C,#}
+C j → s / ! C_
+C h → ∅ / ! _C
+C {ʃ,tʃ} → s / #_
+C {ʔθ,ʔr} → {ʔ,j,∅}
+C nr → s
+C h → x / _{p,k}
+C hkw → ʔk
+C nθ hs → sːt sː
+C m → ʔ / _p
+C nkw → ʔː
+C {n,s} → x / _t
+C ntʃ → ʔt
+C ns sk → {x,s} {x,sː}
+C θp tʃp ʃp → {x,sː} ʔp sːp
+C ʃ → x / _k
+C x → sː / {i,#e,ja,ke}_
+C x → sː / e(ː)_s
+C ∅ → s / {i(ː),#e}_t
+C t → ts / _{i,e(ː),a}
+C ∅ → s / k_i(ː)
+C sːː → sː
+C e → i / {#,k}_
+C {a,e,i} → o / _kʷ
+C ∅ → j / {oːw,iːj}_i#
+C w → j / {r,k}_i#
+C ∅ → i / r_w
+C w → ∅ / C_
+C {jiː,ja,ahi} {owaː,awa,awe} awi {iːwa,eːwa,aji,aje,ani} → i oː o(ji) iː / C_C
+C hi → ∅ / aː_
+C ∅ → i / #_jC
+C ∅ → i / C_jV#
+C a → o / _w
+C eLwi → iː
+C i(ː)wi → iː / medially
+C i(ː)wi → i / _#
+C j → s
+C w → j / _i
+C {iː,ij,j} → j / C_B
+C iji → iː
+C w → ∅ / {a,o}_iC
+C on → u / _iC
+C tem {k,p}en → mː nː
+C ket → tː (→ sː?)
+C ke(h) → tː ?
+C {k(ʷ)es,keθ} → sː
+C e → ∅ / O_ in #U (not universal)
+C {me,ne} → ∅ / #_O “(followed by truncation of following x)”
+C {we,wiː} → o / #_
+C tsi → ∅ / $_OO “(before a prefix; the first obstruent of the follow[ing] cluster then becomes ʔ)
+C aː → aa / W_ ! when _{C{C,ː},#}
+C aː → a / else
+C oː → o
+C a → i / ! at word boundaries
+C e → a / _#
+C {eː,iː} → i
+S 7.5 Proto-Algonquian to Cheyenne
+T <p><i>jburke</i>, from “Bloomfield and Leman”
+C o a → e o
+C e i → a e
+C p t k → {hp,∅} ht {hk,∅}
+C {(t)l,θ} → t
+C s → h
+C ʃ tʃ → {ʃ,x} s
+C w j → {v,o} {t,e}
+C {kC,Ck} → ʔ
+C C[- nasal] → ∅ / near nasals
+C m → ∅ / near nasals
+C p → {t,∅} / near consonants
+C W → ∅ / near nasals or t
+S 7.6 Proto-Algonquian to Northern East Cree
+T <p><i>Pogostick Man</i>, from <a href="http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf">http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf</a> and Wikipedia contributors (2015), “Cree language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189">https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189</a>&gt;
+C we → o
+C e eː → i aː
+C ja → aː / C_
+C ʃjeː → seː
+C lwi → jo
+C wi → o / C_
+C {n,q,h} → ∅ / _s
+C q → h / _tʃ
+C N → h / _S
+C (t)ʃp → sp
+C {q,ʃ} → s / _t
+C θ → s / _k
+C l → h / _k
+C {n,q,h}ʃ {n,q,h}l → s {h,j,hj}
+C k → tʃ / _i
+C a → i / in some unaccented syllables (short only)
+C θ → t
+C l → j
+S 7.7 Proto-Algonquian to Southern East Cree
+T <p><i>Pogostick Man</i>, from <a href="http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf">http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf</a> and Wikipedia contributors (2015), “Cree language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189">https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189</a>&gt;
+C we → o
+C e → i (short only)
+C ja → aː / C_
+C ʃjeː → ʃeː
+C lwi → jo
+C wi → o / C_
+C {n,q,h} → ∅ / _s
+C q → h / _tʃ
+C N → h / _S
+C (t)ʃp → sp
+C {q,ʃ} → s / _t
+C θ → s / _k
+C l → h / _k
+C {n,q,h}ʃ {n,q,h}l → ʃ l
+C ʃ → {ʃ,s} / in inland varieties; remains /ʃ/ in coastal varieties
+C k → tʃ / _i
+C tʃ → ts
+C θ → t
+C l → j
+S 7.8 Proto-Algonquian to Plains Cree
+T <p><i>Pogostick Man</i>, from <a href="http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf">http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf</a> and Wikipedia contributors (2015), “Cree language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189">https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189</a>&gt;
+C we → o
+C e → i (short only in southern dialects, both short and long in northern dialects)
+C ja → aː / C_
+C ʃjeː → seː
+C lwi → jo
+C wi → o / C_
+C {n,q,h} → ∅ / _s
+C q → h / _tʃ
+C N → h / _S
+C (t)ʃp → sp
+C {q,ʃ} → s / _t
+C θ → s / _k
+C l → h / _k
+C {n,q,h}ʃ {n,q,h}l → s {h,j,hj}
+C ʃ tʃ → s ts
+C θ → t
+C l → j
+S 7.9 Proto-Algonquian to Swampy Cree
+T <p><i>Pogostick Man</i>, from <a href="http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf">http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf</a> and Wikipedia contributors (2015), “Cree language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189">https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189</a>&gt;
+C we → o
+C e → i (short only)
+C ja → aː / C_
+C ʃjeː → ʃeː
+C lwi → jo
+C wi → o / C_
+C {n,q,h} → ∅ / _s
+C q → h / _tʃ
+C N → h / _S
+C (t)ʃp → sp
+C {q,ʃ} → s / _t
+C θ → s / _k
+C l → h / _k
+C {n,q,h}ʃ {n,q,h}l → ʃ l
+C ʃ → s / in West Swampy Cree (remains /ʃ/ in East Swampy Cree)
+C tʃ → ts
+C θ → t
+C l → n
+S 7.10 Proto-Algonquian to Woods Cree
+T <p><i>Pogostick Man</i>, from <a href="http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf">http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf</a> and Wikipedia contributors (2015), “Cree language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189">https://en.wikipedia.org/w/index.php?title=Cree_language&amp;oldid=690521189</a>&gt;
+C we → o
+C e(ː) → i(ː)
+C ja → aː / C_
+C lwi → jo
+C wi → o / C_
+C {n,q,h} → ∅ / _s
+C q → h / _tʃ
+C N → h / _S
+C (t)ʃp → sp
+C {q,ʃ} → s / _t
+C θ → s / _k
+C l → s / _k
+C {n,q,h}ʃ {n,q,h}l → s {h,j,hj}
+C ʃ tʃ → s ts
+C θ → t
+C l → {r,ð}
+S 7.11 Proto-Algonquian to Munsee Delaware
+T <p><i>Pogostick Man</i>, from Goddard, Ives (1982), “The Historical Phonology of Munsee”. <i>International Journal of American Linguistics</i>, 48:16 – 48
+C tʃ → t / in nouns
+C t s → tʃ ʃ / in diminutives
+C {θ,l} → r → l
+C {θ,ʃ} → {r,l}
+C w → ∅ / m_C
+C w → ∅ / {p,m}_#
+C w → ∅ / ! {k,p,m}_
+C Cʷ → C / _ə{(C){p,kʷ},m,w}
+C kw pw mw → kʷ pʷ mʷ
+C we → wə → oː / ! adjacent to {p,m,k}
+C j → ∅ / C_
+C ʔ → h / _C ! C = l, or when reduplicated
+C h → ∅ / _{s,x}
+C {nθ,nl} → hl
+C k → ∅ / h_ (sometimes restored via analogy, e.g., in verbs)
+C θ ʃ x → x s h / _{p,k}
+C {tʃ,ç} → h / _k
+C i o → iː oː
+C Vː → V[-long] / _hC
+C V → ∅ / _# ! some monosyllables and analogical developments, in the latter of which long vowels were shortened
+C {a,ə} → ∅ / _{x,h} “in the odd-numbered of any sequence of one or more short-vowel open syllables”; such vowels are considered “weak”
+C ə[+weak] → ∅ / #_C
+C ə[+weak] → ∅ / _C[+voiced] (sporadic)
+C a[+weak] ə[+weak] → ə ∅ / a_Z[+voiced]
+T <p>NC sequences assimilate the nasal to the POA of the following consonant, which is then voiced
+T <p>Synchronic alterations:
+C ə → o / _h{p,kʷ,w,m}
+C ə → i / _hC
+C ə → o / _x{p,kʷ,V[+round]}
+C ə → o / {p,m}_x
+C x → χʷ / o(ː)_{V,#}
+C ə → a / _x “[i]n a nonrounding environment”
+C ə → o / _ŋkʷ
+C V[+high] → ə / _j
+C V[+high] → ə / _w (sporadic)
+S 7.12 Proto-Algonquian to Menominee
+T <p><i>Whimemsz</i>, from Hockett, C. F. (1981), “The Phonological History of Menominee”. <i>Anthropological Linguistics</i> 23(2): 51-87; and Miner, Kenneth L. (1979), “Theoretical Implications of the Great Menominee Vowel Shift”. <i>Kansas Working Papers in Linguistics</i> 4(1): 7-25.
+C we je → o i / _C
+C we → o / #_
+C θ → s / _O
+C θ → r
+C V[-long] → ∅ / _# “[does not apply in disyllabic words containing two short vowels]”
+C ∅ → h / V[-long]_#
+C H → ∅ / _m
+C {s,r} → h / _O
+C w → ∅ / h_V
+C a → o / $am_w
+C V → Vː “when V is the second vowel of a word and follows a short-vowel syllable. Does not apply in glottal words”
+C e → i / Vː%_ ! _H
+C N → h / _{O,r}
+C e → i / #(C)_ ! _H
+C e → i / _{k,m} “when in the second syllable of glottal words”
+C {w,j} → ∅ / C_#
+C C → ∅ / C_#
+C wi(ː) → o(ː) / C_w
+C ʃ tʃ → s ts
+C Vː → V[-long] / CC(G)_C{V,#} “[i.e., when following a cluster but not followed by a cluster. Only applies ‘after the first long vowel of a nonglottal word, and everywhere in a glottal word’]”
+C V → Vː / _CC in even syllables
+C Vː → V[-long] / _C{V,#} in even syllables; “does not apply in the second syllable of a non-glottal word”
+C e(ː) i → æ(ː) e
+C iː oː oʔ → eː uː uʔ “[blocked when <b>iː</b> or a C+G sequence follows anywhere in the word, but <i>does</i> apply if <b>æ(ː)</b> intervenes before any following <b>iː</b> or C+G]”
+C {wiː,jiː,weː,jeː,wæː,jæː} {wi,ji,we,je,wæ,jæ} → iː i / C_
+C æ → e / in odd syllables ! _{w,j,H}
+C r → n
+C wa ja → uə̯ iə̯ / C_
+S 7.13 Proto-Algonquian to Miami-Illinois
+T <p><i>Pogostick Man</i>, from Costa, David J. (1991), “The Historical Phonology of Miami-Illinois Consonants”. <i>International Journal of American Linguistics</i>, 57:365 – 393
+C tʃ → t / in nominal suffixes
+C t → tʃ / in diminutives
+C s → ʃ / _i (not universal)
+C s → ʃ / _iV
+C {θ,l} → r → l / V_V
+C {θ,l} → r → n / #_ (and possibly in other places as well)
+C {θ,l} → r → l
+C mV[-long] → ∅ / #_{ʰC,s,ʃ} (allophonic, “optional”)
+C {ʔ,h}{ɬ,l} → hs
+C {θ,l} → t / n_
+C {θ,ʃ,tʃ,ç,x,ʔ} → h / _C
+C C[-nas] → h / _k
+C h → ʔ / _{s,ʃ}
+C hs hʃ → sː ʃː / sporadic, usually {#,V[+front]}_
+C C[-voiced] → C[+voiced] / N_
+C VNs VNʃ → V[+nas]z V[+nas]ʒ / not universal?
+C S → ⁿS / #NV_ (sporadic)
+C s ʃ → ⁿs ⁿʃ / U[-nas] (<i>highly</i> sporadic)
+C {h,ʔ} → ∅ / _m
+S 7.14 Proto-Algonquian to Mi’kmaq
+T <p><i>Pogostick Man with acknowledgment to dhok and Alex Fink</i>, the former citing Audrey Marie (1986), <i>The Fundamentals of Micmac Historical Morphology</i>, citing Hewson, John (1973), “Proto-Algonkian Reflexes in Micmac”, and Hewson, John (1983), “Some Micmac Etymologies”, and the latter citing Hewson, John (1973), “Proto-Algonkian Reflexes in Micmac”
+C tʃ → ʃ / ! C_
+C n{θ,l} h{θ,ʃ} → ∅ s
+C {ʔ,h,N} → ∅ / _C
+C ʔ{θ,ʃ} ʔl → s ∅
+C x → ∅ / _{p,k}
+C ʃ → s
+C θ → l
+C k → χ / _(w)a(ː) ! #_
+C k → χ / a(ː)_
+C eːk → oχ / _w
+C o(ː) waː eː iː → u o e i
+C aː → a
+C (aw)aha → aː
+C {awa,iwa,iwi} → uː
+C {o,a}wi → oː
+C ehi → eː
+C {aja,iha,iji,ihi,ija} → iː
+S 7.15 Proto-Algonquian to Ojibwe
+T <p><i>Whimemsz</i>, from his own work; <a href="http://home.kpn.nl/cvkolmes/ojibwe/corrCrOj.htm">http://home.kpn.nl/cvkolmes/ojibwe/corrCrOj.htm</a>; Bloomfield, Leonard (1946), “Algonquian”; and “various asides and statements in dozens of different journal articles and conference papers dealing with Ojibwe or PA”
+T <p><i>NB: For this sound-change set, H is “either an */h/ or */ʔ/, but we don’t know which”.</i>
+C we e → o i
+C w → ∅ / {t,r}_i
+C {θ,s,h,ʔ} → ∅ / _{p,t,tʃ,k}
+C θ → r
+C {ʔ,h}{s,r} → s
+C {ʔ,h} → ∅ / _ʃ
+C {n,r} → ∅ / _r
+C H → ∅ / _m
+C r → s / _k
+C {j,w}V[-long] → ∅ / C_# in disyllables with Vː or in tri(-plus-)syllables
+C {w,j}V[-long] → ∅ / Vː_# (Whimemsz is unsure if this change is across-the-board or not)
+C V[-long] → ∅ / V[-long]{w,j}_# (Whimemsz is unsure if this change is across-the-board or not)
+C jeː → iː / C_
+C ja → iː / C_C
+C j → ∅ / C_
+C r → n
+S 7.16 Proto-Algonquian to Piscataway
+T <p><i>Pogostick Man</i>, from Mackie, Lisa (2006), “Fragments of Piscataway: A Preliminary Description”
+T <p><i>NB: This is very incomplete, partially because it seems that the only source we have on Piscataway is a single document in rather poor condition.</i>
+T <p>*#we- retained
+C {θ,ʃ} → ɬ (conjectured based on 〈z〉 in the Piscataway source and on the lack of voicing in the original reconstructed sounds)
+C k → x
+C e → o / unclear conditioning
+C ʔ → h / _C
+S 7.17 Proto-Algonquian to Shawnee
+T <p><i>Whimemsz</i>, from bin Muzaffar, Towhid, <i>Computer Simulation of Shawnee Historical Phonology</i>, plus “other corrections based on a few other papers plus my limited knowledge of comparative Algonquian”
+C we → o
+T <p>θ r / ! _O
+C r → s / H_
+C r → ∅ / n_
+C N → ∅ / _O
+C {h,s,tʃ,θ} → ʔ / _O
+C r → ʃ / _O
+C e → i / #(C)_ “(but remains e in a few cases?)”
+C iː → i / _j
+C j → ∅ / C_i(ː)
+C je → i / C_
+C j → ∅ / {tʃ,ʃ}_eː
+C j → ∅ / {tʃ,ʃ,w}_aː
+C w → ∅ / t_i
+C wa → o / #_
+C V[-long] → ∅ / _{ʃp,ʃk}
+C V[-long] → ∅ / C_ʔC
+C V[-long] → ∅ / _hV
+C Vː → V[-long] / _#
+C Vː → V[-long] / _{ʔC,ʃp,ʃk,hV}
+C ʔ → ∅ / C{v,l,s}_C
+C ʔ → ∅ / _CC
+C ∅ → ʔ / C{v,d}_{ʃp,ʃk,hV}
+C ∅ → h / #_V
+C s → θ
+C r → l
+C ∅ → i / #C_jVː “(for some speakers)”
+C ʃ → s “(for many speakers)”

@@ -1,0 +1,400 @@
+S 29 Na-Dene
+T <p>Note that the changes from Proto-Na-Dene and Proto-Athabaskan-Eyak deal only with obstruents.
+S 29.1 Proto-Na-Dene to Proto-Athabaskan-Eyak
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2015), “Na-Dene languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262">https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262</a>&gt;
+C kʲ kʲʼ ɡʲ xʲ → ts tsʼ dz s
+C {s,ʃ} → ∅ / _x
+S 29.1.1 Proto-Athabaskan-Eyak to Proto-Athabaskan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2015), “Na-Dene languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262">https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262</a>&gt;
+C ɬ → {ɬ,l}
+C ʃ → {ʂ,ʐ}
+C {s,dz} → {s,z}
+C k kʼ kʷ kʷʼ ɡ ɡʷ → kʲ kʲʼ tʂ tʂʼ ɡʲ ɖʐ
+C x xʷ → {xʲ,j} {ʂ,ʐ}
+C Qʷ → Qʷ → Q ?
+C χ(ʷ) → {χ,ʁ}
+S 29.1.1.1 Athabaskan
+T <p>Wikipedia gives the following reconstructions, adapted from Cook (1981), Krauss &amp; Golla (1981), Krauss &amp; Leer (1981), and Cook &amp; Rice (1981) for the consonants and from Leer (2005:284) for the vowels; the vowel phonemes in parentheses are reduced.
+<
+R 	 Bilabial 	 Alveolar 	 Postalveolar 	 Velar 	 Uvular 	 Glottal 
+R  Nasal 	 m 	 n 	 ɲ 	 	 	 
+R Plosive 	 	 t tʰ tʼ 	 	 k kʰ kʼ 	 q qʷ qʰ qʷʰ qʼ qʷʼ 	 ʔ 
+R Fricative 	 	 s z 	 ʃ ʃʷ ʒ ʒʷ 	 x ɣ 	 χ χʷ ʁ ʁʷ 	 h 
+R Lat. Fric. 	 	 ɬ ɮ~l 	 	 	 	 
+R Affricate 	 	 t͜s t͜sʰ t͜sʼ 	 t͜ʃ t͜ʃʷ t͜ʃʰ t͜ʃʷʰ t͜ʃʼ t͜ʃʷʼ 	 	 	 
+R Lat. Aff. 	 	 t͜ɬ t͜ɬʰ t͜ɬ’ 	 	 	 	 
+R Approximant 	 	 	 j 	 	 w 	 
+>
+<
+R 	 Front 	 Back 
+R  High 	 iː 	 uː 
+R Mid 	 (ə) 	 (ʊ) 
+R Low 	 eː 	 (ɑ) ɑː 
+>
+T <p>In addition, though it is not encountered in these changes, there is a phoneme that crops up in forms of the first-person singular pronoun which has various reflexes in many Athabaskan languages; Krauss (1976b) represents it as *$. Leer transcribed it as *šʸ in 2005:284 but in 2008 opted to use the *$ transcription.
+T <p>The great majority of changes in this section are for the respective <i>series</i> of consonants, not for individual ones; therefore, changes specific to single consonants are marked so, and the reader should assume that unless explicitly stated, all of the following changes apply to the entire consonantal series. At the recommendation of Jan Strasser, the following conventions will be used to refer to the series; these are based on the abbreviations Whimemsz gave on the original Correspondence Library page, derived from the voiceless members of each series:
+T <ol>
+T <li>T, dental stops
+T <li>TŁ, laterals
+T <li>TS, dental affricates and fricatives
+T <li>TŠ, palatals
+T <li>TŠʷ, labialized palatals
+T <li>K, front (palatalized) velars
+T <li>Q, uvulars
+T <li>Qʷ, labialized uvulars
+T </ol>
+T Whimemsz was unsure of the abbreviation of the glottal series. In addition, there also exist a series of (inter-?)dentals, abbreviated TH, and one of retroflexes, abbreviated TṢ. Changes marked with an asterisk, *, apply to the individual phone(me)s.
+T <p>(From Whimemsz’s statements from the TCL thread and Wiki, and from Wikipedia contributors (2011), “Athabaskan languages”. <i>Wikipedia, The Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Athabaskan_languages&amp;oldid=454112398">http://en.wikipedia.org/w/index.php?title=Athabaskan_languages&amp;oldid=454112398</a>&gt;)
+S 29.1.1.1.1 Proto-Athabaskan to Ahtna
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠ,TŠʷ} → TS
+C K → TŠ / in Mentasta Ahtna
+C {ʃ(ʷ),x} → s
+C ɑ ə ʊ → a e o
+C Vˀ → V[-glottalized]
+S 29.1.1.1.2 Proto-Athabaskan to Babine
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠ,TŠʷ} → TS
+C u ɑ ʊ → {o,u} ə u
+C Vˀ → V[-glottalized]
+S 29.1.1.1.3 Proto-Athabaskan to Beaver
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS → TH (most often back to 3, however)
+C {TŠ,TŠʷ} → TS
+C K Q → TŠ K
+C T → TŠ / _{i,e,u}, in the British Columbian dialect
+C {n,ɲ} → d / $_V[-nas] (→ dʒ in the British Columbian dialect)
+C ɑ → ə
+C Vˀ → V[+high tone]
+S 29.1.1.1.4 Proto-Athabaskan to Chilcotin
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+T <p>TS series desibilantizes
+C V → {Vˀ,V[+RTR]}
+C {TŠ,TŠʷ} K → TS TŠ
+T <p>The Q series incompletely moves to the K series, the latter being more common
+C e {ɑ,ə} → i {e,ɪ}
+C Vˀ → V[+high tone]
+S 29.1.1.1.5 Proto-Athabaskan to Chipewyan
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS {TŠ,TŠʷ} K Q → TH TS TŠ K
+C t → k (not for all speakers)
+C {A,O’} → F / _$
+C ɑ ʊ → a o
+C Vˀ → V[+high tone]
+S 29.1.1.1.6 Proto-Athabaskan to Dakelh
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠ,TŠʷ} K Q → TS TŠ K
+C u {ɑ,ʊ} → {o,u} ə
+C Vˀ → V[-glottalized]
+S 29.1.1.1.7 Proto-Athabaskan to Deg Hit’an
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS TŠ → TH TS
+C TŠʷ → TṢ (→ TS in Kuskokwim dialect)
+C K → {K,TŠ}
+C w → v (→ w in Shageluk dialect)
+C ɲ → ŋ
+C R F → R[-voiced] F[-voiced] / _# in suffixes
+C e u a {ɑ,ʊ} → a i u ə
+C C’ → C / _$
+C Vˀ → V[-glottalized]
+S 29.1.1.1.8 Proto-Athabaskan to Dena’ina
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠ,TŠʷ} → TŠ (→ TS in Upper Inlet dialect)
+C e a u {ə,ʊ} → a u i ə
+C {ʃ(ʷ),x {z,ʒ(ʷ),ɣ} → s j
+C Vˀ → V[-glottalized]
+S 29.1.1.1.9 Proto-Athabaskan to Dogrib
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C C → h / _$
+C ɑ ə ʊ u → a e o i
+C {TŠ,TŠʷ} K Q → TS TŠ K
+C ts tsʰ tsʼ s z → kʷ kʷʰ kʷʼ ʍ w
+S 29.1.1.1.10 Proto-Athabaskan to Easter Gwich’in
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+T <p><i>NB: Here, 〈<b>TS</b>〉 represents a sound that Whimemsz says “is between” the TH and TS series POA-wise.</i>
+C TS K → TŠ <b>TS</b> / _E
+C TS K → TH TŠ / else
+C TŠ TŠʷ Q → TS TṢ K
+C j w → ʒ v
+C {n,ɲ} → ⁿdʒ / _E[-nas]
+C {n,ɲ} → ⁿd / _V[-nas]
+C {i,e} → {i,ja} (this latter due to the loss of final consonants within the stem)
+C a u {ɑ,ə} ʊ → {i,e} ju a o
+C Vˀ → V[+low tone]
+T <p>“An ‘extensive reduction’ of stem-final consonants; however, reflexes of final *-ɲ and *-n after PA *a and *e are kept distinct”
+S 29.1.1.1.11 Proto-Athabaskan to Han
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS TŠ TŠʷ K Q → TH TS TṢ TŠ K
+T <p>Occasional palatalization in front of high vowels
+C n → (ⁿ)d / $_V[-nas]
+C j → ʒ / $_
+C a ɑ ə ʊ → æ a {ə,ë} o
+T <p>Acquisition of vowel length, but how this occurs is not described
+C Vˀ → V[+low tone]
+T <p>Majority of stem-final consonants lost; the only stem-finals permitted in comtemporary Han are /t k w j r n h ʔ/, with the addition of /l/ in Dawson Han
+S 29.1.1.1.12 Proto-Athabaskan to Holikachuk
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS → TH
+C e → a / in prefixes
+C i e a u {ɑ,ʊ} → e a ɔ o ŭ
+C TS {TŠ,TŠʷ} → TŁ TS
+C C’ → C / _$
+C Vˀ → V[+low tone]
+C w (→ b?) → m
+C ə → ∅ / {R,F}_#
+S 29.1.1.1.13 Proto-Athabaskan to Hupa
+T <p><i>Pogostick Man</i>, from Sapir, Edward (1936), ”Reflexes of Proto-Athabaskan in Several Languages (Hupa, Navaho, Chipewyan, Sarcee)”
+T <p><i>NB: First, part of the list of correspondences was cut off; second, it is sometimes difficult to read Sapir’s handwriting; and third, I’m hoping I made the correct inferences about his notation.</i>
+C h → {h,∅}
+C q ʀ → x w
+C {qʷ,xʷ} qʷʼ ɢʷ ɣʷ → x(ʷ) q(ʷ)ʼ ɢ(ʷ) w
+C z → s
+C {ʃ,ʒ} → w
+C xʲ → w
+S 29.1.1.1.14 Proto-Athabaskan to Lower Koyukon
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C e a ɑ ʊ → a o ŏ ŭ
+C TS {TŠ,TŠʷ} → TŁ TS
+C C’ → C / _$
+C Vˀ → V[+low tone]
+C w (→ b?) → m
+C ə → ∅ / {R,F}_#
+S 29.1.1.1.15 Proto-Athabaskan to Upper Koyukon
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C e a ɑ ʊ → a o ŏ ŭ
+C TS {TŠ,TŠʷ} → TŁ TS
+T <p>Stem-final/suffixal consonant clusters lost in Minchumina-Bearpaw Upper Koyukon
+C K → TŠ
+C C’ → C / _$
+C Vˀ → V[+low tone] → V[-tone]
+C w → m / _Vn (sporadic)
+C w → b
+S 29.1.1.1.16 Proto-Athabaskan to Upper Kuskokwim Kolchan
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TŠ TŠʷ K Q → TS TṢ TŠ K
+C e a {ɑ,ʊ} → a o ŭ
+C Vˀ → V[-glottalized]
+S 29.1.1.1.17 Proto-Athabaskan to Sarcee
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠ,TŠʷ} K Q → TS TŠ K
+C ɑ́ ə́ ʊ́ → ɑ̄ ə̄ ʊ̄
+C {e,ə} ʊ → ɑ u
+C Vˀ → V[+low tone]
+S 29.1.1.1.18 Proto-Athabaskan to Sekani
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS → TH (→ TS again in some areas)
+C {TŠ,TŠʷ} K Q → TS TŠ Q
+C T → TŠ / _{i,e,u} ! in Ware Sekani
+C ʊ → o
+C Vˀ → V[+high tone]
+S 29.1.1.1.19 Proto-Athabaskan to Proto-Southern Athabaskan
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C K → TS
+C m → {m,b} (→ b seems more common)
+C ɣ → h / in prefixes relating to word derivation
+C VnC → V[+ nas]C / _#, unless C = ʔ
+C t n x → d n h / in prefixes relating to word derivation
+S 29.1.1.1.20 Proto-Southern Athabaskan to Proto-Eastern Southern Athabaskan
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C t → k
+C {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+S 29.1.1.1.21 Proto-Eastern Southern Athabaskan to Kiowa Apache
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C n → d
+C d → ∅ / _#
+C k → tʃ / _E
+C {xʲ,j}ʔ {x,ɣ}ʔ → ∅ h(ʔ) / _#
+C Vnʔ VnC → V[+ nas] V[+ nas]C / _#
+C x ɣ → h ∅ / _#
+C {d,j} → j / ∅ / _#
+C xʲ j → ʃ ʒ
+S 29.1.1.1.22 Proto-Eastern Southern Athabaskan to Jicarilla
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C d → ʔ / _#
+C xʲ xʔ j ɣʔ → h ʔ ∅ ʔ / E_#
+C xʲ xʔ j ɡʔ → ih iʔ i iʔ / _#
+C xʲʔ jʔ → h ʔ / _#
+T <p>x ɣ / h ∅ / _#
+C n → ⁿd
+C xʲ → s
+C j → ɣ / _E
+C Vnʔ VnC → V[+ nas] V[+ nas]C / _#
+S 29.1.1.1.23 Proto-Eastern Southern Athabaskan to Lipan
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C d → ∅ / _#
+C xʲ j → ʃ ∅ / _#
+C {xʲ,j}ʔ → ∅ / _#
+C {x,ɣ} → ∅ / _(ʔ)#
+C Vnʔ VnC → V[+ nas] V[+ nas] / _#
+C n → ⁿd
+C xʲ → s
+C j → ɣ / _E
+S 29.1.1.1.24 Proto-Southern Athabaskan to Proto-Western Southern Athabaskan
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C j → ɣ / _E
+S 29.1.1.1.25 Proto-Western Southern Athabaskan to Chiricahua
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C d → ∅ / _#
+C xʲ j → ʃ ∅ / _#
+C {xʲ,j}ʔ → ∅ / _#
+C {x,ɣ} → ∅ / _(ʔ)#
+C Vnʔ → V[+ nas] / _#
+C n → ⁿd
+C {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+S 29.1.1.1.26 Proto-Western Southern Athabaskan to Mescalero
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C d → ∅
+C xʲ j → ʃ ∅ / _#
+C {xʲ,j}ʔ → ∅ / _#
+C {x,ɣ} → ∅ / _(ʔ)#
+C Vnʔ → V[+ nas] / _#
+C n → ⁿd
+C ʔ → ∅ / {s,ʃ,ɬ}_#
+C z(ʔ) ʒ(ʔ) ɮ(ʔ) → dz dʒ dɮ / _#
+S 29.1.1.1.27 Proto-Western Southern Athabaskan to Navajo
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C {ɣ,h} → j / in prefixes related to word derivation
+C xʲ(ʔ) j(ʔ) → h ʔ / _#
+C x ɣ → h ʔ / _#
+C {x,ɣ}ʔ → {ʔ,ɡ} (Hoijer notes a reflex “-g-”)
+C xʲ → s
+C j → ɣ / _E
+C {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+S 29.1.1.1.28 Proto-Western Southern Athabaskan to San Carlos
+T <p><i>Pogostick Man</i>, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. <i>American Anthropologist</i> 40:75 – 87
+C x(ʲ) {j,ɣ} → h ∅ / _#
+C xʲʔ jʔ → h ʔ / _#
+C {x,ɣ}ʔ → ɡ
+C Vnˀ → V[+ nas] / _#
+C n → ⁿd
+C {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+S 29.1.1.1.29 Proto-Athabaskan to Bearlake Slavey-Hare
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C C → {h,ʔ} / _#
+C ɑ ə ʊ → a ɛ o
+C {TŠ,TŠʷ} K Q → TS TŠ K
+C ts tsʰ tsʼ s z → kʷ kʷʰ kʷʼ ʍ w
+S 29.1.1.1.30 Proto-Athabaskan to Hare Slavey-Hare
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C tɬʰ tʃ(ʷ)ʰ kʰ → ɬ s ʃ
+C {TŠ,TŠʷ} K → TS TŠ (with exceptions)
+C Q → K 
+C ∅ → j / _e
+C ɬ → l
+C ts tsʰ tsʼ {s,z} → {kʷ,p} f wˀ w
+S 29.1.1.1.31 Proto-Athabaskan to Mountain Slavey-Hare
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C C → {h,ʔ} / _#
+C ɑ ə ʊ → a e o
+C {TŠ,TŠʷ} K Q → TS TŠ K
+C ts tsʰ tsʼ s z → p pʰ pʼ f v
+S 29.1.1.1.32 Proto-Athabaskan to Slavey Slavey-Hare
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C C → {h,ʔ} / _#
+C ɑ ə ʊ → a e o
+C {TŠ,TŠʷ} K Q → TS TŠ K
+S 29.1.1.1.33 Proto-Athabaskan to Tahltan-Kaska-Tagish
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C ɑ ə ʊ → a {i,e} u
+C C’ → C / _$
+C Q → K
+S 29.1.1.1.34 Tahltan-Kaska-Tagish to Kaska
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C Vˀ → V[+high tone]
+C TS {TŠ,TŠʷ} → TH TS
+C K → TŠ (although /xʲ/ stays as such in a few dialects)
+S 29.1.1.1.35 Tahltan-Kaska-Tagish to Tagish
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠ,TŠʷ} TS → TS TSʲ
+S 29.1.1.1.36 Tahltan-Kaska-Tagish to Tahltan
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C {TŠʷ,K} → TŠ (although /xʲ/ stays as such in a few dialects)
+S 29.1.1.1.37 Proto-Athabaskan to Tanacross
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C K → TŠ / ! _$
+C TS TŠ TŠʷ Q → TH TS TṢ K
+C S’ → S / _$
+C Vˀ → V[+high tone]
+T <p>Acquisition of phonemic length in some unreduced vowels, though exactly how is not explored
+C Vɲ → V[+nas]
+C {n,ɲ} → ⁿd
+C F[+voiced] → F[-voiced] / _$
+C ʃ → h / in the “1sg subject prefix”
+C ɬ → h / in the grammatical classifier
+C ɑ ə ʊ → {æ̆,ă} æ̆ ŏ
+S 29.1.1.1.38 Proto-Athabaskan to Lower Tanana
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C K → TŠ / ! _$
+C TS TŠ TŠᵚ Q → TH TS TṢ K
+C S’ → S / _$
+C Vˀ → V[+low tone] <i>(“since then partially neutralized in noun and verb stems, but ‘still clear in verbal prefixes’”)</i>
+C e a {ɑ,ʊ} → æ ɔ ŭ
+S 29.1.1.1.39 Proto-Athabaskan to Upper Tanana
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C K → TŠ / ! _$
+C TS TŠ TŠʷ Q → TH TS TṢ K
+C S’ → S / _$
+T <p>Acquisition of phonemic length in some unreduced vowels, but this is not explored
+C Vɲ → V[+nas]
+C {n,ɲ} → ⁿd
+C {A,F} → ∅ / _$; diphthongs sometimes lengthen in comparison
+C ʃ → h / in the “1sg subject prefix”
+C ɬ → h / in the grammatical classifier
+C {a,ɑ} e i u ʊ → e(a) {i,ea} ju {a,ɨ} o
+C ə → {a,ɨ} (→ ø in the Northway dialect)
+C Vˀ → V[+low tone] (→ V[-tone] in “young speakers by 1980”)
+S 29.1.1.1.40 Proto-Athabaskan to Tsetsaut
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+T <p><i>NB: Whimemsz indicates that the following are to be taken with a grain of salt, as not all of the correspondences are clear due to a lack of detailed sources.</i>
+C TŠ → TS
+T <p>Series TŠʷ apparently moved its POA to the labiodental or bilabial position
+C K Q → TŠ K
+C C → ∅ / _$ in many cases
+C ʊ → o
+S 29.1.1.1.41 Proto-Athabaskan to Northern Tutchone
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS {TŠ,TŠʷ} → TH TS
+C K → TŠ (although /xʲ/ remained as such in a few dialects)
+C Q → K
+C {ɑ,ə,ʊ} → {a,o}
+T <p>Most stem-final consonants lost, though some plain and labialized palatal reflexes have developed differently
+C Vˀ → V[+high tone]
+T <p>Acquisition of nasalized vowels and diphthongs
+T <br>/o/ somehow develops
+S 29.1.1.1.42 Proto-Athabaskan to Southern Tutchone
+T <p><i>Whimemsz</i>, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. <i>Handbook of North American Indians</i>, Vol. 6 (Subarctic), 67 – 85
+C TS {TŠ,TŠʷ} → TH TS
+C K → TŠ (although /xʲ/ remained as such in a few dialects)
+C Q → K
+C e a → i e
+C {ɑ,ə,ʊ} → {a,o}
+T <p>Most stem-final consonants lost, though some plain and labialized palatal reflexes have developed differently
+C Vˀ → V[+low tone]
+T <p>Acquisition of nasalized vowels and diphthongs
+T <br>/ɨ/ somehow develops
+C A → F (some slight POA changes; alveolars become dentals, for instance)
+S 29.1.2 Proto-Athabaskan-Eyak to Eyak
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2015), “Na-Dene languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262">https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262</a>&gt;
+C kʲ kʲʼ ɡʲ xʲ → ts tsʼ dz {s,ʃ}
+C Kʷ → K
+C qʷ qʷʼ ɢʷ → q qʼ ɢ
+C s → ∅ / _x
+C x → ∅ / ʃ_
+C $ → xʷ → {x,s}
+S 29.2 Proto-Na-Dene to Tlingit
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2015), “Na-Dene languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262">https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&amp;oldid=666126262</a>&gt;
+T <p><i>NB: Where a colon appears, forms to the left are the typical forms and forms to the right are “l-assimilated”.</i>
+C s → s : ɬ
+C ts → ts : tɬ
+C tsʼ → {sʼ,tsʼ} : {ɬ,tɬʼ}
+C ʃ → {ʃ,s} : ɬ
+C tʃ → {tʃ,ts} : tɬ
+C tʃʼ → {sʼ,tʃʼ} : tɬʼ
+T <p>Somethings going on with the velars and uvulars; apparently, both the rounded and unrounded consonants have reflexes that may or may not be rounded
+C kʲ kʲʼ → {k,ʃ} kʼ
+C xʲ → x
+C k(ʷ)ʼ → {x,k}(ʷ)ʼ
+C x(ʷ) → x
+C qʼ qʷʼ → χ(ʷ)ʼ {χʼ,q(ʷ)ʼ}
+C x → ∅ / {s,ʃ}_
+C $ → χ

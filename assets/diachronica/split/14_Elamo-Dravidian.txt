@@ -1,0 +1,89 @@
+S 14 Elamo-Dravidian
+T <p>McAlpin (1974) reconstructs Proto-Elamo-Dravidian as having the following phonemic inventory; the following table is slightly modified for reasons to be explained.
+<
+R 	 Bilabial 	 Alveolar 	 Palatal 	 Velar
+R  Nasal 	 m mː 	 n nː
+R Plosive 	 p 	 t tː 	 c cː 	 k kː
+R Fricative 	 v (?) 	 s
+R Liquid 	 	 r̀ ŕ l lː 	 j 	 w
+>
+<
+R 	 Front 	 Center 	 Back
+R  High 	 i 	 	 u
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>What here is denoted *s the author has *š for, but no other sibilant is readily identifiable in his paper. He makes mention of language written in cuneiform which may have influenced this convention. The phonemes *r̀ and *ŕ seem to have been contrastive rhotics. In *NS clusters, the nasal appears to have assimilated to the following stop.
+T <p>(From McAlpin, David W. (1974), “Toward Proto-Elamo-Dravidian”. <i>Language</i> 50(1):89 – 101)
+S 14.1 Proto-Elamo-Dravidian to Proto-Dravidian
+T <p><i>Pogostick Man</i>, from McAlpin, David W. (1974), “Toward Proto-Elamo-Dravidian”. <i>Language</i> 50(1):89 – 101
+C w → v / #_{i,e}lV
+C w → v / V_
+C k ʃk → k* kː / V_V (the asterisk-marked k is what McAlpin terms “weak <i>k</i>”, which tends to drop out in morphology)
+C t → ∅ / #_VrC
+C t → {t,ʈ} / V_V
+C rt → ʈ / V_V
+C p → v / V_V
+C s → t / #_VLV
+C s → j / V_{V,#}
+C s → ∅ / #V_{r̀,l}
+C s → ∅ / C_V
+C s → ∅ / V_C
+C r̀ → r̲
+C ŕ → r / V_V
+C n nː rn → {n̲,r} n̲(ː) ɳ / V_V
+C nː → n̲(ː)
+C nr̀ → n̲r̲
+C l lː → {l,ɭ} ɭ(ː) / V_V
+C l → ɭ / V_#
+T <p>Proto-Dravidian retained long vowels, possibly from the simplification of consonant clusters and/or deletion of intervocalic consonants with compensatory lengthening and/or the resulting vowels in hiatus merging
+S 14.2 Proto-Elamo-Dravidian to Achaemanid Elamite
+T <p><i>Pogostick Man</i>, from McAlpin, David W. (1974), “Toward Proto-Elamo-Dravidian”. <i>Language</i> 50(1):89 – 101
+C {i,e,u} → ∅ / #_{t,n}a
+C e → {e,i} / #C_C
+C w → ú / V_ (McAlpin uses the accented-vowel notation due to some apparent height-contrast neutralizations before /a/)
+C k ŋk ŋkː → ∅ k kː / V_V
+C mp → p(ː) / V_V
+C c → s / #_{a,u}
+C ɲc → ns / V_V
+C r̀ → r / V_{V,C}
+C ŕ → rː / V_V
+C nr̀ → nr
+C l → n / V_#
+C v → m / #_V (?)
+S 14.3 Tamil
+S 14.3.1 Standard Tamil to Colloquial Tamil
+T <p><i>schwatever</i>, from Shiffman, Harold F. <i>A Reference Grammar on Spoken Tamil</i>
+C aj → eː “(exception: never finally in monosyllables, never initially in multisyllabic words)”
+C avu aji → aw aj
+C i u → e o / _Ca
+C {k,v} → ∅ / V_V
+C aː eː iː oː uː → a ɛ i o u / _#
+C am an {aːm,aːn} → õ æ̃ ã / _#
+C {om,on} {em,en} {oːm,oːn} {eːm,eːn} → ɔ̃ ɛ̃ õ ẽ
+C um → ũ / _#
+C ∅ → ɨ / _N#
+C {ɭ,ɽ} → ∅ (sporadic, the latter very much so and contributing some compensatory lengthening)
+C l ɭ → lːʉ ɭːʉ / _#(C)V[-long]
+C ∅ → ʉ / {l,ɭ}_# if {M,Vː} previously in the lexeme
+C r → ɾ “in most dialects”
+C ɽ → ɭ
+C {ɾ,l,ɭ} → ∅ / V_S
+C i u → ɨ ʉ / short only when unstressed ! in #U
+C ɨ ʉ → ∅ / ! _#
+C ∅ → {ɨ,ʉ} / to break up clusters
+C n → ŋ / _{k,ɡ}
+C i(ː) e(ː) → u(ː) o(ː) / {m,v,p}_C̣
+C j → ∅ / V[-front]_#
+C j → jːi / E_#
+C tː nt → cː ɲc / {i,j}_
+C ʈk → kː
+C n tː → n̪ t̪ː  
+C ɳ → n “(sporadic and dialect development)”
+C ɭ → l “(again, sporadic)”
+C c → s / _{a,o,u,e}
+C cː → tʃː “(most dialects)”
+C o e → u i / _C{u,i} “(highly sporadic)”
+T <p>“There’s also only a few changes necessary to turn this into the British dialect (which didn’t merge retroflexes with alveolars):”
+C — i(ː) e(ː) → u(ː) o(ː) / _ɭ
+C — eCə oCə → Ceː Coː / #_

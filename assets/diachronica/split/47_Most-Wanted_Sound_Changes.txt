@@ -1,0 +1,44 @@
+S 47 Most-Wanted Sound Changes
+T <p>This section replicates the “Most wanted sound changes” article from Knee Quickie. It is presented mostly as it was found with the following modifications:
+T <ul>
+T <li>The formatting rules are not adhered to any longer due to the format, and the preamble (and table of contents) are omitted.
+T <li>Some liberty has been taken with the presentation of the *f → p change in Afro-Asiatic.
+T <li>Bullets are no longer present.
+T <li>Some corrections have been made (e.g., to the conditioning of the Ōkami change of *t → k).
+T <li>Instead of footnotes, sources (where cited) are listed next to the relevant entries.
+T <li>Some URLs have been shortened using <a href="http://is.gd">http://is.gd</a> due to potential conflict with the way LaTeX handles the 〈%〉 character.
+T <li>Subsection 4 is specifically listed as being “empty as of yet” for aesthetic purposes.
+T <li>Wikipedia URLs have been changed to <code>https://</code>.
+T </ul>
+S 47.1 List 1: Simple Consonant Changes
+C w → p (Navajo, some Polynesian languages)
+C kʲ ɡʲ → k ɡ (Danish)
+C ś → k (Possibly unconditional; some Samoyedic langs)
+C pʲ → kʲ (some Romanian dialects, Tsakonian)
+C ts → t (unconditional; some Samoyedic langs)
+C t → k (general Polynesian)
+C n → ŋ (Samoan, but only in colloquial speech)
+C j → p (some Polynesian languages, such as Levei and Drehet) (<a href="https://en.wikipedia.org/wiki/Proto-Austronesian_language">https://en.wikipedia.org/wiki/Proto-Austronesian_language</a>)
+C b → #c, -nc- (Sundanese)
+C ŋ → {x,h} (various Mayan languages)
+C h → ŋ (Nyole)
+C ʕ → ŋ (allegedly in European Hebrew, both Sephardic and Ashkenazi, but possibly not a <i>sound change</i> so much as a substitution) (<a href="https://en.wikipedia.org/wiki/Hebrew_language#Varieties_of_ayin">https://en.wikipedia.org/wiki/Hebrew_language#Varieties_of_ayin</a>, <a href="http://sites.google.com/site/londonsephardiminhag/pronunciation">http://sites.google.com/site/londonsephardiminhag/pronunciation</a>, <a href="http://www.forward.com/articles/105938/">http://www.forward.com/articles/105938/</a>)
+C f → p (? claimed to have occurred independently in Proto-Semitic and Proto-Omotic, and to a limited extent in Egyptian (but this may be related to the Semitic change); note that the Wikipedia article is cited to a single source and that source is admittedly theoretical, and acknowledges on page 77 another reconstruction that doesn’t believe Proto-Afro-Asiatic had /f/ at all) (Page 77 of <a href="http://is.gd/WNyXdn">http://is.gd/WNyXdn</a>, <a href="https://en.wikipedia.org/wiki/Proto-Afro-Asiatic_language">https://en.wikipedia.org/wiki/Proto-Afro-Asiatic_language</a>)
+C tš → t (general Baltic-Finnic; may not be unconditional but was certainly the most common outcome)
+C r → ɡʟ → ɣ (Hiw) (<a href="http://is.gd/jCDLO1">http://is.gd/jCDLO1</a>)
+C mb nd → ʙ dr (Nias)
+S 47.2 List 2: Conditional or complex consonant changes
+T <p>Western and Eastern Armenian often have swapped voicing in stop consonants: e.g. <i>vardapet</i> vs. <i>vartabed</i>. This is a result of changes related to aspiration.
+C w → f (Common Celtic; I’m not sure of the conditions)
+C m → n / _i (Tsakonian)
+C {t,k} → ∅ / V_V (Marathi) <i>probably with voiced stops as intermediates, since they also became silent</i>
+C p → w / V_V (Marathi)
+C b d ɡ → bː dː ɡː / V_V (some dialects of Italian; there may be more to it than this, since words like “repubblica” are in standard Italian and not just dialects)
+C t → k / _s̩ (Ōgami) <i>(NB: The article doesn’t have an underscore indicating whether this occurs before or after the /s̩/, but the linked page indicates where this change occurred)</i> (<a href="http://amritas.com/101023.htm#10192359">http://amritas.com/101023.htm#10192359</a>)
+C n → i / _s and sometimes other fricatives (Montana Salish)
+S 47.3 List 3: Vowels
+C y → u (some mainland Greek dialects, and Tsakonian; this particular sound change has been said in some places to be impossible) (<a href="https://en.wikipedia.org/wiki/Tsakonian_language#Consonants">https://en.wikipedia.org/wiki/Tsakonian_language#Consonants</a>)
+C i u → s̩ f̩ (Ōgami) (<a href="http://amritas.com/101023.htm#10192359">http://amritas.com/101023.htm#10192359</a>)
+S 47.4 List 4: Other
+T <p>This section is empty as of yet.
+T <p>  

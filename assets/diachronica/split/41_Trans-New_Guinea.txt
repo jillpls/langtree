@@ -1,0 +1,156 @@
+S 41 Trans-New Guinea
+T <p>Pawley (2012) reconstructs the following inventory for Proto-Trans New Guinea. The use of the terms “apical” and “laminal” is his, but the table has been restructured somewhat.
+<
+R 	 Labial 	 Apical 	 Laminal 	 Velar 
+R  Stop 	 p ᵐb 	 t ⁿd 	 c ᶮɟ 	 k ᵑɡ
+R Nasal 	 m 	 n 	 	 ŋ
+R Fricative 	 	 	 s
+R Approximant 	 w 	 l 	 j
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i 	 	 u
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>(From Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164)
+S 41.1 Proto-Trans New Guinea to ApalÉ¨
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C t k ŋ → {l,t} {h,k} n / #_
+C p k ⁿd → β {h,k} nj / V_V
+C {p,t} → ∅ / _#
+C e u i → a {u,ɨ} {i,ɨ}
+S 41.2 Proto-Trans New Guinea to Asmat
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C p → f / #_ (?)
+C t → s / #_i
+C k s → ∅ {t,s} / #_
+C ᵐb ᵑɡ → p k / V_V
+C p t nj → {t,r} {r,s,t} s / _#
+S 41.3 Proto-Trans New Guinea to Binandere
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C t → j / #_i
+C ŋ ᵑɡ → ∅ ɡ / #_
+C nj → s / #_ (?)
+C t → {r,s} / V_i
+C ᵐb ⁿd ᵑɡ nj → {p,ᵐb} {ⁿd,z} k z / V_V
+C a → {a,o}
+S 41.4 Proto-Trans New Guinea to Kaeti
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C {p,ᵐb} ŋɡ → b ɡ / #_
+C ᵑɡ → ɡ
+C ⁿd ᵑɡ → d k
+C u a → {u,o,y} {a,o}
+S 41.5 Kainantu-Goroka
+S 41.5.1 Gorokan
+S 41.5.1.1 Proto-Gorokan to Asaro
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C Nl → nd
+C N → N[+ same POA] / _S
+C ʔ{l,d} ʔɡ → t k
+S 41.5.1.2 Proto-Gorokan to North Fore
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N → ŋk / _V
+C N → ʔ / _S[- voice]
+C ʔ → n / before modal suffixes
+C Nw Nm N{n,j} → ŋk mp nt
+S 41.5.1.3 Proto-Gorokan to South Fore
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N → ʔ / _{V,S[- voice]}
+C ʔ → n / before modal suffixes
+C Nw Nm N{n,j} → ŋk mp nt
+C m n → mb nd / #_
+C C → ∅ / VN_V
+S 41.5.1.4 Proto-Gorokan to Gende
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C r → ʔ / _O
+S 41.5.1.5 Proto-Gorokan to Gimi
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C ʔ → ∅ / _#
+C ʔv ʔm ʔɡ ʔr → t p k v
+S 41.5.1.6 Proto-Gorokan to Hua
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C {N,r} → ʔ / _{#,C}
+S 41.5.1.7 Proto-Gorokan to Kamano
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C r → ʔ / _#
+S 41.5.1.8 Proto-Gorokan to Move
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N → ʔ / _{#,C}
+C ʔv ʔm ʔɡ ʔr ʔh → p b k t {s,f}
+C V[+ low tone] → ∅ / C_hV[+ high tone]
+C V[+ low tone] → ∅ / C_CV[+ high tone] if both vowels are the same
+S 41.5.1.9 Proto-Gorokan to Siane
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C C → ∅ / _#
+C {N,r} → ʔ / _C
+C ʔŋɡ ʔd → ŋk t
+S 41.5.1.10 Proto-Gorokan to Yagaria
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C ʔv ʔm ʔɡ ʔr ʔh → p b k t {s,f}
+S 41.5.2 Kainantu
+S 41.5.2.1 Proto-Kainantu to Auyana
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N → [+ same POA] / _C
+C N{w,d,r} nj → ŋk nt (not sure if *nj is supposed to be *ɲɟ)
+C N → ∅ / _#
+C r → ʔ / _{N,#}
+C r → ∅ / _S[- voice]
+S 41.5.2.2 Proto-Kainantu to Awa
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N → n / _{v,k,s}
+C N → ∅ / _{p,t,#}
+C Nd → n
+C ʔ → ∅ / _{p,t}
+C ʔw ʔb ʔd ʔɡ → m p t k
+S 41.5.2.3 Proto-Kainantu to Gadsup
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N → ∅ / _N
+C N → [+ same POA] / _C
+C nw nr → mb nd
+C {D,Y} → ∅ / _n
+C YO[+ voice] YO[- voice] → Y t
+C DO[+ voice] DO[- voice] → nd nt
+S 41.5.2.4 Proto-Kainantu to Usarufa
+T <p><i>Pogostick Man</i>, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. <i>Language and Linguistics in Melanesia</i> 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. <i>Language and Linguistics in Melanesia</i> 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. <i>Ethnologue: Languages of the World</i>, Seventeenth edition. Dallas, Texas: SIL International. Online version: &lt;<a href="http://www.ethnologue.com/17/subgroups/gorokan/">http://www.ethnologue.com/17/subgroups/gorokan/</a>&gt;
+C N₁N₂ → N₂ː ?
+C N → ʔ / _O
+C N → n / _V
+C N{w,r} Nj → ʔk ʔt
+C r → ʔ / _C
+S 41.6 Proto-Trans New Guinea to Kalam
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C t → {t,∅} / _#
+C l → ɽ
+T <p>Frequent insertion of “epenthetic vowels, often realized as very short [ɨ], but in some contexts as a copy of a neighboring full vowel. In some cases the epenthetic vowels appear to be, historically, reductions of full vowels”
+S 41.7 Proto-Trans New Guinea to Kâte
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C k ᵐb ⁿd → {k,h} b {s,t} / #_
+C ᵐb ⁿd → {ᵐb,p} s / V_V
+C p k → t ʔ / _#
+C p → f
+C u a → {u,ɔ} {ɔ,a}
+S 41.8 Proto-Trans New Guinea to Kiwai
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C t k ᵐb → {s,t} {ɡ,∅} {b,p} / #_
+C t ᵐb ⁿd {k,ᵑɡ} nj → {r,t} p {d,t} ɡ r / V_V
+C s → {s,t} / #_ (?)
+C u i → {u,o} {i,e}
+S 41.9 Proto-Trans New Guinea to Selepet
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C ᵐb ⁿd s → b {s,t} {t,s} / #_
+C t ᵐb nj s → r {b,p} ⁿd {s,d} / V_V
+C t → t / _# (?)
+C ŋ → {m,ŋ} / _#
+C ᵑɡ → ɡ
+C u o a e → {u,ɔ} {o,ɔ} {a,ɔ} {e,o}
+S 41.10 Proto-Trans New Guinea to Telefol
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C {p,ᵐb} → f / #_
+C s → s / #_ (?)
+C ᵐb ⁿd ᵑɡ → b n k / V_V
+S 41.11 Proto-Trans New Guinea to Middle Wahgi
+T <p><i>Pogostick Man</i>, from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In <i>Languages &amp; Linguistics in Melanesia</i> Special Issue I:89 – 164
+C n ŋ → m n / #_
+C ᵑɡ → {ᵑɡ,ŋ} / V_V
+C i → {i,e}

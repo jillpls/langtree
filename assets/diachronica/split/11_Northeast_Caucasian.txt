@@ -1,0 +1,167 @@
+S 11 Northeast Caucasian
+T <p>Proto-Northeast Caucasian is reconstructed as having had the following consonant inventory. Phonemes in parentheses or braces are so marked on User:Petusek’s page. Due to the inventory, the usual table format is modified.
+<
+R 	 Nasal 	 Plosive 	 Fricative 	 Affricate 	 Cluster 	 Resonant
+R  Bilabial 	 m 	 (p) b
+R Alveolar 	 n 	 t tʼ (d) 	 s (sː) 	 ts tsː tsʼ tsːʼ dz 	 st stː 	 r
+R Lateral 	 	 	 ɬ ɬː 	 tɬ tɬː tɬʼ tɬːʼ (dɮ) 	 	 l
+R Postalveolar 	 	 	 ʃ ʃː 	 tʃ tʃː tʃʼ tʃːʼ dʒ
+R Velar 	 	 	 (x) (xː) 	 k (kː) kʼ (kʼː) ɡ
+R Uvular 	 	 	 	 q qː (qʼ) qːʼ (ɢ)
+R Pharyngeal 	 	 	 	 	 {ʕ}
+R Glottal 	 	 {ʔ}
+>
+T <p>My guess is that what I’ve transcribed here as length (it’s represented by doubled consonants in the source) is probably supposed to represent some sort of fortis-lenis distinction, given that in other places I think I’ve seen these doubled consonants in initial position, although I might be wrong, as I’m not very familiar with the morphology of the languages in question. Consonants such as *tsː are written 〈tts〉 in the source; unless it’s the actual fricative that is geminate, the stop is the doubled consonant.
+T <p>The citation format for Nichols (2003) is modified from that found in Wikipedia contributors (2014), “Northeast Caucasian languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Northeast_Caucasian_languages&amp;oldid=610673712">https://en.wikipedia.org/w/index.php?title=Northeast_Caucasian_languages&amp;oldid=610673712</a>&gt;, and is assumed to be the same article. The publication date for User:Petusek’s page is taken from the revision history at <a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>.
+T <p>(From User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251)
+S 11.1 Proto-Northeast Caucasian to Proto-Avar-Andic
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C l → {l,r}
+T <p>*b is “[p]rone to change to *m”
+S 11.1.1 Proto-Avar-Andic to Akhvakh
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C p → h
+C dz dʒ → {tsːʼ,z} {tsːʼ,dʒ}
+C {ts,st} → tʃ
+C tɬː dɮ → tɬ(ː) tɬː
+C kː ɢ → xʲ {qːʼ,ɣ}
+C {l,r} → ∅ (sometimes, only from original *l)
+S 11.1.2 Proto-Avar-Andic to Andi
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C {ts,st} dz → s {tsːʼ,z}
+C stː → sː
+C dʒ → {tʃːʼ,dʒ}
+C tɬ tɬ(ː) tɬ(ː)(ʼ) dʒ → ɬ tɬ(ː) tɬ(ː)(ʼ) tɬː
+C q ɢ → x {qːʼ,ɣ}
+S 11.1.3 Proto-Avar-Andic to Avar
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C ts tsː tsʼ tsːʼ dz → sh ts tʃʼ ts(ː)ʼ tsʼ
+C st(ː) → ts
+C tʃ tʃː tʃːʼ dʒ → ts(?) tʃ tʃ(ː)ʼ tsʼ
+C tɬ tɬʼ tɬː tɬːʼ → ɬ tʼ tɬ tɬ(ː)ʼ
+C q qːʼ ɢ → x {q(ː)ʼ,ɡh} qʼ (not sure if that last 〈gh〉 should be ɣ)
+C s sː ɬː x xː → {s,ʃ} x ɬ {x,h} x
+C m → {m,n}
+S 11.2 Proto-Northeast Caucasian to Dargi
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+T <p>*b is “[p]rone to change to *m”
+C {tsː,st} tsːʼ dz stː → ts z tsː s
+C tʃ tʃː dʒ → {tsʼ,tʃʼ} ʒ ts
+C tɬ tɬː tɬʼ tɬːʼ → k {xʲː,kː} kʰ {ɡ,q}(?)
+C qːʼ → ʕ
+C ʃ ʃː ɬ ɬː → {s,ʃ} ʃ xʲ {xʲ,ʃ}
+S 11.3 Proto-Northeast Caucasian to Khinalug
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C b d → {b,v} z
+T <p>The development of *tsʼ is unclear; in the user page there’s a slash but it might be a typo for an apostrophe
+C {tsː,st} {tsːʼ,dz} → ts tsʼ
+C {tʃ(ː),dʒ} → tʃʼ
+C tɬ tɬː tɬʼ tɬːʼ dɮ → k {k,xʲ} {kʼ,ɡ} {kʼ,kː} kʼ
+C kː kʼ ɡ → k {kʼ,ɡ} {kʼ,kː}
+C {qːʼ,ɢ} → qʼ
+C sː ɬ(ː) xː → h xʲ x
+C r → n / _C
+C r → {r,∅}
+S 11.4 Proto-Northeast Caucasian to Lak
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C b d → {pː,b} {tː,d} (but *b is “[p]rone to change to *m”)
+C {tsː,stː} dz st → sː {tsː,z} ts
+C tʃ tʃː dʒ → {ts,tʃ} {tsʼ,tʃʼ} tʃ(ː)ʼ
+C tɬ tɬː tɬ(ː)ʼ dɮ → xʲ xː kʼ {kː,l}
+C ɡ → kː
+C qʼ qʼː ɡ → {qʼ,j} qʼ {qː,ɣ}
+C ʃ ɬ ɬː → s {xʲ,ʃ} xː
+C m l → {m,n} {l,∅}
+S 11.5 Proto-Northeast Caucasian to Proto-Lezgic
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+T <p><i>NB: These changes here probably aren’t “proper” sound changes, whatever that’s supposed to mean, but there doesn’t seem to be any particular sound change or set of sound changes that defines this family, so I’ve elected to go with something that seems to nearly work and note the exceptions.</i>
+C q ɢ → {x,q} ɣ
+S 11.5.1 Proto-Lezgic to Agul
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C b d → {b,w} {d,z}
+C {ts,st} tsː tsːʼ stː dz → {s,ts} {ts,tʃ} tː s z
+C tʃːʼ → tʃː
+C tɬ tɬː tɬʼ tɬːʼ dɮ → xʲ x kʼ kː {,j,xʲ}
+C qːʼ → qː
+C ɬ(ː) xː → xʲ x
+C m → {m,b}
+S 11.5.2 Proto-Lezgic to Archi
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C d → r / _#
+C d → {d,tː}
+C {ts,st} tsː tsːʼ stː dz → s {s,ʃ} tsʼ sː ts
+C tʃ(ː) dʒ → ʃ tʃ
+C tɬ tɬː tɬʼ tɬːʼ dɮ → ɬ ɬ(ː) kʼ tɬʼ tɬː
+C kː ɡ → x {kː,ɡ}
+C ɣ → q (more likely, *ɢ → q instead of → ɣ)
+C q qːʼ → x q(ː)ʼ
+C sː xː → {sː,h} x
+S 11.5.3 Proto-Lezgic to Lezghi
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C b d → {pː,b} {tː,d}
+C {ts,st} tsː tsːʼ dz → {ʃ,tʃ} tʃ(ʼ) {tʃː,dʒ}
+C tɬ tɬː tɬʼ tɬːʼ dɮ → xʲ {ɣʲ,ɡ} qʼ k(ʼ) {kː,ɣʲ}
+C kː ɡ → ɣ kː
+C ɣ → {qː,ɣ} (again, probably a difference in the development of *ɢ than this strict sound change)
+C qːʼ → q(ʼ)
+C ʃː ɬ ɬː x xː → ɣʲ j ʃ ɣ x
+S 11.5.4 Proto-Lezgic to Rutul
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C b d → {b,w} {d,z}
+C {ts,st} tsːʼ dz → {s,ts} {d,t} z
+C tʃ tʃː tʃːʼ → {ʃ,tʃ} ʃ tʃ
+C tɬː tɬʼ tɬːʼ dɮ → xʲ qʼ q(ʼ) {w,xʲ,j}
+C kː → x
+C qːʼ → q(ʼ)
+C sː ɬ(ː) xː → {ħ,xʲ} {sː,h} x
+C m → {m,b}
+S 11.5.5 Proto-Lezgic to Tabassaran
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C b d → {b,w} {d,z}
+C {ts,st} tsː tsːʼ → {s,ts} {ts,tʃ} tsː
+C tʃ tʃː tʃːʼ → {ʃ,tʃ} {tʃ,dʒ} {tʃː,tʃʼ}(?)
+C tɬ tɬː tɬʼ tɬːʼ dɮ → xʲ {ɣʲ,ɡ} k kː ɣʲ
+C kː → q
+C ɬ {ʃː,ɬː} xː → xʲ ʃ x
+C m → {m,b}
+S 11.5.6 Proto-Lezgic to Udi
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C ts tsː tsʼ tsːʼ dz → {∅,s} tʃ {∅,tsʼ} {tsʼ,tʃʼ} z
+C t → ∅ / s_
+C tʃ tʃː tʃʼ tʃːʼ dʒ → {∅,ʃ} tʃ ∅ tʃʼ {dʒ,tʃ}
+C tɬ tɬː tɬʼ tɬːʼ dɮ → {∅,x} q {∅,qʼ} qʼ {ɣ,l}
+C kː → q
+C q qʼ qːʼ ɢ → ∅(?) ∅ qʼ ɣ
+C {ɬ(ː),xː} → x
+S 11.6 Proto-Northeast Caucasian to Nakh
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C st stː → st(ʼ) st
+C tsː tʃː → ts tʃ / #_
+C tsːʼ → tsː
+C {tsː,tʃː,dz,dʒ} → tː / _#
+C tɬ(ː) tɬʼ tɬːʼ → x qʼ ʕ
+C kː qːʼ → xk(?) qʼ
+C ʃː ɬː xː → ʃ ɬ x
+C l → r / _#
+C r → d / #_
+S 11.7 Proto-Northeast Caucasian to Proto-Tsezic
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+T <p>*b is “[p]rone to change to *m”
+C {ts,st} {tsːʼ,dz} → s ts
+C tʃ {tʃː,dʒ} → ʃ tʃ (the change of *tʃːʼ is conjectured for Bezhta, as the change is only listed in Tsez, but given the development of *tsːʼ I don’t find it unreasonable to put it here)
+C tɬ tɬːʼ → ɬ tɬ
+C ɢ → q
+C s xː → z x
+C l → {l,r}
+S 11.7.1 Proto-Tsezic to Bezhta
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+T <p>*ɬ may have remained ɬ
+T <br>*r remained when intervocalic
+S 11.7.2 Proto-Tsezic to Tsez
+T <p><i>Pogostick Man</i>, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322">https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&amp;oldid=351133322</a>&gt;, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, <i>Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson</i> 207 – 251
+C tsː tɬː → z l / V_V
+C tsː tɬː → s ɬ
+C kːʼ ɡ → k kʼ
+C q qːʼ → x(?) q
+C sː ʃ ʃː ɬ ɬː x → s ʒ ʃ l ɬ ɣ
+C r → {r,l,∅}

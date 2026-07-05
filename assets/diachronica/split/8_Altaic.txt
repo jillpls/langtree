@@ -1,0 +1,251 @@
+S 8 Altaic
+T <p>The Wikipedia gives the following reconstruction, slightly adapted, for a hypothetical Proto(-Macro)-Altaic language, citing Blažek (2006) citing Sarostin <i>et al.</i> (2003) and porting over into IPA:
+<
+R 	 Bilabial 	 Alveolar/Dental 	 Alveolopalatal 	 Postalveolar 	 Paltal 	 Velar 
+R  Nasal 	 m 	 n 	 nʲ 	 	 	 
+R Plosive 	 p pʰ b 	 t tʰ d 	 	 	 	 k kʰ ɡ 
+R Fricative 	 	 s z 	 	 ʃ 	 	 
+R Affricate 	 	 	 	 t͜ʃ t͜ʃʰ d͜ʒ 	 	 
+R Trill 	 	 r 	 rʲ 	 	 	 
+R Approximant 	 	 l 	 lʲ 	 	 	 
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 i y 	 	 u 
+R Mid 	 e ø 	 	 o 
+R Near-Open 	 æ 	 	 
+R Open 	 	 a 	 
+>
+T <p>*z would only have ever existed word-initially; *r and *j would only have been medial. In addition, Proto-(Macro-)Altaic also is thought to have had a bitonal pitch-accent system, with the syllable carrying the tone.
+T <p>It is important to note that the Altaic grouping is highly controversial and is not accepted by many mainstream linguists.
+T <p>(From Wikipedia contributors (2011), “Altaic languages”. <i>Wikipedia, the Free Encyclopedia.</i> &lt;<a href="http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228">http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228</a>&gt;)
+S 8.1 Proto-Altaic to Proto-Japonic
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Altaic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228">http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228</a>&gt;, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), <i>Etymological Dictionary of the Altaic Languages</i>. Leiden: Brill Academic Publishers
+T <p><i>NB: Does not include clusters.</i>
+C a → ə / _Ce
+C a → i / _Ci
+C a → u / _Cu
+C V → a / _Ca
+C u → a / P_Ce
+C {a,e,o,æ} i u y ø → ə i ua {u,ə} {ə,u} / _Ce
+C {a,æ,e,ø,i,y} o → i u / _Ci
+C e i {o,u} æ ø y → {ə,a} {i,ə} ə a {ə,u} {u,ə} / _Co
+C V → u / _Cu
+C pʰ tʰ kʰ → p t k
+C b → p / #_
+C b → w / ! _{a,ə,Vj}
+C tʃʰ → t
+C tʃ dʒ → t d / #_
+C tʃ → s / maybe ! _#?
+C dʒ → j
+C ɡ → ∅ / iV_
+C ɡ → k / else
+C {ʃ,z} → s 
+C n → m / #_
+C ŋ → m / #_{æ,ø,y}
+C ŋ → {∅,n} #_ else
+C N → {m,n}
+C r → t / _{i,u}
+C rʲ → {r,t}
+C l(ʲ) → n / #_
+C l lʲ → r s / else
+C j → {j,∅}
+C U[+long] → U[-long]
+S 8.1.1 Early Middle Japanese to Modern Japanese
+T <p><i>Zhen Lin</i>
+T <p><i>NB: The ordering of these changes may be slightly anachronic.</i>
+C p → ɸ
+C ɸ → w / V_V
+C (w)e → je
+C ∅ → w / _o
+C w → ∅ / ! _{a,o}
+C au iu uu eu ou → ɔː juː uː joː oː
+C j → ∅ / _e
+C w → ∅ / _o
+C w → ∅ / k_a
+C ɸ → h / ! _u
+C ɔː → oː
+T <p>“Affrication of /ti di/ probably happened very early. Denasalization of the prenasalized stops happened relatively later. Final /m/ merged with /n/ at some point, and [dʒ] (from */dj/) and [ʒ] (&lt; */zj/) also merged.”
+S 8.2 Proto-Altaic to Proto-Korean
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Altaic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228">http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228</a>&gt;, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), <i>Etymological Dictionary of the Altaic Languages</i>. Leiden: Brill Academic Publishers
+T <p><i>NB: Does not include clusters.</i>
+C {tʰ,d} {k,ɡ} → r {h,∅} / {C,V}_{C,V}
+C pʰ tʰ kʰ → p t {k,h}
+C b → p / #_
+C d → t
+C {tʃʰ,dʒ} → tʃ
+C ɡ → k / #_
+C {ʃ,z} → s
+C {nʲ,ŋ} → n / #_
+C ŋ → {ŋ,∅}
+C rʲ → r
+C l(ʲ) → n / #_
+C l(ʲ) → r / else
+C j → {j,∅}
+C U[+long] → U[-long]
+T <p>Syllable pitches reverse, basically, for whatever reason
+S 8.3 Proto-Altaic to Proto-Mongolic
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Altaic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228">http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228</a>&gt;, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), <i>Etymological Dictionary of the Altaic Languages</i>. Leiden: Brill Academic Publishers
+T <p><i>NB: Does not include clusters.</i>
+C a → {a,i} / _Ce
+C a → {a,e} / _Ci
+C a → {a,i,e} / _Co
+C a → {a,o,u} / _Cu
+C e o u æ ø y → {a,e} {o,u} {a,o,u a {a,o,u} {o,u,i} / _Ca
+C a e i o u æ ø y → {a,i} {e,ja} {e,i} {ø,y,o} {o,u,y} {i,a,e} {e,ø} {ø,y,o,u} / _Ce
+C i → e / P_Ci
+C a e u æ ø y → {a,e} {e,i} {y,ø} {i,e} {i,e,ø} {ø,y,o,u} / _Ci
+C e → {y,ø} / P_Co
+C e → {y,ø} / C_Po
+C e → o / P_Cu
+C e → o / C_Pu
+C a e o i æ ø y → {a,i,e} {a,e} u {o,u} e {ø,y,o,u} {o,u} / _Co
+C a e {o,u} æ ø y → {a,o,u} {e,a} {o,u} {a,o,u} {e,i,u} {i,o,u,y,ø} / _Cu
+C b → h / medially, ! {r(ʲ),l(ʲ)}_ or _ɡ
+C pʰ → {h,j} / #_
+C pʰ → {b,h} / medially
+C pʰ → b / #_U[+high pitch]
+C p → h (sporadic)
+C p → b
+C tʰ → d / _#
+C t(ʰ) d → tʃ dʒ / _i
+C tʰ → t / else
+C tʃ → dʒ / #_i
+C tʃ → d / #
+C tʃʰ → tʃ
+C ɡ → h / ! {C,V}_h
+C k → ɡ / ! #_
+C kʰ → ɡ / {C,V}_h
+C kʰ → k / else
+C z → s
+C ʃ → tʃ / #_a
+C ʃ → s / else
+C nʲ → dʒ / #_
+C nʲ → {j,n} / else
+C ŋ → ɡ / #_u
+C ŋ → n / #_{a,o,e}
+C ŋ → {∅,j} / #_
+C ŋ → {m,n,ŋ,h}
+C rʲ → r
+C l → {n,l} / #_
+C lʲ → dʒ / #_i
+C lʲ → d / #_
+C lʲ → l
+C j → {j,h}
+T <p>Loss of syllable pitch and length
+S 8.4 Proto-Altaic to Proto-Tungusic
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Altaic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228">http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228</a>&gt;, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), <i>Etymological Dictionary of the Altaic Languages</i>. Leiden: Brill Academic Publishers
+T <p><i>NB: Does not include clusters.</i>
+C o → {o,u} / _CV
+C æ → i / {s,ʃ,x}_Ca
+C {u,ø,y} æ → {o,u} ia / _Ca
+C y → u / P_C{e,i}
+C æ ø → i {o,u} / _Ce
+C æ → i / {s,ʃ,x}_Ci
+C æ ø y → ia {o,u} i / _Ci
+C {u,æ} ø → {o,u} i / _Co
+C ø → i / {s,ʃ,x}_Cu
+C {u,æ,y} ø → {o,u} ia / _Cu
+C p → b / medially
+C pʰ → p
+C t → dʒ / #_{æ,ø,y}
+C t → d / #_
+C tʰ tʃʰ → t tʃ
+C k → {k,ɡ} / #_
+C k → ɡ
+C kʰ → x / #_
+C kʰ → {x,k}
+C z → s
+C rʲ lʲ → r l
+C U[-long +low pitch] U[+long -low pitch] → U[+long] U[-long]
+S 8.5 Proto-Altaic to Proto-Turkic
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Altaic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228">http://en.wikipedia.org/w/index.php?title=Altaic_languages&amp;oldid=453651228</a>&gt;, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), <i>Etymological Dictionary of the Altaic Languages</i>. Leiden: Brill Academic Publishers
+T <p><i>NB: Does not include clusters.</i>
+C a ø → {a,ʌ} a / P_Ca
+C a e i u æ ø y → a {a,ʌ,e} {ɯ,i} {u,o} {ia,ja,ɛ} {ia,ja} ɯ / _Ca
+C y → i / {r(ʲ),l(ʲ)}_e
+C e → ja / #_C{e,i}
+C ø → ʌ / P_Ce
+C i → e / {r(ʲ),l(ʲ)}_e
+C a {e,i} o u æ ø y → {ɛ,a} ɛ {ø,o} {y,u} {ia,ja,ɛ} {ia,ja} {y,ø} / _Ci
+C æ → a / P_Co
+C æ → ʌ / P_Cu
+C a e i æ ø y → {o,ja,aj} {ʌ,ɜ} ɯ {ia,ja} {o,u} {u,o} / _Co
+C e i æ ø y → {ɛ,a,ʌ} {ɯ,i} {e,a} {u,o} ɯ / _Cu
+C {pʰ,ŋ} → {∅,j} / #_
+C pʰ → p
+C tʰ → d / #_(V){lʲ,r(ʲ)}
+C tʰ → t
+C {t,tʃ} → d / #_
+C k → ɡ / _(V)r
+C kʰ → k 
+C ʃ → tʃ / #_a
+C ʃ → s 
+C m n(ʲ) → b j / #_
+T <p>Loss of syllable pitch
+T <p>The wiki at Firespeaker.org gives the following alternate list of sound changes from Proto-Altaic to (Pre-)Proto-Turkic.
+T <p><i>Pogostick Man</i>, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. &lt;<a href="http://wiki.firespeaker.org/Turkic_sound_changes">http://wiki.firespeaker.org/Turkic_sound_changes</a>&gt;
+C {ʒ,dʒ} → j / #_ (marked as to Pre-Proto-Turkic)
+C {d,n} → j / #_ (?) (marked as to Pre-Proto-Turkic)
+C {N,l,r,ʃ,z} → ∅ / #_
+C p → ɸ → h / #_
+C d ɡ → t k (may have been part of a more sweeping merger; Firespeaker calls it “lenis-fortis”)
+C {d,n}ʲ sʲ → j ʃ / #_
+C rʲ → z
+S 8.5.1 Proto-Turkic to Proto-Kypchak
+T <p><i>Pogostick Man</i>, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. &lt;<a href="http://wiki.firespeaker.org/Turkic_sound_changes">http://wiki.firespeaker.org/Turkic_sound_changes</a>&gt;
+C V[- long] → ∅ (shared with Old Turkic)
+C h → ∅ (shared with Old Turkic)
+C nʲ → j
+C b…n → m…n
+C d ɣ → t x / _#
+C d → t / #_ (“kind of”, something about evidence from borrowings)
+C V → V[- round] / U_
+C b → v / V_
+C v → w
+C ɡm rɡ → mɡ ɡr (this second one is listed as → rɡ but it might be a typo)
+C rd → dr (possibly sporadic and/or confined to Kazakh)
+C ɣ → w / {a,u,i,o}_
+C {e,æ}b ub → ew uw
+C {d,ɡ} → j / ø_
+C d → ð → j / V_
+C ɡ → w / V_
+C ew (→ øj) → yj
+C æ → e
+C s → tʃ / _Vtʃ
+C s → ç / _Vç
+C a → æ / ! _B
+C f → w / _V
+C f → p / else
+C ŋ → ɡ / syllable-final
+S 8.5.1.1 Proto-Kypchak to Kazakh
+T <p><i>Pogostick Man</i>, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. &lt;<a href="http://wiki.firespeaker.org/Turkic_sound_changes">http://wiki.firespeaker.org/Turkic_sound_changes</a>&gt;
+T <p><i>NB: Most likely incomplete; all changes listed are stated as being “[s]hared with Nogay and Karakalpak”.</i>
+C tʃ → ʃ
+C j → dʒ / #_ (did not occur in Qara Nogay)
+C dʒ → ʒ (did not occur in Qara Nogay or Central Nogay)
+C w → ∅ / ɯ_
+S 8.5.1.2 Proto-Kypchak to Kyrgyz
+T <p><i>Pogostick Man</i>, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. &lt;<a href="http://wiki.firespeaker.org/Turkic_sound_changes">http://wiki.firespeaker.org/Turkic_sound_changes</a>&gt;
+C j → ∅ / _l (sporadic?)
+C b → m / V_V (sporadic?)
+C {u,ɯ}w {i,y}w aw {æ,e}w → uː yː oː øː
+C ɣ → ∅ / V_V
+C æ Vh {ʕ,h} → ɑː Vː ∅ (seems to have largely been confined to loanwords from Persian)
+C j → dʒ / #_
+C x → q
+C nj → jn
+C ∅ → U / #_{l,r} (not sure what 〈U〉 represents here; maybe just some sort of back vowel?)
+C e → i / _ɡ
+C e → i / k_y (maybe they mean k_j?)
+S 8.5.2 Proto-Turkic to Sakha
+T <p><i>Pogostick Man</i>, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. &lt;<a href="http://wiki.firespeaker.org/Turkic_sound_changes">http://wiki.firespeaker.org/Turkic_sound_changes</a>&gt;
+C {e,ɤ}ː → je (the second one is conjectured based on my admittedly sparse knowledge of Turkish; I can only guess that 〈ė〉 is some sort of back unrounded vowel)
+C o oɡ ø øɡ iɡ → wo ɥø oː øː iː
+C a{ɡ̌(ɯ),b} {o{ɡ̌,b},aɡ̌u} u{ɡ̌,b} → ɰa wo uː
+C iɡ̌ → ɯː → iː (but original ɯː unaffected?)
+C eɡ → {je,iː,ji}
+C d s {ʃ,z} → t ∅ s / V_V
+C s → ∅ / #_
+C {z,ʃ} → h
+C j → s (possibly only initially?)

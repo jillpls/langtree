@@ -1,0 +1,197 @@
+S 42 Uralic
+T <p>The following reconstructed phonology for Proto-Uralic is adapted from the Wikipedia:
+<
+R 	 Bilabial 	 Dental 	 Alv. 	 Alv.-pal. 	 Palatal 	 Postalv. 	 Velar 	 (Unk.) 
+R  Nasal 	 m 	 	 n nʲ 	 	 	 	 ŋ 	 
+R Plosive 	 p 	 	 t 	 	 	 	 k 	 
+R Fricative 	 	 ð ðʲ 	 s 	 ɕ 	 ʃ 	 	 	 
+R Trill 	 	 	 r 	 	 		 	 
+R Approximant 	 w 	 	 l lʲ 	 	 	 	 	 
+R Unknown 	 	 	 	 	 	 	 	 x 
+>
+<
+R 	 Front 	 Back 
+R  Close 	 i y 	 ɯ u 
+R Mid 	 e 	 o 
+R Open 	 æ 	 ɑ 
+>
+T <p>For the series of changes starting with Proto-Uralic to Pre-Finnic and ending with Proto-Finnic to Livonian and in several other of Tropylium’s contributions, the following alterations to the stand-in variable list apply.
+T <ul>
+T <li>/@/ means that a vowel assimilates to the one that comes before it.
+T <li>/A O U/ assimilate to [ɑ o u] or to [æ ø y], with the specific phone dependent upon the vowel harmony.
+T <li>ê ô may have been semi-rounded forms of /ɪ ʊ/.
+T <li>˟ is a final which geminates the next word’s first consonant; if no such consonant begins the word, [ʔː] or hiatus occurs here.
+T <li>X stands for the second mora of a syllable, be it a consonant, as part of a diphthong, or as a segment of a long vowel.
+T </ul>
+T Changes marked with an asterisk are somewhat contentious.
+T <p>Tropylium wishes to note that his sound changes are subject to change. (Note 2014/06/21: As per a Tumblr post of his, <a href="http://tropylium.tumblr.com/post/81916666722/index-diachronica-4-2">http://tropylium.tumblr.com/post/81916666722/index-diachronica-4-2</a>, many of the compilations presented here are out of date or erroneous, and he still is updating his page on Finnic, <a href="http://www.frathwiki.com/Finnish">http://www.frathwiki.com/Finnish</a>.)
+T <p>(From Wikipedia contributors (2011), “Proto-Uralic language”. <i>Wikipedia, The Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Uralic_language&amp;oldid=442512196">http://en.wikipedia.org/w/index.php?title=Proto-Uralic_language&amp;oldid=442512196</a>&gt;; the TCL thread and KQ pages proper; and Tropylium.)
+S 42.1 Proto-Uralic to Pre-Finnic
+T <p><i>Tropylium</i>, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. <i>Otava</i>; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. <i>WSOY</i>; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_kallio.pdf">http://www.sgr.fi/sust/sust253/sust253_kallio.pdf</a>&gt;; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf">http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf</a>&gt;
+C ŋ → k / _#, in latives
+C ŋ → n / _# else
+C iw ow → y uː / _(C) (*)
+C x → @ / _C
+C m → n / _{t,tsʲ,#}
+C ɤ(ː?) ɑː æː → ɑ(ː?) oː eː / stressed
+C a → æ / {a,e,ê,i,y}(X)(C)(C)_, when unstressed
+C Aw → o / unstressed (possibly analogical)
+C i → e / _C, when unstressed
+C iw → u / unstressed
+S 42.1.1 Pre-Finnic to Proto-Finnic
+T <p><i>Tropylium</i>, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. <i>Otava</i>; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. <i>WSOY</i>; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_kallio.pdf">http://www.sgr.fi/sust/sust253/sust253_kallio.pdf</a>&gt;; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf">http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf</a>&gt;
+C V → Vː / _#
+C ê ô → e o / _(X)Ci
+C ê → y / _(X)CA
+C ô → ɯ → i / _(X)CA
+C ej → i / unstressed
+C æ → e / _j, unstressed
+C ɑ → e / ”{o,u}(X)C_j
+C ɑ → o / ”{a,e,i}(X)C_j
+C ixi uxu → øː oː
+C xi → @ / else
+C x → w / {U,O}_C
+C x → j / {I,E}_C
+C UŋA eŋi → Oː øː
+C ŋi → @ / V_
+C ŋ → n / _t (?)
+C ŋ → j / _Cʲ (possibly _F instead?)
+C ŋ → w / _{A,O,U}
+C ŋ → w / {O,U}_
+C ŋ → w / _C ! _k
+C ŋ → w / C_
+C uwa → oː (*)
+C Uwi ewi → oː øː
+C i → ∅ / æw_ 
+C wI → i
+C ji → O / {i,e,y}
+C i → ∅ / Aj_#
+C i → ∅ / {o,u}j_
+C j → ∅ / C_i{C,#}
+C yje → øː → jø (?)
+C uw ij → ow ej / _C
+C tʃ tsʲ → ʃ sʲ / #_
+C ðʲ sʲ tsʲ(ː) lʲ → ð s ts(ː) l
+C nʲ → ni / #(C)i_V
+C nʲ → in / V_V
+C nʲ → n / else
+C n → ∅ / _tː
+C w → ∅ / o_st (*)
+C ð → t
+C tʃ → ts / _k, in South Estonian
+C tk → k / in Pre-Livonian (?)
+C tʃ tʃː → t tʃ
+C t → ts / _i ! following a coronal obstruent or “before a derivational suffix”
+C tj → ts / ! following a coronal obstruent or “before a derivational suffix”
+C ʃ → ʂ → x
+C s → x / _l
+C n → ∅ / _{s,ts}
+C w → ʋ
+S 42.1.1.1 Proto-Finnic to Proto-Finnish
+T <p><i>Tropylium</i>, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. <i>Otava</i>; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. <i>WSOY</i>; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_kallio.pdf">http://www.sgr.fi/sust/sust253/sust253_kallio.pdf</a>&gt;; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf">http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf</a>&gt;
+C j w → i U / V_{C,#}
+C i → ∅ / {VC,ks}_ at the ends of a suffix
+C e → ∅ / C[+coronal]_%
+C pː tː tsː kː → pˑ tˑ tsˑ kˑ
+C p t ts s k → b d s z ɡ
+C b d ɡ → β ð ɣ / ! N_
+C ɣ → j~ʋ
+C βi → U / _#
+C f → ʋ / #_
+C ʋ → ∅ / #_{o,u,y}
+C j → ∅ / _i (*)
+C ∅ → ʋ / #_{yː,øː,oː}
+C oi → o / unstressed
+C Vː → V[-long] / _i
+C {kt,pt} {kts,pts} → tː tːs
+C xk → kː (even across word boundaries)
+C (t(ː))sn kx(tx) rn ln → sː xː rː lː
+C {p,t,k}({p,t,k})n {p,t,k}({p,t,k})m → nː mː
+C {p,t,k} → ∅ / _st  
+C {ks,nts} nt → s t / _#
+C ts tsˑ tsː → s θˑ θː
+C {z,x(ː)} → h
+C e → @ / h_ (suffixal)
+C {p,k} → h / _t
+S 42.1.1.1.1 Proto-Finnish to Standard Finnish
+T <p><i>Tropylium</i>, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. <i>Otava</i>; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. <i>WSOY</i>; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_kallio.pdf">http://www.sgr.fi/sust/sust253/sust253_kallio.pdf</a>&gt;; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf">http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf</a>&gt;
+C mb nd ŋɡ → mː nː ŋː
+C eː øː oː → ie yø uo
+C pˑ tˑ θˑ kˑ → p t θ k
+C j → i / C_, when initial in a suffix
+C Vh → hV / {j,v,n,r,l}_# (also some double-metathesis triggered by the condition of being m_ ?)
+C sn → ns
+C V → Vː / h_hC
+C V → Vː / _hC (sporadic)
+C {k,x} → ˟ / _#
+C t → ∅ / s_r
+C p → β → U / _R
+C t → z → U / _r{A,O}
+C t → z → @ / _r{i,e}
+C k → z → @ / _j
+C k → ɣ i / {i,e}_R{i,e}
+C k → ɣ → U / {A,O,U}_R ! R = j
+C β → ʋ
+C ʋ → ∅ / _UC
+C ið → j / ”V_V
+C lð rð → lː rː
+C ð → ∅ / ! ”V(X)_
+C ɣ → j / C_e
+C ɣ → ʋ / U_U
+C ɣ → ʔ / VV0_V0 ! V0 = U
+C ɣ → ∅ / else
+C h → ∅ / V[-stress](X)_V
+C AO → {A,O,U}ː / unstressed
+C e → i / A_, when unstressed
+C Ue → eː / unstressed
+C VU → Vː / _#
+C iU OU → Uː Oː
+C æ → a / e(C…)_(C…)o
+C e → ø / #(C…)_y
+C i → y / #(C…)l_y
+C i → y / #(C…)_væ
+C θ(ː) ð → ts d (this latter does have some <i>highly</i> sporadic exceptions; additionally, in some dialects these may become {t(ː),h~t} and {r,∅}, respectively)
+S 42.1.1.1.2 Standard Finnish to Modern Standard Finnish
+T <p><i>Tropylium</i>, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. <i>Otava</i>; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. <i>WSOY</i>; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_kallio.pdf">http://www.sgr.fi/sust/sust253/sust253_kallio.pdf</a>&gt;; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf">http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf</a>&gt;
+C n → ∅ / _#
+C d → ∅ / _r “in inherited vocabulary”
+C Va → Vː / unstressed
+C ie yɤ uo → iː yː uː / _A
+S 42.1.2 Proto-Finnic to Livonian
+T <p><i>Tropylium</i>, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. <i>Otava</i>; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. <i>WSOY</i>; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_kallio.pdf">http://www.sgr.fi/sust/sust253/sust253_kallio.pdf</a>&gt;; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. <i>Mémoires de la Société Finno-Ougrienne</i> 253. &lt;<a href="http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf">http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf</a>&gt;
+C t ts s(C) n l r → tʲ tsʲ sʲ(C) nʲ lʲ rʲ / _i
+C ts(ʲ) → s(ʲ) / ! n_
+C e → ɤ / _C(C){a,o,u}
+C æ → ɑ / unstressed
+C h → ∅ / {#,C}_
+C Vn → Vː / _s
+C ɑ æ → æe / _(C…)i
+C V → ə / unstressed ! V = ɑ
+C ɑ → ə / VC(C)ɑC(C)_# when unstressed
+C Vh → Vːɦ / _C, except maybe ! _j and/or _ʋ
+C LV → VL / {#,V,O}_
+C p t(ʲ) s(ʲ) k → b d(ʲ) z(ʲ) ɡ / ! #_ or adjacent to C[-voice]
+C ∅ → ʔ / (C)V_CV
+C ə → ∅ / _#
+C ə → ∅ / VC_CV
+C C → Cː / ʔ_V
+C dj lj rj ɡj → dʲ lːʲ rːʲ jɡ
+C ʋ → ∅ / {d,z}_
+C lʋ rʋ jʋ → lː rː jː
+C ʋ → ∅ / C_
+C VCːɑ → VːCɑ
+C Cː → C[- long] / ! in verbal forms when V_ə
+C ɑː au → ɔː ɔu (though sometimes ɑː develops, apparently at least partially due to metathesis?)
+C eː øː oː ɤ(ː) → iːe yːø uːo ɨ(ː)
+C ɦ → ʔ
+C sʲ tsʲ zʲ dzʲ → ʃʲ tʃʲ ʒʲ dʒʲ
+C æy ey → æu eu
+C y ø → i e / else
+C V → Vː / _RC(C)ɑ (includes diphthongs)
+C a → aː / VC_
+C e o → eː oː / _Cɑ
+C o → oː / _{RC#,i}
+C eː oː → je wo
+C w → ʋ / #_o
+C wo → ʊ / P_
+C ɔ(ː) → o(ː)

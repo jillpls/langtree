@@ -1,0 +1,89 @@
+S 27 Mayan
+T <p>Wikipedia gives the following for the Proto-Mayan phonology:
+<
+R 	 Bilabial 	 Alveolar 	 Palatal 	 Velar 	 Uvular 	 Glottal
+R  Nasal 	 m 	 n 	 	 ŋ
+R Plosive 	 p ɓ 	 t tʼ 	 tʲ tʲʼ 	 k kʼ 	 q qʼ 	 ʔ
+R Fricative 	 	 s 	 ʃ 	 	 χ 	 h
+R Affricate 	 	 ts tsʼ 	 tʃ tʃʼ
+R Liquid 	 	 l r
+R Glide 	 	 	 j 	 w
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i iː 	 	 u uː
+R Mid 	 e eː 	 	 o oː
+R Low 	 	 a aː
+>
+T <p>(From Wikipedia contributors (2013), “Mayan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Mayan_languages&amp;oldid=583331877">https://en.wikipedia.org/w/index.php?title=Mayan_languages&amp;oldid=583331877</a>&gt;)
+S 27.1 Proto-Mayan to Ch’olan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C q(ʼ) → k(ʼ)
+C ŋ → n
+C aː eː oː → ɨ i u
+C tʲ(ʼ) → t(ʼ)
+C r → j
+C Vː → V[-long]
+S 27.2 Proto-Mayan to Chujean
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C ŋ → n
+C tʲ(ʼ) → t(ʼ)
+C r → j
+C Vː → V[-long]
+S 27.3 Proto-Mayan to Huastecan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C w → b
+C h → w / _{o,u}
+C q(ʼ) → k(ʼ)
+C ŋ → h
+C kV[+round]C[+glide] → kʷ
+S 27.4 Proto-Mayan to Ixilean
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C ŋ → x
+C t → tʃ
+C CVʔVC → CVʔC
+C r → {t,j}
+C tʃ → ʈʂ
+S 27.5 Proto-Mayan to Kaqchikel-Tz’utujil
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C ŋ → x
+C h → j / _#
+C CVʔVC → CVʔC
+C ɓ w → ʔ j / VCV_#
+C tʲ(ʼ) → tʃ(ʼ)
+C Vː → V[-long]
+T <p>“Kaqchikel retains a centralized lax schwa-like vowel as a reflex of Proto-Mayan [a]”
+S 27.6 Proto-Mayan to Core K’iche’
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C ŋ → x
+C CVʔVC → CVʔC
+C tʲ(ʼ) → tʃ(ʼ)
+S 27.7 Proto-Mayan to Mamean
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C ŋ → x
+C t → tʃ
+C CVʔVC → CVʔC
+C r → {t,j}
+C tʃ → ʈʂ
+C tʲ(ʼ) → t(ʼ)
+C tʲ(ʼ) → ts(ʼ)
+C r t tʃ ʃ → t tʃ ʈʂ ʂ
+S 27.8 Proto-Mayan to Q’anjob’alan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C q(ʼ) → k(ʼ)
+C ŋ → n
+C r → j
+C Vː → V[-long]
+S 27.9 Proto-Mayan to Tzeltalan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C q(ʼ) → k(ʼ)
+C ŋ → n
+C aː eː oː → ɨ i u
+S 27.10 Proto-Mayan to Yucatecan
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Proto-Mayan language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268">https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&amp;oldid=571518268</a>&gt;
+C q(ʼ) → k(ʼ)
+C ŋ → n
+C aː → ɨ
+C t → tʃ / _#
+C tʲ(ʼ) → tʃ(ʼ)
+T <p>“[V]owel length and [h] and [ʔ]” have converted into a tone distinction

@@ -1,0 +1,687 @@
+S 37 Siouan-Iroquoian
+T <p>Based upon Julian and Chafe, Proto-Siouan-Iroquoian, if it existed, appears to have had the following phonetic inventory:
+<
+R 	 Bilabial 	 Dental 	 Alveolar 	 Postalveolar 	 Palatal 	 Velar 	 Glottal 
+R  Nasal 	 m 	 	 n
+R Plosive 	 p pʰ 	 	 t tʰ 	 	 	 k kʰ 	 ʔ
+R Fricative 	 	 θ 	 s 	 ʃ 	 	 x 	 h
+R Liquid 	 	 	 r 	 	 j 	 w
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i ı̃ 	 	 u ũ
+R Mid 	 e ẽ 	 	 o õ
+R Low 	 	 a ã
+>
+T <p>For this following section, the sound transcribed here as 〈r〉 may in actuality represent something akin to /ɹ/. 
+T <p>Siouan-Iroquoian, and for that matter the inclusion of Yuchian and Caddoan within the former and the latter, respectively, is far from universally accepted; their inclusion here is in large part due to the available sources giving correspondences for each. It was unknown whether Proto-Caddoan was the same as the Proto-Iroquois-Caddoan indicated in Cafe’s paper, so the Caddoan changes have been presented after the main Iroquoian changes.
+T <p>Per KneeQuickie, Whimemsz wishes to “[n]ote that Siouan-Iroquoian is a proposed, rather than firmly-demonstrated, language grouping”.
+T <p>(From Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. <i>American Anthropologist New Series</i>, 66:852 – 862; Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg; and from cedh aumdmanh’s Iroquoian changes)
+S 37.1 Proto-Siouan-Iroquoian to Proto-Iroquoian
+T <p><i>Pogostick Man</i>, from Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. <i>American Anthropologist New Series</i>, 66:852 – 862; and from cedh aumdmanh’s Iroquoian changes
+C w → ∅ / _{o,õ,ı̃}
+C m → w / _ã
+C t → ts / _{i,ı̃}
+C tʰ → ts / _i
+C tʰ → n / else
+C ã → ẽ
+C e → i / r_ʔ
+C r → ts / _i
+C ı̃ → i
+C k → ∅ / t_
+C kʰ → r
+C m → n
+C p → ∅ / C_ ! s_
+C p → kʷ / else
+C pʰ → ʍ (this is a bit of a guess; the paper proper has 〈hw〉 here)
+C ʃ θ → s t
+T <p>The paper is unclear about what happened to /u/.
+C x → ∅ / _k
+C x → h / _C ! C_C
+C x → k
+C ʔ → ∅ / C_
+S 37.1.1 Proto-Iroquoian to Cherokee
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C k kʷ → ts k / _i
+C w → ∅ / h_i
+C w → ∅ / t(h)_
+C {wV,jV} → Vː[+low falling tone]
+C V → ∅ / C_hC
+C Vʔ → Vː[+low falling tone] / _C
+C {Vh,Vʔ} → Vː / _#
+C a(ː)wẽ(ː) → a(ː)ma(ː)
+C V[+nas] → aː[+high rising tone]
+C ∅ → Vː[+high rising tone] / C_# (“usually one of [/aː iː ʌ̃ː/ with this tone], the conditions are unclear”)
+C iji → iː
+C tsn → hst
+C n → h / _st
+C {n,r} → ∅ / _j
+C t → ∅ / _{k,n}
+C t → ∅ / n_
+C j → ∅ / ts_
+C ∅ → i / C_R
+C s → ∅ / #h_V
+C ts → s / h_
+C ks → ts / _V
+C nh → hn
+C ẽ(ː) õ(ː) → o(ː) ʌ̃(ː)
+C r → l
+T <p>“Some additional changes seem to have taken place in one or more Cherokee dialects, affecting consonant clusters whose reconstructed identity is in most cases uncertain. Example correspondences include /hs ~ lh ~ thl/ (probably &lt; */hsɹ/) or /ts ~ tl ~ thl/ (maybe &lt; */tsɹ/?)”
+T <br>“[A] synchronic allophonic rule:”
+C t ts k kʷ → d dz ɡ ɡʷ / _V
+S 37.1.2 Proto-Iroquoian to Proto-Northern Iroquoian
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C o(ː) u(ː) → a(ː) o(ː)
+C iji(ː) → hi(ː) / {k,s}_ “(possibly after all non-glottal obstruents)”
+C i → e / ! _hCC (“short only”)
+C ∅ → i(ː) / #_(C)(C)CVC(C)(C)#
+C V → ”V / “in antepenultimate syllables, if the vowel of the penultimate syllable was short */a/ followed by a single non-glottal consonant”
+C V → ”V / “in penultimate syllables not preceded by an accented antepenult”
+C Vː → V[-long] / ! in U#
+C ”V → ”Vː / “in open penultimate syllables followed by a non-glottal consonant”
+C h → ∅ / #_s
+C n → ∅ / _ti
+C t → ∅ / n_V
+S 37.1.2.1 Proto-Northern Iroquoian to Cayuga
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C ∅ → a / w_j
+C ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
+C h → ∅ / _nh
+C ʔ → ∅ / _nk(ʷ)
+C n → t / _k(ʷ)
+C ts → hs / V_ ! _{h,i,j,r}
+C ts → s / ! _{h,i,j,r}
+C ns → ts / _k(ʷ)
+C V → Vː / _C[-glottal] “in even-numbered syllables when accented or immediately before the accent”
+T <p>“[A]ccented short vowels in odd-numbered penults lose their accent”
+T <br>“[W]ords with no accent acquire a new accent on the vowel of the last non-final even syllable of the word”
+C Vʔ → ʔV / “in odd-numbered unaccented non-final syllables;” ! {ʔ,h}_
+C j → ∅ / ts_
+C h → ∅ / s_w
+C r → n / _(h)j
+C r → w / {o(ː),õ(ː)}_{a(ː),e(ː),ẽ(ː),i(ː)}
+C r → j / {e(ː),ẽ(ː),i(ː)}_{a(ː),o(ː),õ(ː)}
+C r → ∅ / VH_
+C r → ∅ / _H
+C r → ∅ / w_
+C r → ∅ / V_V
+C V₁”V₂ ”V₁ːV₂ → ”V₁V₂ ”V₁[-long]V₂
+C e(ː) → ẽ / _ẽ(ː)
+C o(ː) → õ / _õ(ː)
+C ”V0V0 → V0ː[-accent]
+C R → ∅ / ʔ_#
+C C → ∅ / {s,k}_#
+C Ch → ∅ / _s#
+C h → ∅ / Vː_#
+C t → h / _t
+C ths → tsh
+C ∅ → h / {t,k}_n
+S 37.1.2.1.1 Cayuga to Upper Cayuga
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C s → f / h_r
+C ts → s / _(h)r
+T <p>“Allophonic changes:”
+C s → ʃ / _{r,j}
+C t k kʷ → d ɡ ɡʷ / _{V,R}
+S 37.1.2.1.2 Cayuga to Lower Cayuga
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C ts → t / _(h)r
+C t → k / _j
+C V → V[-voiced] / _h “(odd syllables only)”
+C tʔ tsʔ kʔ kʷʔ → tʼ tsʼ kʼ kʷʼ
+T <p>“Allophonic changes:”
+C s → ʃ / _{r,j}
+C t k kʷ → d ɡ ɡʷ / _{V,R} ! _V[-voiced]
+S 37.1.2.2 Proto-Northern Iroquoian to Huron
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C s → ʃ / ! _{n,t,k(ʷ),w} “or when part of the affricate /ts/”
+C ts → ʃ / _r
+C ts → s / ! _{i,j}
+C n → ∅ / t(h)_
+C n → ∅ / _s
+C n → ∅ / _i “(in pronominal prefixes only)”
+C k → i / #_n
+C k → ∅ / _n
+C n hn sC → t th Ch / s_
+C k → h / _{t,ts,s,ʃ}
+C k → x / {#,R,ʔ,V}_{V,ʔ,R,#}
+C kʷ → xʷ / V_V
+C t → k / _(h)w
+C t → ∅ / _k(ʷ)
+C j → ∅ / ts_
+C j → ∅ / #_V
+C j → ∅ / V_{V,#}
+C {r,w} → ∅ / _j
+C w → ∅ / #_
+C w → ∅ / _{r,#}
+C h → ∅ / #_w
+C ∅ → k / s_(h)w
+C ∅ → a / CC_ʔ
+T <p>“Some known changes in dialects other than pre-Wyandot:”
+C r → h / ʃ_
+C t → k / _r
+S 37.1.2.2.1 Huron to Wyandot
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C Vː → ”V / in U#; “this change may have been present in Huron already”
+C t → k / _j
+C xʷ → w
+C {ʔ,h} → ∅ / _nh
+C n → t / _h
+C h → ∅ / {t,ts,s,k}_
+C Vh → Vː / _R
+C ∅ → w / {o(ː),õ(ː)}_V
+C ∅ → j / {e(ː),ẽ(ː),i(ː)}_V
+C x → ∅ / _{i,j}
+C x → e / #_r
+C w j → m ɲ / between two vowels of unlike nasality
+C j → ʒ / {#,ʔ,V}_V
+C x → j / _V
+C x → ∅
+C k → ∅ / _#
+C ẽ(ː) õ(ː) o(ː) → ɛ̃(ː) ɔ̃(ː) u(ː)
+C n → ⁿd / _{V[-nas],r}
+C n → ŋ / _{j,w}
+C ɛ̃(ː) → ã(ː) / w_
+S 37.1.2.3 Proto-Northern Iroquoian to Onondaga
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C s → ʃ / ! n_ “or when part of the unit affricate /ts/”
+C ts → hs / V_V ! _i
+C ts → s / ! _{h,i,j}
+C ns → ts / _k(ʷ)
+C n → ∅ / _s
+C ”V(ː)(C)(C)Vː → V[-long](C)”(C)CV[-long] / _#
+C ara → aː / “unaccented syllables only”
+C jh → hj
+C n → t / _k(ʷ)
+C ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
+C ʃ → s
+C n → ∅ / h_r
+C h → ∅ / w_j
+C Vw → Vː / _{r,j}
+C ”V → ”Vː / _C(R)V
+C hs → sh / C_
+C hts → tsh / C_V
+C V → Vː / _”C[-glottal](R)V{ː,H} in “even numbered syllables only”
+C V → Vː / _KRV “in the second syllable of a word”
+C V → V[+high tone] / _$”V
+C a(ː) o(ː) õ(ː) → æ(ː) e(ː) ẽ(ː) / r_
+C Vr → Vː / _C
+C rV → Vː / C_
+C r → j / {e(ː),ẽ(ː),i(ː)}_V
+C r → w / {o(ː),õ(ː)}_V
+C r → ∅
+C h → ∅ / _sn
+C h → ∅ / _{k,t,ts,s}#
+C k → h / _k
+C õ(ː) → ũ(ː)
+T <p>“Allophonic changes:”
+C ts → tʃ / _{(h)i,(h)j}
+C s → ʃ / _{hi,hj}
+C t tʃ k(ʷ) → d dʒ ɡ(ʷ) / _{V,R}
+S 37.1.2.4 Proto-Northern Iroquoian to Proto-Mohawk-Oneida
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C ẽ(ː) õ(ː) → ʌ̃(ː) ũ(ː)
+C ts → hs / V_{t,k(ʷ)}
+C ts → s / ! _{h,i,j}
+C ns → ts / _{t,k(ʷ)}
+C n → ∅ / _s
+C ”V → ”Vː[+falling tone] / _{ʔ,hR}
+C ʔ → ∅ / ”Vː[+falling tone]_C
+C h → ∅ / ”Vː[+falling tone]_R
+C h → ∅ / _#
+C h → ∅ / #_w
+C Vː → V / _(C)(C)(C)#
+C CʔV0 → CV0ʔV0
+C ∅ → e / w_r (and “probably. . .in other environments”)
+S 37.1.2.4.1 Proto-Mohawk-Oneida to Mohawk
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C V0 → ∅ / ”VC(C)(C)V0ʔ_C(C)(C)#
+C ∅ → e / {tsh,s,n}_r
+C w → ∅ / _jh
+C h → ∅ / w_j
+C jh → hj
+C ∅ → e / w_j
+C ∅ → e / n_k(ʷ)
+C ∅ → e / {t,k}_{r,n}
+C ∅ → e / {#,V}s_n
+C ∅ → e / t_w
+C ∅ → e / {#,V}s_w
+T <p>“Dialectal changes include:”
+C — r → l
+C — t → k / _j
+C — k → t / _j
+C — wə̃ → ũ / {h,s}_
+C — j → ∅ / ts_
+C — t → tʃ / _(h)j
+C — wh → f
+T <p>“Allophonic changes:”
+C — ts → tʃ / _{(h)i,(h)j}
+C — t tʃ k(ʷ) → d dʒ ɡ(ʷ) / _{V,R}
+C — s → ʃ / _(h)j
+C — s → z / {#,V}_{V,R} ! R = j
+S 37.1.2.4.2 Proto-Mohawk-Oneida to Oneida
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C ”Vː[-falling tone]CV → Vː”CV 
+C ”V → ”Vː / _ʔ
+C ʔ → ∅ / ”Vː_
+C ∅ → i / {V,t}n_k(ʷ)V
+C ths → tsh
+C hs → sh / _{n,w}
+C h → ∅ / _Ch
+C h → ∅ / k_{s,ts}
+C h → ∅ / _{sk,st}
+C h → ∅ / {st,tst}_
+C h → ∅ / ts_r ! “in pre-pausal forms, see also below”
+C {h,ʔ} → ∅ / _R “in post-tonic syllables”
+C ʔ → h / _C “in post-tonic syllables”
+C r → l
+C ”Vː[+falling tone] → ”V[-long -falling tone]
+C Vː → V[-long] _”C(C)(C)V (“this change happens only in the Ontario dialect”)
+T <p>“In addition, a number of sound changes have applied to words <i>only in the pre-pausal position</i>. Most of these changes are characterized by the devoicing of one or more segments at the end of a word”
+C — ∅ → e / C_{n,l}V(H)#
+C — ∅ → o / C_wV(H)#
+C — ∅ → i / C_jV(H)#
+C — Vː[+falling tone]C(C)V(H) → V̊ː[+falling tone]C̊(C̊)V̊(H̊) / _#
+C — CVː[+falling tone] → C̊V̊ː[+falling tone] / _#
+C — CVʔ → C̊V̊ʔ̊ / _#
+C — V[-long] → V̊ / R_#
+C — OV[-long] → O̊V̊ / _#
+C — jV → ∅ / Ci_(H)#
+C — ʔ → h / _C#
+C — R → R̊ / _#
+T <p>“Allophonic changes:”
+C  ts → tʃ / _{(h)i,(h)j}
+C t tʃ k(ʷ) → d dʒ ɡ(ʷ) / _{V,R}
+C s → ʃ / _(h)j
+C s → z / {#,V}_{V,R}
+S 37.1.2.5 Proto-Northern Iroquoian to Seneca
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C ts → s / ! _{i,j}
+C n → ∅ / _s
+C j → ∅ / _ts
+C V → Vː / _{t,k(ʷ),s,n,r,j,w} “in even penultimate syllables”
+T <p>“The inherited accent system is replaced by a new one, by which...
+T <br>— “the accent falls on the last nonfinal even short syllable of a word if this vowel is followed directly
+T <br>—— “by a single glottal consonant,
+T <br>—— “by /sn/ or /sw/,
+T <br>—— “by any two-consonant cluster that does not end in a resonant,
+T <br>—— “or by any three consonant cluster;
+T <br>— “failing that, the accent falls on the last non-final even short syllable that is followed by a non-final syllable such as that just described;
+T <br>— “failing that, a word has no accent.”
+C a → æ / _ra(ː)
+C a → e / _ro(ː)
+C ã → ẽ / _rõː
+C a(ː) → æ(ː) / r_
+C h → ∅ / _{tk,nh,sC,C#}
+C h → ∅ / #_w
+C h → ∅ / w_j
+C hw → ∅ / õ_
+C w → ∅ / _{r,j}
+C r → n / _(h)j
+C r → ∅ / Vh_
+C Vh → Vː / _{n,w,j}
+C h → ∅ / V_V
+C r → j / C[-glottal](h)_{o(ː),õ(ː)
+C r → h / s_
+C r → j / i(ː)_V
+C r → w / {o(ː),õ(ː)}_V
+C r → ∅
+C o → oː / _{aː,æː}
+C Vː → V / V_
+C V₁”V₂ → ”V₁V₂
+C a(ː) → ẽ(ː) / adjacent to a nasal vowel
+C ẽ(ː) → e(ː) / _{e(ː),o(ː)
+C ʔ → ∅ / _nk(ʷ)
+C n → t / _k(ʷ)
+C n → t / ʔ_#
+C R → ∅ / _h
+C C → ∅ / s_#
+C C[-glottal] → ∅ / _s#
+C k → ∅ / _hts
+C t → h / _{n,t}
+C t → ∅ / k_#
+C {ths,tts} → tsh
+C a(ː) æ(ː) → õ(ː) ẽ(ː) / n_
+C a(ː) → õ(ː) / V[+nas]H_
+C a(ː) → õ(ː) / V[+nas]({ʔ,s})w_
+C ẽ(ː) õ(ː) → ɛ̃(ː) ɔ̃(ː)
+C ∅ → h / k_n
+T <p>“Allophonic changes:”
+C — t k(ʷ) → d ɡ(ʷ) / _{V,R}
+C — s → ʃ / _j
+C — a e o → ə ɪ ʊ / C_{C,i[-long]}
+S 37.1.2.6 Proto-Northern Iroquoian to Tuscarora
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C ts → tʃ / _{h,i,j}
+C ths → tʃ
+C j → ∅ / tʃ_
+C t → ˀt
+C ”V → ”Vː / _n in “penultimate syllables only”
+C n → t / ! _{h,kʷ,V[+nas]}
+C ”V → ”Vː / _{k(ʷ),(ˀ)t}{s,R,H} (“penultimate syllables only”)
+C ”V → ”Vː / _RR
+C {ẽ(ː),õ(ː)} → ə̃(ː)
+C ts → θ
+C ˀt → tʔ / _ˀt
+C ˀt → ∅ / _t
+C ˀt → ʔ / _r
+C ˀt → ʔn / V_{V,w,j}
+C ˀt → n / {#,C}_{V,w,j}
+C ˀt → t
+C h → ∅ / _nh
+C h → ∅ / #_w
+C h → ∅ / k_{s,ts,tʃ}
+C h → ∅ / Vː_#
+C w → ∅ / _jh
+C n → t / _kʷ
+C ∅ → t / hs_r
+C ∅ → j / k_e(ː)
+T <p>r becomes a trill
+C e(ː) → ɛ(ː)
+C ə̃(ː) → ɨ̃(ː) / ! “when both short and stressed”
+C a(ː) o(ː) → ɔ(ː) u(ː) / ! “when both short and unstressed”
+C t k(ʷ) → d ɡ(ʷ) / _{V,R}
+C n r w j → n̥ r̥ w̥ j̊ / _{#,O}
+S 37.1.2.6.1 Tuscarora to Western Tuscarora
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C θ → s
+C w → ∅ / _j
+C jʔ → ʔj
+C r̥ w̥ j̊ → s f ʃ
+S 37.1.2.6.2 Tuscarora to Eastern Tuscarora
+T <p><i>cedh audmanh</i>, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+C r → ∅ / st_
+C ə̃(ː) a(ː) o(ː) → ɨ̃(ː) ɔ(ː) u(ː) (“in all positions”)
+S 37.2 Proto-Siouan-Iroquoian to Proto-Siouan
+T <p><i>Pogostick Man</i>, from Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. <i>American Anthropologist New Series</i>, 66:852 – 862; and from cedh aumdmanh’s Iroquoian changes
+C ẽ õ → ı̃ ũ
+C {t,h} → ∅ / s_
+C h → ∅ / V_C
+C s → ∅ / h_
+C θ → r
+C ʔ → ∅ / V_
+C x → ç / _{i,u}
+T <p>Also, apparently /tʲ/ got picked up and added to the phonology somewhere along the line, but the circumstances are unclear
+S 37.2.1 Proto-Siouan to Catawba
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text. Changes appended with an asterisk are putative; there was a seeming lack of material for this language, so I’ve attempted to do some tracking work from the examples given in the text.</i>
+C ç x → x ʃ
+C p → {p,b,m,w} / _C
+C p → b / V_V (*)
+C tʲ → ʃ / in ”U
+C tʲ → ʒ / else
+C t → ∅ / _k, when medial
+C ”V[+nas] → Vn (*)
+C ∅ → ʔ / C_# (only sometimes?) (*)
+S 37.2.2 Proto-Siouan to Dakota
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C ç x → x {ʃ,ʒ}
+C p → {p,b,m,w}
+C tʲ → ʃ / in ”U
+C tʲ → ʒ / else
+C s → z / in U[-stress]
+C s → z / V_V
+C r → d / s_
+C tʲr → {st,ʃt}
+C r → d / x_
+C mn → mV0nV0 / #_
+C km → kV0mV0
+C w → p / _t
+C t → ∅ / _k, when medial
+C hk →tʃ
+C k → ∅ / _x”V
+C x → ʔ / ”Vk_
+S 37.2.2.1 Dakota to Santee Dakota
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels.</i>
+C {pr,mt} → md
+C kr → hd / #_
+C kr → ɡj / medial
+S 37.2.2.2 Dakota to Teton Dakota
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels.</i>
+C {pr,mt} kr → bl ɡl
+S 37.2.2.3 Dakota to Yankton Dakota
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels.</i>
+C r → d / k_
+S 37.2.3 Proto-Siouan to Mandan
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.</i>
+C s → ʃ
+C t → ∅ / _s
+C ç → x
+C w → m
+C Lʲ → n / _V[+nas]
+C L → r / _V[-nas]
+C ã → a / in ”U (sporadic)
+T <p>“Phonemic vowel length was gained somehow.”
+C tʲ → s / _ʔV
+C CʔV0 → CV0ʔV0
+C tʲr → sV0rV0
+C r → ∅ / k_
+C mn → mV0nV0 / #_
+C mn → mV0nV0 / {C,V}_{C,V}
+C sn → {ʃV0nV0,sV0rV0}
+C km → kV0pV0
+C t → ∅ / _k, when medial
+C sk → ʃ / _”V
+S 37.2.4 Proto-Siouan to Proto-Čiwere-Winnebago
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C ç x → x {ʃ,ʒ}
+C p → {p,b,m,w}
+C w → ∅ / _t
+C t → tʃ / _”E
+C t → dʒ / _E[-stress]
+C tʲ → ʃ / in ”U
+C tʲ s → ʒ z / in U[-stress]
+C k → ɡ / V[+nas]_ ! _#
+C k → ɡ / _ʔ
+C kr → kV0rV0
+C m → ∅ / _n ! _n#
+S 37.2.4.1 Proto-Čiwere-Winnebago to Čiwere
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C p → {p,b,m,w} / _C
+C p → w / V_V
+C ɡ → ŋ
+C k → ɡ / ”V_
+C s z → θ ð (sporadic)
+C L → l
+C Lʲ → n / _V[+nas]
+C Lʲ → r / _V[-nas]
+C t → tʃ / _ʔ
+C pr → bl
+C sr → {θl,ʃl}
+C tʲr → ʃV0rV0
+C kr → ɡl
+C r → l / x_
+C k → h / _m
+C k → ∅ / #t_
+C tk → ɡ / when medial
+C x → ∅ / _k
+C x → ∅ / k_”V
+S 37.2.4.2 Proto-Čiwere-Winnebago to Winnebago
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C p → {p,b,m,w} / _C
+C V → ∅ / _#
+C p → b / V_V
+C t → {tʃ,dʒ}
+T <p>Wolff says that “Winnebago preserved the intermediate stages of *k reflexes”
+C L → r
+C Lʲ → n / _V[+nas]
+C Lʲ → r / _V[-nas]
+C tʲ → x / _ʔ
+C pr {sr,xr} sn km → pV0rV0 ʃV0rV0 sV0nV0 kV0wV0
+C mt → r
+C tk → {tʃk,tʃɡ} / #_
+C t → ∅ / _k, when medial
+C xk → ɡ
+S 37.2.5 Proto-Siouan to Proto-Crow-Hidatsa
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.</i>
+C s ç {tʲ,x} → ts x ʃ
+C m → w (Crow seems to have gained a phonemic /m/ after this, however)
+C L(ʲ) → r
+C ã ı̃ ũ → a i u
+T <p>Phonemic vowel length was gained somehow.
+C wt → wV0tV0
+C t → ∅ / _k, when medial
+S 37.2.5.1 Proto-Crow-Hidatsa to Crow
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels.</i>
+C t → ʃ / _E
+C t → s / _V
+C k → ts / _i
+C n → r / ! at word boundaries
+C t → ʃ / _ʔ
+C ʔ → ∅ / _C
+C sk → tsk / _”V
+C x → ∅ / k_”V
+S 37.2.5.2 Proto-Crow-Hidatsa to Hidatsa
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels.</i>
+C n → r
+C ʔ → ∅ / C_
+C kr → kV0rV0 / #_
+C r → ∅ / {C,V}k_{C,V}
+C mn → w / {C,V}_{C,V}
+C sn → tsV0rV0
+C km → hp
+C sk → tsuk / _”u
+C sk kx → tsk hk / _”V
+C sk → hts / ”V_
+C ∅ → V / x_k
+S 37.2.6 Proto-Siouan to Proto-Dhegiha
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C p → {p,b,m,w} / _C
+C w → ∅ / _t
+C t tʲ s → d ʒ z / in U[-stress]
+C tʲ → ʃ / in ”U
+C k → ɡ / ”V_
+C s → z / V_V
+C L Lʲ → {ð,j} ʒ / _”V
+C L → d / ”V_
+C w → β (sporadic, allophonic)
+C u → i / in ”U (sporadic)
+C k → ∅ #t_ (in morphemes)
+C tk → ɡ / when medial
+S 37.2.6.1 Proto-Dhegiha to Kansa
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text. Changes appended with an asterisk are putative; there was a seeming lack of material for this language, so I’ve attempted to do some tracking work from the examples given in the text.</i>
+C V[+nas] → V[-nas]n
+C p → {p,b,m,w} / _C
+C w → b / #_
+C r L(ʲ) → d j / #_ (*)
+C L → bl / #_e (*)
+C V → V[+nas] / N_
+C N → S / V_V
+C ũ → aN / stressed
+C t → ts / _ʔ
+C tʲr kr → ʃt l
+C mn → bl / {C,V}_{C,V}
+C mt → d
+S 37.2.6.2 Proto-Dhegiha to Omaha-Ponca
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.</i>
+C p → b / V_V
+C n → θ / _{ã,ẽ,õ}
+C w → m / #_
+C L → θ / _”V
+C d → n / ”V_
+C Lʲ → {θ,n} / _V[+nas -stress]
+C ũ → ã / stressed
+C k → ∅ / _ʔ
+C pr sr tʲr kr → bθ sn ʃn ɡθ
+C mn → mV0nV0 / #_
+C mn → bθ / {C,V}_{C,V}
+C mt → n
+S 37.2.6.3 Proto-Dhegiha to Osage
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.</i>
+C p → {p,b,m,w} / _C
+C t → ts / _E
+C s → θ
+C {ç,x} → z (sporadic)
+C n → ð / _{ã,ẽ,õ}
+C w → b / #_
+C Lʲ → ð / _V[+nas -stress]
+C ʔ → ∅ / p_
+C t → ts / _ʔ
+C pr sr tʲr kr → bð sts ʃd ɡð
+C r → ð / x_
+C m → ∅ / #_n
+C mn → bð / {C,V}_{C,V}
+C sn mt → hn d
+C ʃ → s / ”V_k
+C xk → (ʃ)k / _”V
+C xk → ɡ / ”V_
+C x → ʔ / k_”V
+S 37.2.6.4 Proto-Dhegiha to Quapaw
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text. Changes appended with an asterisk are putative; there was a seeming lack of material for this language, so I’ve attempted to do some tracking work from the examples given in the text.</i>
+C p → {p,b,m,w} / _C
+C tʲ → ʃ
+C L → d / #_
+C x → ʒ (*)
+C Lʲ → j / #_õ (*)
+C Lʲ → t / #_ã (*)
+C ã → õ (*)
+C ũ → ã / stressed (*)
+C m → ∅ / #_n (in morphemes) (*)
+S 37.2.7 Proto-Siouan to Proto-Ohio-Valley
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C p → {p,b,m,w} / _C
+C tʲ Lʲ → tʃ j
+C m → ∅ / {C,V}_n{C,V}
+C {w,m} → ∅ / _t
+S 37.2.7.1 Proto-Ohio-Valley to Biloxi
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C p → {p,b,m,w} / _C
+C p → w / V_V, apparently as a result of some dissimilation, as this appears to be an allophone of /p/ here, IIUC
+C w → ∅ / #_ (sporadic)
+C m → w / #_
+C L → d
+C ã → an (sporadic)
+C ʔ → ∅ / C_
+C r → {d,n}
+C m → ∅ / #_n
+C k → ∅ / #t_
+C k → ∅ / ”Vs_
+C k → ∅ / _x”V
+C kx → xk / ”V_
+S 37.2.7.2 Proto-Ohio-Valley to Ofo
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.</i>
+C p → {p,b,m,w} / _C
+C s {ç,x} → f s
+C w → ∅ / #_ (sporadic)
+C m → w / #_
+C L j → t tʃ
+C ã → {an,õ}
+C ʔ → ∅ / C_
+C sr kr → ft kV0lV0
+C m → ∅ / #_n
+C ∅ → V / k_m
+C k → ∅ / #t_
+C sk → f / ”V_
+C x → s / _k
+C kx → sk / ”V_
+C kx → s
+S 37.2.7.3 Proto-Ohio-Valley to Tutelo
+T <p><i>Pogostick Man</i>, from Wolff, Hans (1950), “Comparative Siouan I”. <i>International Journal of American Linguistics</i> 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” <i>International Journal of American Linguistics</i> 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. <i>International Journal of American Linguistics</i> 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+T <p><i>NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text. Changes appended with an asterisk are putative; there was a seeming lack of material for this language, so I’ve attempted to do some tracking work from the examples given in the text.</i>
+C p → {p,b,m,w} / _C
+C L → l
+C k → ᵑk / _ʔ
+C ʔ → ∅ / C_
+C mn → mV0nV0 / #_ (in morphemes)
+C sn → sV0nV0
+C ∅ → V / k_m
+C s → ʃ / ”V_k

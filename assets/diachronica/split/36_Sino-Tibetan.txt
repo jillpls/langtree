@@ -1,0 +1,518 @@
+S 36 Sino-Tibetan
+S 36.1 Proto-Sino-Tibetan to Middle Chinese
+T <p><i>Ran &amp; thedukeofnuke</i>, from Handel, Z. (1998), <i>The Medial Systems of Old Chinese and Proto-Sino-Tibetan</i>
+T <p><i>NB: “P T Ṭ K represent labial, dental, retroflex, and velar obstruents respectively. <b>*r</b> is reconstructed as being an approximant <b>ɹ</b>. . . .PST and OC lacked any initial/medial clusters of the form Tr- and Tl-. . . .The initials and medials for Old Chinese are the same as those for PST. Note that initial consonants separated by a hyphen (e.g., C-r-) are derived from prefixes and are not true consonant clusters.</i>
+C (C-)r- → l-
+C s(-)r → ʂ-
+C r → ∅ / C_-
+C r-T- → Ṭ
+C (C-)l- → {d,ji}-
+C s-l- → {tʰ,z}-
+C l → ∅ / s_-
+C {m,ŋ}l- → dʑ-
+C Cl- → T(ʑ)-
+C Kw → Kʷ- / _a-
+C Kwə- → Kʷɨ-
+C w → r → ∅ / P_-
+S 36.1.1 Late Middle Chinese to Old Mandarin
+T <p><i>Ran</i>, from Hsueh, F.S. (1975), <i>Phonology of Old Mandarin</i>
+T <p><i>NB: Ran says, “The author uses V1, V2, V3, V4, Vn, Vch, and Vta to represent Late Middle Chinese vowels. I am going to <b>very tentatively assign the values of o, a, ia, e,?, a(ch) and a(ta) to these vowels</b> [emphasis added]. These should be taken as orthographical convenience rather than actual speculation.” It should be noted that the vowel represented by &lt;?&gt; could be palatalized. Ran adds, “I am also going to number tones according to their traditional order, i.e. F1, F2, F3, F4, F5. Since tones change rapidly, it is impossible to accurately reconstruct their values; we can only know how many there were, and agree on an order to renumerate them. Middle Chinese starts out with no F2.” For the purposes of this list of sound changes, tones are superscript numbers following vowel markers.</i>
+C ∅ → w / P_V
+C xɦ → ∅ / _j(w){?,ia,a(ta)}
+C Cʲ → C {Ạ,F̣}_
+C Cʲ → C̣
+C ɳ → ɽ
+C V<sup>1</sup> → V<sup>2</sup> / in syllables with /ɦ/, a nasal, or a liquid
+C V<sup>3</sup> → V<sup>4</sup> / in syllables with /ɦ/
+C ? → ∅
+C V<sup>5</sup> → V<sup>2</sup> / in syllables with /ɦ/
+C V<sup>5</sup> → V<sup>4</sup> / in syllables with a nasal or liquid
+C V<sup>5</sup> → V<sup>3</sup> / else
+C ɦ → h / S_V<sup>2</sup>
+C ɦ → ∅ / else
+C Cʲ → C / {f,v}_
+C w → o / Cʲ_?w
+C i → ∅ / C(w)_a
+C ia → e / else
+C C → Cʲ / {K,C[+pharyngeal]}_{a,a(ch)}
+C o → a / C_w ! C = {K,C[+pharyngeal]}
+C ŋ → n / n_Cʲa(ta)
+C ŋ → ∅ / #_ ! #_o(w)
+C k → j / {e,a,o}_
+C k → w / V_
+C {o,a} {a(ta),a(ch)} → e a / _ŋ
+C {a(ta),a(ch)} → o / else
+C ? → o / _ŋ
+C {Aʲ,Fʲ}[+alveolar] →{A,F} / _?ʲ
+C ʈ → ʈʂ / _r
+C C → Cʲ / ?ʲ{p,t}_
+C {p,t} → ∅ / V_
+C o → a / Cʲ_w
+C ∅ → w / C_o# ! C = {K,C[+pharyngeal]}
+C w → ∅ / C̣Cʲ_?w (“optional”)
+C w → ∅ / w?_
+C ? → a / Cw_Cʲ
+C {o,e} → ? / _Cʲ
+C wʲ → w / _?Cʲ
+C ∅ → w / C̣_aŋ
+C e → o / w_ŋ
+C wʲ → w / _aŋ
+C wʲ → w / C̣_oŋ
+S 36.1.1.1 Old Mandarin to Modern Pekingese
+T <p><i>Ran</i>, from Hsueh, F.S. (1975), <i>Phonology of Old Mandarin</i>
+C ŋ → ∅ / #_
+C {e,o} → a / _w
+C m → n / V_
+C o → e / _ŋ
+C i → e / C_ʔ
+C ʔ → ∅
+C j → ∅ / jî_
+C #r…î# → #î…r
+C v → ∅
+C j → ∅ / C̣_
+C o → e / _#
+C î → e / _C# ! C = r
+C j → ∅ / C_weŋ
+C k(ʰ) h → ɕ͡(ʰ) ɕ / _j
+S 36.2 Sin Sukchu to Guānhuà
+T <p><i>Pogostick Man</i>, from Coblin, W. South (2000), “A Diachronic Study of Míng <i>Guānhuà</i> Phonology”. <i>Monumenta Serica</i> 48:267 – 335
+T <p><b>Initials:</b>
+C b d dz ɡ → {p,pʼ} {t,tʼ} {ts,tsʼ} {k,kʼ}
+C ŋ → ∅ / _{i,j,w,y}
+C ŋ → ∅ / _u / _V
+C w → u / _V
+C v ʋ → f v
+C z → {s,tsʼ} (the former “without exception” “in oblique tone words”)
+C ɖʐ →ʈʂ / “[i]n oblique tone syllables”
+C ɖʐ → ʈʂʼ / “in <i>píng</i>-tone syllables”
+C ʐ → ʂ
+C r → ʐ (Apparently there was some situation where this went to ∅, and then something happened with the output syllable being [ɚ])
+C ʔ → ŋ / _V[-high]
+C ʔ → ∅ / _{j,i,y}
+C ʔ → ∅ / _u (not always? Perhaps some variation with [ɣ] here?)
+C ɣ → x
+C j → i
+C There seems to ahve been some stuff going on with palatalized [ŋ] → {ɲ,n} but it seems highly dialectal and I’m not entirely sure just what exactly was going on here
+C w → {v,u}
+C uj → (ɣ)u
+T <p><b>Finals:</b>
+C m → n
+C long-tail vowel thing → i (or [truncated vowel-thing] “where GH sibilant initial variants occur”)
+C {long-tail vowel thingʔ,əʔ} → ɛʔ
+C i → [long-tail vowel thing] / C̣_ (“sometimes”, in “variant readings”); when following /ʂ ʐ/, sometimes yields [ʂi], other times [s truncated vowel-thing]
+C iʔ iw → eʔ ew / C̣_ (the latter with variant iɛu?)
+C iʔ → ieʔ (→ i[truncated vowel-thing]ʔ?)
+C uʔ → oʔ (occasionally → uɛʔ?)
+C uj → u(ɛ)i / m_
+C uj → uɛi / {P,C[+guttural],∅}_
+C uj → ui / {C[+dental],C[+sibilant]}_
+C ujʔ → uɛʔ (dialectally → uɔʔ?)
+C un → uɛn / ! {C[+dental],C[+sibilant]}_
+C uɛn → ɛn / ʋ_
+C uŋ → oŋ (in one source?)
+C juŋ → iuŋ / _{∅,x,ʋ,ʔ}
+C juŋ → iuŋ / _ɡ[+<i>píng</i> tone]
+C juŋ → uŋ (→ oŋ dialectally?)
+C jujŋ ujŋ → iuŋ uŋ
+C y → ɥ (→ y~u dialectally?) / C̣_
+C yʔ → yɛʔ / {l,C[+dental +sibilant]}_ in “QYS <i>-juət</i>-type” finals, dialectally?
+C yʔ → oʔ (eventually → {ʊʔ,(i)uʔ?) / {l,C[+dental +sibilant]}_, in “QYS <i>-k</i>-types”
+C yʔ → yʔ(~yɛʔ?) / {∅,C[+guttural]}, in <i>-juət</i>-types
+C yʔ → ioʔ (→ iʊʔ dialectally?) / {∅,C[+guttural]}_, in <i>-k</i>-types
+C yʔ → {ɥʔ,yʔ,uʔ} / C̣, in <i>-juət</i>-types
+C yʔ → oʔ (→ ʊʔ?) / C̣_, in <i>-k</i>-types
+C yjʔ → yʔ
+C yn → un / C̣_ (may have stayed yn or → ɥn in at least one area?)
+C je jeʔ yeʔ → ɛ ɛʔ uɛʔ / C̣_
+C je jeʔ → iɛ iɛʔ
+C yeʔ → yɛʔ (→ {uɔʔ,yɔʔ} in southern speech?)
+C ye jej → yɛ i
+C jew → au / C̣(C?)_
+C jew → iau / else
+C {jem,jen} → iɛn / sometimes after C̣_ (but ! ʐ_) (only in one variety?)
+C yen → uɛn / C̣_
+C yen → yɛn
+C ɔ → a / in two cases cited; extremely rare change
+C wɔ → ɔ (occasionally → uɔ after a guttural?)
+C wɔʔ → uɔʔ / C[+guttural]_
+C wɔʔ → ɔʔ / else
+C ɔn → an; “[t]his final occurs exclusively after SR gutturals”
+C wɔn ja wa → uɔn ia ua
+C aʔ → ɔʔ / C[+guttural]_
+C jaʔ → iaʔ
+C waʔ → aʔ / C[+labiodental]_
+C waʔ → uaʔ
+C aj jaj waj aw jaw → ai iai uai au iau
+C awʔ → ɔʔ (“Trigault gives a variant in <i>-ɛʔ</i>, which becomes general in the later GH varieties”)
+C {jawʔ,wawʔ} → ɔʔ / C̣_
+C jawʔ wawʔ → iɔʔ uɔʔ
+C am → an
+C {jam,jan} → iɛn
+C wan → an / C[+labiodental]_
+C wan → uan / else
+C aŋ jaŋ → uaŋ aŋ / C̣_
+C waŋ → uaŋ
+C əjʔ əw {əm,ən} → eʔ ɛu ɛn
+C əjŋ → ɛn (varies with ɛn?)
+T <p><b>Tones:</b>
+C qı̄ng píng → yı̄n píng
+C zhuó píng → yáng píng
+C qı̄ng shăng → shăng
+C zhuó shăng → qù
+T <p>(There seems to be some conflict between <i>shăng</i> tones and <i>qù</i> tones, the latter noted as being the spoken forms)
+S 36.3 Tibeto-Burman
+S 36.3.1 Qiangic
+S 36.3.1.1 Proto-Naish to Laze
+T <p><i>Pogostick Man</i>, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. <i>Diachronica</i> 28:4 (2011), 468 – 498
+C a u i iN → e y ɯ i / T_%
+C a → i / {ŋ,w}_%
+C a → wɤ / {K,ŋ}w_%
+C {a,i} → ɯ / R_%
+C a → ie / ! K_%
+C a aS → ɑ {ɑ,u}
+C iN → æ / {P,C}r_%
+C i → v̩ / m_%
+C u o → v̩ u
+C B → o / {qʰ,(N)q}_
+C V% → low tone
+C {Np,mb} → b / _V (the paper implies similar developments occurred at other POAs)
+C {r,s}p(ʰ) {r,s}{Np,(m)b} → f v / _V (the paper implies similar developments occurred at other POAs)
+C {r,s}k {r,s}Nk → f w / _V
+C S{b,ɡ} Sk → v h / _V
+C {r,s}l {r,s}n → l̥ N̥ / %_V
+C n̥ → l̥ / %_V
+C N̥V → hṼ
+C l̥ → ɬ / %_V
+S 36.3.1.2 Proto-Naish to Mosuo (Na)
+T <p><i>Pogostick Man</i>, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. <i>Diachronica</i> 28:4 (2011), 468 – 498
+C a → e / {R,T}_%
+C a → wɤ / {K,ŋ}w_%
+C a → i / ! K_%
+C iN → æ / {P,C}r_
+C {iN,u} i → i ɯ / T_
+C i → ɯ / {R,Kr}_
+C i → v̩ / m_
+C u o → v̩ u
+C B → ɔ / {qʰ,(N)q}_
+C V% → high rising
+C {Np,mb} → b / _V
+C {r,s}pʰ {r,s}{(N)p,(m)b} → pʰ p b / _V (the paper implies similar developments occurred with stops at other POAs)
+C {r,s}k {r,s}Nk → k ʁ / _V
+C S{b,ɡ} Sk → ∅ h
+C n̥ → l̥ / %_V
+C N̥V → hṼ
+C l̥ → ɬ / %_V
+S 36.3.1.3 Proto-Naish to Naxi
+T <p><i>Pogostick Man</i>, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. <i>Diachronica</i> 28:4 (2011), 468 – 498
+C a iN {i,u} → e ɚɯ / T_%
+C a → i / ŋ_%
+C a → ɯ / {R,w}_%
+C a → wa / {K,ŋ}w_%
+C a → e / ! K_%
+C a aS → ɑ {ɑ,o} / _%
+C iN → ɚ / {P,C}r_%
+C i → ɯ / {R,kr}_%
+C u → ɚ / Pr_%
+C u o → v̩ u
+C B → v̩ / {qʰ,(ŋ)q}_
+C V% → mid tone / C_ru
+C V% → high tone / else
+C N → ∅ / _pV
+C {r,s}pʰ {r,s}(N)p {r,s}b {r,s}mb → pʰ p b mb / _V (the paper implies similar developments occurred with stops at other POAs)
+C {r,s}(N)k → k / _V
+C Sb Sk Sɡ → b ? ɡ / _V
+C n̥ → l̥ → h / %_V
+C {r,s} → ∅ / %_V
+C {r,s}N → N̥ → hṼ → hV
+S 36.3.2 rGyalrongic
+S 36.3.2.1 Proto-rGyalrongic to bTshan La
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C p b çp çb sP rP Np Nb pr {br,pj} bj → pʰ p ʝb çp sp rpʰ mpʰ mb br pʰj pj
+C P → p / l_
+C t d Nt Nd st sd çT tr (ç)dr KT → tʰ t Ntʰ md zd st çtj trh (ç)tr kt
+C k sk kr ɡ Pɡ sɡ Nɡ (s)ɡr çK rK Kç → kʰ zɡw dr Nɡ pk sk mk (s)kr çk rɡj ɡçkr
+C (ʔ)kj (s)ɡj Nkj → (k)tç (s)kj Ndʒ
+C çr Nç → dr mkʰj
+C K → ʔ / _s
+C K → k / _ç
+C C[+ sibilant] → s / _w
+C Pç → mʃ
+C TS → dʒ / l_
+C NTS PTS KTS sTS çTS → {Ndz,mts} kts(ʰ) ptsʰ sts {sts,rj}
+C (r)ts (r)dz → (r)tsʰ (r)ts
+C ∅ → j / çm_
+C N → m / _{ŋ.nj}
+C rnj → rɲ ?
+C w → ʔ / something to do with either back vowels or prefixes
+T <p><b>Rhymes:</b>
+C n → ∅ / a_
+C ŋ → ∅ / i_
+C u → a / _k
+C u → i / _{r,s}
+C o → e / _s
+C a → e / _m
+C aj → i
+C ew iw → im ju
+C i → e / _s
+S 36.3.2.1.1 Proto-rGyalrongic to Chos Kia
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C b → m / _j
+C p çp (ç)b rP Np Nb pr {br,pj} → p. ç.w (ç)p rp. kj m.p n.br p.j
+C P → p / l_
+C t st tr d sd (ç)dr Nt çT KT → t. s.d tr. t s.t (ç.)tr m.t. n.dr ɡ.t
+C r → ∅ / _t
+C çK → ç.k
+C N → ∅ / _ɡ
+C sk rK → j sɡ
+C kj Nkj ʔkj ɡj sɡj → kj. nj ɡ.tsʰ kj skj.
+C kr (s)ɡr → n.br (s)kr
+C C[+ sibilant] → s / _w
+C K → ɡ. / _ç
+C Nç → n.pj.
+C çl → sj
+C Kts → ɡ.tsʰ.
+C lTS → l.dz
+C ts (r)dz dʒ PTS KTS sTS çTS → {tsʰ,s} (r)ts tsʰ ɡ.ts s.{ts,pj} {s.ts,br}
+C rm rn → mj rw
+C çm çnj → ç.n
+C N → m. / _ŋ
+C Nn → m / _j
+C w → ∅ / ŋ_
+C rnj → r.mj
+C j → ∅ / n_
+T <p><b>Rhymes:</b>
+C ut uk → ud oɡ
+C s → ∅ / u_
+C uj → ui
+C ok → iɡ
+C o → e / _l
+C oj → oi
+C a ap at ar am aj → e eb e(d) er om e.i
+C {k,j} → ∅ / i_
+C e → i / _#
+C et ej → o e.i
+C iw → jo
+C i → e / _m
+C ip it → ib o
+S 36.3.2.1.2 Proto-rGyalrongic to Hanniu
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><i>NB: These changes are likely very incomplete. The source did not have much to say about this language.</i>
+T <p><b>Initials:</b>
+C p k ts → p. k. tʃ.
+C NTS → mnj
+C m → mt.
+C C[+ sibilant]w → s
+C çl → rts
+T <p><b>Finals:</b>
+C k → ∅ / {u,a}_
+C or → ro
+C an {at.is} → o ie
+C t → ∅ / i_
+S 36.3.2.2 Proto-rGyalrongic to Japhug
+T <p><i>Pogostick Man</i>, from Jacques, Guillaume (2004), “Phonologie et Morphologie du Japhug (rGyalrong)”. UniversitÃ© Paris-Diderot - Paris VII &lt;tel-00138568&gt;. &lt;<a href="https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf">https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf</a>&gt;
+T <p><i>NB: This source is in French and looks to at least sometimes use a transcription that isn’t IPA.</i>
+C u o → ɯ u / _#
+C aŋ → o / _#
+C ɔk → ɤɣ / _#
+C ɔ → ɤ / _{t,r}# (possibly also _s# dialectally)
+C a → o / _m#
+C ʑ j → ndʑ ʑ
+C b → w / #{z,r}_
+C ŋ → m / #_kʰ
+S 36.3.2.2.1 Proto-rGyalrongic to Kham To
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C p b pr br çp → p.j p br pj ʃb
+C d(r) → t
+C çT → ʃt
+C r → s / _k
+C k (N)ɡ → k. (m)k
+C Nkj ɡj sɡj → mj ts stʃj
+C sɡr → skr
+C C[+ sibilant]w ç Pç Nç çl → s ʂ ʃ mʃ ʃl
+C ts {dz,KTS} NTS rdz dzl dʒ → s ts {dz,mtʃ.} rts tsl tʃ.
+C ç → ʃ / _N
+C ŋ(w) N{ŋ,nj} → ȵ mɳ
+C j → ∅ / {ʃ,r}n_
+T <p><b>Rhymes:</b>
+C u → o / _k
+C uj → os
+C op → u
+C at → {at,ɛ,ed}
+C an → ia
+C ŋ → ɳ / {o,a}_
+C aj → oi
+C e → i / _{s,#}
+C et → o
+C ej → ai
+C i → o / _m
+C {ŋ,j} → ∅ / i_
+S 36.3.2.2.2 Proto-rGyalrongic to lCog Rtse
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C (N)p Nb sP çp çb pr br {p,b}j → (m)pʰ (m)p sp ʝb çp br pʰj pʰj
+C (N)t (N)d st sd KT çT tr dr çtr → (N)tʰ mt zd st kt çt(j) trh tr çtr
+C (P)ɡ sɡ çK Nɡ k sk rk (s)ɡj (ʔ)kj → (p)k sk çk mk kʰ zɡ Nɡ (s)kj (ʔ)kʰj
+C Nkj (s)ɡr Kç kr skr ɡr → mɡj (s)kr ɡçkr kʰr zɡr Nɡr
+C K → ʔ / _s
+C C[+ sibilant] → s / _w
+C N P K → m p k / _ç
+C l → ∅ / #ç_
+C ts (r)dz dzl dʒ NTS PTS Kts KTS sTS çTS → tsʰ (r)ts Ndz tsl ts ptç ktç kts sts {s,ç}ts
+C LTS → ldʒ
+C N → m / _{ŋ,ɲ}
+C *w → ʔ / something to do either with back vowels or prefixes
+T <p><b>Rhymes:</b>
+C uŋ → ak
+C om → {o,a}m
+C ew iw → i jo
+S 36.3.2.2.3 Proto-rGyalrongic to Pati
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><i>NB: These changes are likely very incomplete. The source did not have much to say about this language.</i>
+T <p><b>Initials:</b>
+C d → l
+C ts dʒ NTS → {s,tʃ.} tʃ. m
+C s → ʃ / _n
+T <p><b>Rhymes:</b>
+C n → ∅ / a_
+C im it ik is ij → em u e es e
+C uk → o
+S 36.3.2.2.4 Proto-rGyalrongic to Suo Mo
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C {p,b} Np pr {s,r}P çb Nb → p mp mbr sp ʃp p.s
+C Nt tr d KT çT → mt. tʂ t kt ʃt
+C kr rk {rK,Pɡ} ɡ Pɡ sɡ → k.r rk. pk k sk
+C ɡj → cç ? (might be → tsç?)
+C ʔkj → ktʃ.
+C ç → zɡ / _r
+C ɡ → ∅ / #_r
+C rs → sr
+C C[+ sibilant] → s / _#
+C lts rts NTS PTS STS → lɖʐ rts. {mdzr,mtʃ} nt. sts
+C ts dʒ → tʃ. tʃ
+C ŋ → ȵ
+C nj → ɲ / #(r)_
+C j → dz / #_
+T <p><b>Rhymes:</b>
+C u → o / _p
+C a → o / _r
+C es er → or ər
+C e → iɛ
+C i → a / _t
+C i → iɛ / _s
+C i → ɐ / _m
+S 36.3.2.2.5 Proto-rGyalrongic to Trung
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><i>NB: These changes are likely very incomplete. The source did not have much to say about this language.</i>
+T <p><b>Initials:</b>
+C kr → dz
+C z → k
+C C[+ sibilant]w → s
+C dʒ → tsh
+T <p><b>Rhymes:</b>
+C un → ial
+C an → a(i)
+C i → əi / _#
+C i → iə / _m
+C it → u
+S 36.3.2.2.6 Proto-rGyalrongic to Tsa Ku Nao
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C ∅ → n / _pr
+C P → p / r_
+C çb → ʂp
+C Nb → p.
+C d(r) çT → t ʃt
+C k {sɡ,çK} Nɡ rK → k. sk mɡ nk
+C kj → tʃ.
+C z → ts / r_
+C C[+ sibilant]w → sj
+C (P)ç Nç çl → (b)ɕ np.j ʂl
+C ts dz NTS KTS sTS → tʃ ts {ts,m} ɡts sp
+C s → ʂ / _n
+C Nnj → mɲ
+C nj rnj → nj rɲ
+C ∅ → dz / #_j
+T <p><b>Finals:</b>
+C ut u{k,n} ur → ud uo uɛ
+C uj → ue
+C om → {on,am}
+C a(t) → ɛ / _#
+C ap → ɛk
+C an → ɿɛ
+C ew e ej → ə i ei
+C i → e / _m
+C i i{t,k} → {ə,iɛ} ə
+C iŋ → ʅ
+C j → ∅ / i_
+S 36.3.2.2.7 Proto-rGyalrongic to Tzu Ta
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C P → p / s_
+C P t → pdz tʃ / r_
+C Np Nb Nt Nɡ Nç → sts mp mtʰ mk ntsʰdz
+C p → b / _r
+C {d,KT} st → tʃ zdʒ
+C dr çdr → ʈ ʂʈdz
+C çK → ʂk
+C k rk kr kj Nkj ɡr → kʰdz nɡ kʰr tʃh dʒ nkʰr
+C ɡ → ∅ / _r
+C Pç → b.ç
+C çl → sɬ
+C C[+ sibilant]w ç → swdz sdz
+C NTS KTS lTS → mʈʂ {kts,ʈʂʰ} bɖʐ
+C ts dz rdz dʒ → {ʈʂ,ʒ} tsj rtsʰ ʈʂ
+C ∅ → j / rN_
+C ç → ʂ / _m
+C ŋ(w) → ȵ(wj)
+C Nnj → mɲ ?
+C j → s / #_
+T <p><b>Rhymes:</b>
+C uk uŋ → {u,o} e
+C o → e / _s
+C s → ∅ / u_
+C a → e / _(p)
+C t → ŋ / a_
+C aw aj → au ai
+C e i → i a / _m
+C it ik → o ek
+C iw ij → iu ei
+S 36.3.2.2.8 Proto-rGyalrongic to Wassu
+T <p><i>Pogostick Man</i>, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. <i>Linguistics of the Tibeto-Burman Area</i> 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. <i>Linguistics of the Tibeto-Burman Area</i> 5(1):37 – 47
+T <p><b>Initials:</b>
+C pr b → br p
+C d KT → l kt
+C k kr kj ɡ → k. k.r ts. ɡ
+C ɡ ç → ∅ zɡ / _r
+C Pç çl → ʃ ʃn
+C ts dzl NTS → {tʃ.,j} tsl m
+C s → ʃ / _n
+C ŋ → j
+C Nnj çnj → mn ʃn
+T <p><b>Rhymes:</b>
+C uk → o
+C o → ə / _n
+C t → ∅ / a_
+C an ap → ai ie
+C aj → ui
+C ew → i
+C it ik → o i
+C is → eu
+C im iŋ → wa ie
+C ij → e
+S 36.3.3 Tibetic
+S 36.3.3.1 Old Tibetan to Amdo dialects
+T <p><i>Pogostick Man</i>, from Jacques, Guillaume (2004), “Phonologie et Morphologie du Japhug (rGyalrong)”. Université Paris-Diderot – Paris VII &lt;tel-00138568&gt;. &lt;<a href="https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf">https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf</a>&gt;
+T <p><i>NB: This source is in French and looks to at least sometimes use a transcription that isn’t IPA.</i>
+C {d,ɡ,s,l,r} → {h,r} / #_
+C ʃ → x / #_ (some dialects, never when following preinitials)
+C k(ʰ){r,j} ɡ{r,j} → tɕ(ʰ) dʑ
+C pʰ b → h w
+C i → ə / _#
+C sr → ʂ / #_
+C s → either i or a diphthong ending in i? / _#
+C d → l / _# (some dialects)
+C t → l / _# (further development in bLa-brang)

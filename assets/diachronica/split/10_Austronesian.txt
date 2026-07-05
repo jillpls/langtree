@@ -1,0 +1,1191 @@
+S 10 Austronesian
+T <p>Wikipedia gives the following reconstruction of Proto-Austronesian created by Robert Blust:
+<
+R 	 Labial 	 Alveolar 	 Palatal 	 Retroflex 	 Velar 	 Glottal 
+R  Nasal 	 m 	 n 	 ɲ 	 ɳ 	 ŋ 	 (q,ʔ) 
+R Plosive 	 p b 	 t d 	 	 	 k ɡ ɡʲ 	 
+R Fricative 	 	 s 	 ç 	 	 	 h 
+R Affricate 	 	 t͜s 	 c͡ç ɟ͜ʝ 	 	 	 
+R Lateral 	 	 l 	 lʲ 	 	 	 
+R Tap/Trill 	 	 (ɾ,r,ʀ) 	 	 	 	 
+R Approximant 	 w 	 	 j 	 	 	 
+R  
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 i 	 	 u 
+R Mid 	 	 ə 	 
+R Open 	 	 a 	 
+R  
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 iw 	 	 uj 
+R Open 	 	 aj aw 	 
+>
+T <p>Points of this phonology are in great dispute; Blust himself states this.
+T <p>(From Wikipedia contributors (2011), “Proto-Austronesian language”. <i>Wikipedia, The Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&amp;oldid=453318098">http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&amp;oldid=453318098</a>&gt;)
+S 10.1 Proto-Austronesian to Proto-Malayo-Polynesian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Proto-Austronesian lanuage”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&amp;oldid=453318098">http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&amp;oldid=453318098</a>&gt;
+C e → a / _s
+C s ts lʲ → h t n
+S 10.1.1 Proto-Malayo-Polynesian to Proto-Bali-Sasak-Sumbawan
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C j → {d,t} / #_
+C j z → d j
+C w → ∅ / #_
+C R → r
+C q → h / _#
+C {q,h} → ∅
+C iw uj → {i,?} i / _#
+T <p>A:
+C — aj aw → ej ow / _#
+T <p>B:
+C — aj aw → e ow / _#
+C C[+ voice] → C[- voice] / _#
+C HəS → (h)ə(N)S / #_
+S 10.1.1.1 Proto-Bali-Sasak-Sumbawan to Balinese
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C r → {r,h} → {∅,h}
+C h → {∅,h}
+C w → b / i_#
+C ej ow → i u
+T <p>“ə assimilated to the following vowel after the loss of *-r-”
+C a → ə
+S 10.1.1.2 Proto-Bali-Sasak-Sumbawan to Sasak
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C h → q / _# (might’ve been a retention?)
+C h → ∅
+C iw ow ej → i o e / _#
+T <p>“*i and *u often become mid-vowels”
+C V(h) → V(q) / _# (again, might’ve been a retention?)
+C a →ə / _# (Meno-mene and Mriak-mriku only)
+C d → r / medial (Meno-mene and Mriak-mriku only)
+C r → h / _# (Meno-mene and Mriak-mriku only)
+S 10.1.1.3 Proto-Bali-Sasak-Sumbawan to Sumbawan
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C h → q / _# (might’ve been a retention?)
+C h → ∅
+C w → ∅ / i_#
+C ej ow → e o / _#
+C u i → o e / sometimes
+C V(h) → V(q) / _# (again, might’ve been a retention?)
+C S[+ voice] → ∅ / _N
+C S[+ voice] → ∅ / N_
+C u → i / _{s,t,r,n,l} (blocked in Pusu)
+T <p>“[C]ontraction of adjacent vowels” (not in Besar)
+C b → ∅ / medial (sporadic)
+S 10.1.1.4 Polynesian
+S 10.1.1.5 Proto-Polynesian to Luangiua
+T <p><i>thetha</i>, from Blust, Robert (2013), <i>The Austronesian Languages</i>, Revised Edition
+C {q,h} → ∅
+C r → l
+C f → h
+C k t → ʔ k
+C n → ŋ
+C w → v
+S 10.1.2 Proto-Austronesian to Proto-Philippine
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C *T → t
+C {*D,*Z,z} → d / #_
+C *D → d / _#
+C *R → ɡ / #_
+C *R → {l,ɡ} / _#
+C ɲ → n
+C c → s
+S 10.1.2.1 Proto-Philippine to Bicol
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C ə → a / V_V
+C ə → u / _#
+C *j {*D,z} → r d / V_V
+C *j → ɡ / #_
+C h *j → ∅ d / _#
+C *R → ɡ
+C q → ∅
+C iw → uj
+S 10.1.2.2 Proto-Philippine to Cebuano
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C ə → u
+C *D d → l r / V_V
+C *j → d / #_
+C {*j,*Z} z → l r / V_V
+C h *j → ∅ d / _#
+C *R → ɡ
+C q → ∅
+C h → ∅ / _#
+C iw → uj
+S 10.1.2.3 Proto-Philippine to Hiligaynon
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C ə → u
+C *D → l
+C *j → d / #_
+C {*Z,*j} z → l r / V_V
+C *j → d / _#
+C h → ∅ / _#
+C q → ∅
+C iw → uj
+S 10.1.2.4 Proto-Philippine to Ibanag
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C ə → a
+T <p>Something happens to final voiceless stops but it isn’t clear in the paper
+C *D → r
+C *j → ɡ / possible exception in word-initial position?
+C *Z → r
+C z → r / V_V
+C *R → ɡ
+C r → d / #_ (?)
+C {s,c} → t
+C {q,h} → ∅
+C uj → i
+C iw → uj
+S 10.1.2.5 Proto-Philippine to Ifugao
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C ə → o
+C *j → ɡ / _#
+C {z,*Z,*D,*j} → d
+T <p>*R seems to have had a few different reflexes, mainly one of /l ɡ j/; if /ɡ j/ occurred, /ɡ/ was more probable at word boundaries and /j/ was more probable medially
+C {q,h} → ∅
+C {s,c} → h
+C ∅ → j / _iw#
+C ay → e / _#
+S 10.1.2.6 Proto-Philippine to Ilocano
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C *D → d
+C {z,*Z,*j} → d / V_V
+C *j → ɡ
+C R → {ɡ,r} / _#
+C R → r
+C {q,h} → ∅
+C iw → uj
+S 10.1.2.7 Proto-Philippine to Proto-Kalamian
+T <p><i>Pogostick Man</i>, from Himes, Ronald (2006), “The Kalamian Microgroup of Philippine Languages”. Paper presented at Tenth International Conference on Austronesian Linguistics. 17Â­ – 20 January 2006. Puerto Princesa City, Palawan, Philippines. &lt;<a href="http://www.sil.org/asia/philippines/ical/papers.html">http://www.sil.org/asia/philippines/ical/papers.html</a>&gt;
+C {h,ʔ} → ∅
+C {z,j} → d
+C *R ɲ → l n
+C e → u / _Cu
+C e → i / _Ci
+C e → u / uC_
+C e → a / _C[- voice]#
+C d → r / V_V
+T <p>Contrastive stress lost
+S 10.1.2.7.1 Proto-Kalamian to Agutaynen
+T <p><i>Pogostick Man</i>, from Himes, Ronald (2006), “The Kalamian Microgroup of Philippine Languages”. Paper presented at Tenth International Conference on Austronesian Linguistics. 17Â­ – 20 January 2006. Puerto Princesa City, Palawan, Philippines. &lt;<a href="http://www.sil.org/asia/philippines/ical/papers.html">http://www.sil.org/asia/philippines/ical/papers.html</a>&gt;
+C O[- voice] → ʔ / _C
+C k → ∅ / _{V,#}
+C q → k
+C aɪ ai → ɪɪ ii (not sure if there’s a long vowel or hiatus here)
+C t → s / _i
+C s → t / _V ! _E
+C s → t / _#
+C ∅ → ʔ / #_
+C ∅ → ʔ / V_#
+S 10.1.2.7.2 Proto-Kalamian to Karamiananen
+T <p><i>Pogostick Man</i>, from Himes, Ronald (2006), “The Kalamian Microgroup of Philippine Languages”. Paper presented at Tenth International Conference on Austronesian Linguistics. 17Â­ – 20 January 2006. Puerto Princesa City, Palawan, Philippines. &lt;<a href="http://www.sil.org/asia/philippines/ical/papers.html">http://www.sil.org/asia/philippines/ical/papers.html</a>&gt;
+C {t,k} q → ʔ k / _C
+C s → ʔ / _C
+C k → ∅ / _{V,#}
+C q → k
+C aɪ ai → ɪɪ ii (not sure if there’s a long vowel or hiatus here)
+C t → s / _i
+C s → t / _V ! _E
+C s → t / _#
+C s → c&amp; _ (the paper doesn’t explain what this represents)
+C b → β / V_V
+C β → w / V[+ high]_a
+C ɡ → h / V_V
+C ∅ → ʔ / #_
+C ∅ → ʔ / V_#
+S 10.1.2.7.3 Proto-Kalamian to Kalamian Tagbanwa
+T <p><i>Pogostick Man</i>, from Himes, Ronald (2006), “The Kalamian Microgroup of Philippine Languages”. Paper presented at Tenth International Conference on Austronesian Linguistics. 17Â­ – 20 January 2006. Puerto Princesa City, Palawan, Philippines. &lt;<a href="http://www.sil.org/asia/philippines/ical/papers.html">http://www.sil.org/asia/philippines/ical/papers.html</a>&gt;
+C {t,k,q,s} → k / _C
+C k → ∅ / _{V,#}
+C q → k
+C aɪ ai → ɪɪ ii (not sure if there’s a long vowel or hiatus here)
+C b ɡ → β V / V_V
+C ∅ → ʔ / #_
+C ∅ → ʔ / V_#
+S 10.1.2.8 Proto-Philippine to Kankanay
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C {*D,*Z} → d
+C {z,*j} → d / V_V
+C *j → ɡ / _#
+T <p>*R seems to have had a few different reflexes, mainly one of /l ɡ j/; if /ɡ j/ occurred, /ɡ/ was more probable at word boundaries and /j/ was more probable medially
+C c → s
+C {h,q} → ∅
+T <p>Something seems to have changed to əw finally but the paper may have an error here
+C iw → uj
+S 10.1.2.9 Proto-Philippine to Tagalog
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C ə → i
+C u → o / _#
+C  {*D,*j} {d,z} → l r / V_V
+C *j → d / #_
+C h *j → ∅ d / _#
+C *R → ɡ
+C q → ∅ (not sure what happens word-finally to it)
+C uj iw → oj uj / _#
+S 10.1.2.10 Proto-Philippine to Waray
+T <p><i>Pogostick Man</i>, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. <i>Archipel</i> 9(1):29 – 42; and from other changes and information from this document
+C h → ∅ / _#
+C ə → u
+C *T → t
+C {*D,*Z} → r / V_V
+C {*D,*Z,z} → d
+C *j → r / V_V
+C *j → d
+C *R → ɡ
+C r → l / _#
+C *c → s
+C q → ∅
+C iw → uj
+S 10.2 Proto-Austronesian to Proto-Batak
+T <p><i>TinyMusic</i>, from Adelaar, K.A. (1981), “Reconstruction of Proto-Batak Phonology”. In Blust, Robert (ed.), <i>Historical Linguistics in Indonesia</i> I:1 – 20.
+T <p><i>TinyMusic notes that this particular set of sound changes is with respect to the reconstruction of Proto-Austronesian by Dyen (1965), and that he had some trouble with *j.</i>
+C w → ∅ / i_#
+C {a,e} → o / _w#
+C a → e / _j#
+C {ts,ʈ} {ɟ͡ʝ,ɖ} {lʲ,ɲ} {ʔ,x,s,h} ʀ → t d n ∅ r (velar fricative is conjectured; changes → d “unsure”)
+C q → ∅ / #_ (sometimes; “represented by *h in PB”)
+C z → j (fricative changes to approximant)
+S 10.2.1 Proto-Malayo-Polynesian to Proto-Chamic
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C z j → j d
+C wa → u / #_
+C w → ∅ / #_
+C R q → r h
+C i iw u → ɔj ? ɔw / _#
+C C₁C₂ → C₂
+T <p>Nasal + stop clusters assimilate in POA
+C C[+ voice] → C[- voice] / _#
+C l n → r l / #_ (sporadic)
+C d j → r ɭ (sporadic)
+T <p>“Sometimes a reduction of [the] penultimate vowel”
+C a → aː / _C# (sometimes)
+S 10.2.2 Proto-Malayo-Polynesian to Chamorro
+T <p><i>Whimemsz</i>, from Blust, Robert (2000), “Chamorro Historical Phonology”. <i>Oceanic Linguistics</i> 39(1):83 – 122
+C ə → u
+C ə → ∅ / VC_CV
+C V → ∅ / VC_CV (sporadic)
+C i u → e o / _C{C,#}
+C i u → e o / CC# (sporadic)
+C a → æ “(in some forms; environment and conditioning unclear)”
+C uj → {i,u}
+C iw → u
+C p c q → f s ʔ
+C k → ∅ / _# (sporadic)
+C k → h / ! _#
+C h → ∅
+C V0V0 → V0
+C b dz → p ts
+C d → ∅ / _#
+C ɟ → ʔ
+C l → d / _{C,#}
+C ɾ → ɡ
+C O → O[-voiced] / _{C,#}
+C ∅ → j / i_a
+C ∅ → w / u_a
+C ∅ → w / a_u
+C ∅ → w / #_V
+C j w → dz ɡʷ
+C ɡʷ → ɡ / _V[+round]
+S 10.2.3 Proto-Malayo-Polynesian to Proto-Malayic
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C j → t / _#
+C j → d
+C z → j
+C w → ∅ / #_
+C R → r
+C h → ʔ / _# (sometimes)
+C h → ∅ / else
+C {iw,uj} → i / _#
+T <p>A:
+C — aj aw → i u / _#
+T <p>B:
+C — aj aw → aj aw / _#
+C C₁C₂ → C₂
+C C[+ A POA]C[+ B POA] → C[+ B POA]C[+ B POA]
+C C[+ voice] → C[- voice] / _#
+C H → {∅,h} / _əNS / #_
+S 10.2.3.1 Proto-Malayic to (Standard) Malay
+T <p><i>TinyMusic</i>, from Tryon, Darrell (1995), <i>Comparative Austronesian Dictionary</i>
+C V → ə / _(C…)UU#
+C ə → a / _(C…)#
+C n → ɲ / “in the environment of <i>i</i> (sporadic)”
+C h → ∅ / ! _# (sporadic)
+S 10.2.4 Proto-Malayo-Polynesian to Proto-Malayo-Javanic
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C j → l
+C q h → h ∅
+T <p>A:
+C — aw aj → əw əj / _#
+T <p>B:
+C — aw aj → aw aj / _#
+S 10.2.4.1 Proto-Malayo-Javanic to Javanese
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C {l,d} z → r d
+C b → w / ! adjacent to another consonant
+C ə → u / _h#
+C R → ∅
+C h → ∅ / #_
+C h → {o,h,w} / V_V
+C iw uj → ju i / _#
+T <p>A:
+C — əw əj → i u / _#
+T <p>B:
+C — aw aj → e ó / _#
+C C₁C₂ → C₂
+T <p>Nasal + stop clusters “become homorganic”
+C HəS → (h)əNS
+S 10.2.4.2 Proto-Malayo-Polynesian to Madurese
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C ɭ → lʔ / _#
+C ɭ → l
+C z → jʰ
+T <p>w j fortite when non-final
+C b → {w,∅} / #_
+C R → ʔ / _#
+C R → r
+C h → ʔ / V0V0
+C h → ∅
+T <p>“Aspiration of initial and intervocalic voiced stops and *z”
+C {p,t,k} b d ɡ → ʔ p t k / _#
+C ij uw → uj {uj,ój} / _#
+C V → Vː / ə(C…?)_
+C C[+ voice] → C[- voice] / _#
+C HəS → (h)əNS / #_
+S 10.2.4.3 Proto-Malayo-Javanic to Sundanese
+T <p><i>TinyMusic</i>, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. <i>Oceanic Linguistics</i> 44(2):357 – 388
+C {l,j} z → r j
+C w → {∅,c} / #_
+C R → {∅,r,j}
+C iw uj → {ju,i} oj / _#
+T <p>A:
+C — əw əj → o e / _#
+T <p>B:
+C — aw aj → o aj / _#
+S 10.2.5 Proto-Malayo-Polynesian to Palauan
+T <p><i>Whimemsz</i>, from Blust, Robert (2009), “Palauan Historical Phonology: Whence the Intrusive Velar Nasal?”. <i>Oceanic Linguistics</i> 48(2):307 – 336
+C aj aw uj → e o i
+C ∅ → w / u_V
+C ∅ → j / i_V
+C ə → ∅ / #_
+C ∅ → ə / C_C “(for certain consonant combinations, which the paper doesn’t specify)”
+C h → ∅
+C ə → {e,o} / stressed; “(result of /e/ or /o/ unpredictable)”
+C p → w
+C wa → o / #_ when unstressed
+C V → ə / unstressed
+C {aw,əw} → o / _#
+C wə → u / #_
+C j l → r j
+C ə → ∅ / _j
+C j → ∅ / C_i
+C ə → ∅ / _#
+C ə → ∅ “(sporadic)”
+C t → ð / ! adjacent to S
+C s → t
+C ʀ → r / _C[+dental]
+C ʀ → s
+C d → r
+C ɖ → ɽ “(only one example)”
+C ɲ → n (except possibly to n when #_)
+C n dz → l r
+C rl → lː
+C ɟ → k / _C#
+C ɟ → s
+C ŋ → ∅ / C_#
+C t → {s,ð} / “unpredictably, to eliminate sV(C)t and tV(C)s sequences”
+C ∅ → ŋ / #_V
+C q → χ (→ ʕ)
+S 10.2.6 Proto-Malayo-Polynesian to Proto-North Sarawak
+T <p><i>Whimemsz</i>, from Blust, Robert (2002), “Kiput Historical Phonology”. <i>Oceanic Linguistics</i> 41(2):384 – 438; and Blust, Robert (2007), “Òma Lóngh Historical Phonology”. <i>Oceanic Linguistics</i> 46(1):1 – 53
+C q → ʔ
+C {ʔ,h} → ∅ / #_
+C {ʔ,h} → ∅ / V₁[+high]_V₂
+C h → ∅ / _#
+C h → ʔ / V0_V0
+C h → ʔ / a_{i,u}
+C ə → ∅ / adjacent to a vowel
+C a → ə / _UU(U…)#
+C ə → ∅ / _V
+C ə → ∅ VC_CV
+T <p>Nasal assimilation to following stops in some words; in other words it results in a geminate stop
+T <br>Postvocalic obstruents with different POAs become geminates of the second when “in reduplicated monosyllabic roots” and “in non-reduplicated bases which had undergone the change of schwa syncope in medial syllables”
+C C → Cː / ə_V (?)
+C ɟ(ː) → d(ː)
+C bː dː dzː ɡː → bʱ dʱ dzʱ ɡʱ (Whimemsz says these become “voiced stops with voiceless releases. . .treated as unit phonemes, not clusters)”
+C ə → ∅ / #_UU(U…)# “(i.e., in word-initial position in prepenultimate syllables)
+C pː tː cː kː → p t c k
+C c → s
+S 10.2.6.1 Proto-North Sarawak to Kiput
+T <p><i>Whimemsz</i>, from Blust, Robert (2002), “Kiput Historical Phonology”. <i>Oceanic Linguistics</i> 41(2):384 – 438
+T <p>Stress reassignment to the final syllable
+C ʔ → ∅ / V_V
+C k → ∅ / V_V “(in some forms)”
+C ai au → ai̯ au̯ / _#
+C ə → a / _ʔ#
+C ai au → ɛː ɔː / _…#
+C i u → əi̯ əu̯ / _#
+C ∅ → h / a_#
+C s → ∅ / V_V (sporadic)
+C V0V0 → V0
+C ə → ∅ / adjacent to a vowel
+C V[+stress] → Vː / _C# ! V = ə and/or C = h “(applies to diphthongal nuclei as well a[s] monophthongs)”
+C ʀ → {l,ɾ} / ! _# (the latter is more common)
+C l → ∅ / ! _# (irregular)
+C u → əw / _V “(also cases of (C)u → w /__V)”
+C i → əj / _V “(also cases of (C)i → j /__V)”
+C w j → v ɟ
+C iu̯ → ui̯
+C s → ∅ / _#
+C i u → ɛ ɔ / _C# ! _P (sporadic)
+C ʀ → ʔ / _# “(in a handful of forms)”
+C ʀ → ɾ
+C a → i / O[+voiced]…_(C)# “(blocked if there was an intervening nasal, and sometimes if there was an intervening voiceless stop or liquid)”
+C i u → əi̯ əu̯ / _(ʔ)#
+C əi̯ əu̯ → ai̯ au̯ / ! O[+voiced] earlier in the word
+C bʱ {dʱ,dzʱ} ɡʱ → f s k
+C f → s
+C v ɡ ɟ → f k c / V_V
+C v ɟ → f c / #_
+C {i,ɛ} {u,ɔ} → iə̯ uə̯ / _{k,ŋ}# “(and also sporadically before final *t and *n and some other consonants)
+C k ŋ → ʔ ∅ / Və̯_#
+C ə → {ə,a} / _C# “(free variants)”
+C NS[-voice] → Sː
+T <p>“Numerous different possible reflexes of NS[+voice] clusters”
+C (C)V → ∅ / #_C… “(irregular)”
+C n → l / #_
+C ə → ∅ / #_
+C {l,ɾ} → n / _#
+C dz → d / #_ (though sometimes → {s,ɟ})
+C {s,c} → t / _V{s,c}V
+C b d → p t / _#
+S 10.2.6.2 Proto-North Sarawak to Proto-Kenyah
+T <p><i>Whimemsz</i>, from Blust, Robert (2007), “Òma Lóngh Historical Phonology”. <i>Oceanic Linguistics</i> 46(1):1 – 53
+C d → l / #_ (sporadic)
+C ʀ →h / V_V(C)#
+C ʀ → h / _#
+C ɻ → ∅
+C s → h / _#
+C i u → e o / _h#
+C h → ∅ / _#
+C S → S[-voice] / _#
+C l → n / _#
+C s → t / _VsVC
+C CV → ∅ / _NCVC “(in reduplications)”
+T <p>Word-initial nasals assimilate to the POA of a following consonant
+S 10.2.6.2.1 Proto-Kenyah to Òma Lóngh
+T <p><i>Whimemsz</i>, from Blust, Robert (2007), “Òma Lóngh Historical Phonology”. <i>Oceanic Linguistics</i> 46(1):1 – 53
+C bʱ dʱ dzʱ ɡʱ → p t c k
+C i → e / _k#
+C i → iə / _ŋ#
+C p → k / u_#
+C u → o / _k#
+C u → o / _ŋ# “(sporadically failed to occur)”
+C u → ɯ / _(C)# ! _ʔ#
+C a → o / _# “(not in all forms)”
+C ʔ → ∅ / _# “(but aʔ → əʔ in some forms)”
+C k → ʔ / _#
+C a → ɛ / {t,n}_#
+C {p,t} n → c̚ ɲ / {i,ɛ}_#
+C m → ɲ / i_#
+C ai̯ au̯ → ɛ ɔ
+C {ui̯,iu̯} → e
+C i u → e o / _CV[+close-mid](C)# “(iə is treated as close mid for this change)”
+C i u → ɛ ɔ / _CV[+open-mid](C)#
+C i u → e o / _Cɯ#
+C ŋ → ŋ̊ / _#
+C {p,t} {m,n} → k ŋ / ɯ_#
+C i u → əj əw / _V(C)#
+C j w → z v
+C p → f / #_
+C ə → ∅ / #_
+C p k → f ɣ / V_V ! ”ə_V
+C d → r / V_V “(irregular)”
+C dz → ɟ / V_V
+C b d dz ɡ → p t c k / N_
+C N → ∅ / _S “(sporadic)”
+C h → ∅ / V_V
+S 10.2.6.3 Proto-Malayic to Minangkabau
+T <p><i>TinyMusic</i>, from Tryon, Darrell (1995), <i>Comparative Austronesian Dictionary</i>
+C n → ɲ / “in the environment of <i>i</i>”
+C h → ∅ / ! _# (some exceptions)
+C a → o / _(C…)#
+C u i → o e (sporadic)
+T <p>Chronologically-ordered changes:
+C — ə → a / _(C…)# (eventually spread to everywhere)
+C — m p → n t / {u,i}_
+C — a u → e uj / _{t,s}#
+C — a → o / _p#
+C — u i → uə iə / _{k,ŋ,h,l,r}#
+C — {p,t,k} s → ʔ h / _#
+C — {l,r} → ∅ / _# (retained across morpheme boundaries)
+S 10.3 Proto-Austronesian to Proto-Oceanic
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2011), “Proto-Austronesian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&amp;oldid=453318098">http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&amp;oldid=453318098</a>&gt;
+C mb → p
+C {nts,ns,nz,nɡʲ} {ts,z,ɡʲ} → ɡʲ s
+C {ŋk,ŋɡ} ɡ → ɡ k
+C d → r
+C e {uj,iw} → o i
+C aw → o / _#
+S 10.3.1 Proto-Oceanic to Hawai’ian
+T <p><i>Chris Zoller</i>, from Trask, R.L. (1996), <i>Historical Linguistics</i>
+T <p><i>NB: Zoller states that these changes are “[s]implified”.</i>
+C {h,ʔ} → ∅
+C {s,f} → h
+C k t → ʔ k
+C ŋ r v → n l w
+S 10.3.2 Proto-Oceanic to Hiw
+T <p><i>thetha</i>, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”, and François, Alexander (2010), “Phonotactics and the prestopped velar lateral of Hiw”
+C p pʷ {c,*j} k q → β βʷ s ɣ ∅
+C β b m → βʷ bʷ mʷ / typically near *u
+C dr *r → d r
+C C → ∅ / _#
+C ɲ → n
+C b d ɡ → p t k
+C βʷ bʷ mʷ → w kʷ ŋʷ
+C l → j
+C s → h → ∅ (sporadic)
+C r → ɡʟ
+C ”V[+ high(er)] → ∅ / _CV
+C ”V → ə / _CV
+T <p>”ə sometimes assimilates to a following vowel
+C a → e / _CV[+ mid] (sporadic)
+C a → e / _Ci (sporadic)
+C a(C)V[+ high] a(C)V[+ mid] aCa → ɔ(C) a(C) {ɔ,a}(C)ə
+C e(C){V[- low]} e(C)a → e(C) e(C)ə
+C i(C)V[+ high] i(C)V[+ mid] i(C)a → i(C) i(C)ə {e,i}(C)ə
+C o(C)V[+ high] o(C)V[+ mid] o(C)a → ɵ(C) o(C) ɔ(C)ə
+C u(C)V[+ high] u(C)e u(C)o u(C)a → {u,i}(C) u(C)ə e(C)ə {u,ɵ}(C)ə
+C u → ʉ / ! Cw_
+C {e,i} → ɪ (sporadic)
+C V0V0 → V0
+T <p>“[W]hen pretonic u was lost, its labialness was usually absorbed onto the previous consonant”
+S 10.3.3 Proto-Oceanic to Lemerig
+T <p><i>thetha</i>, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”
+C p pʷ k q → β w ɣ ∅
+C VV → V
+C ndr *R → d r
+C {c,*j} ɲ → s n
+C t → ʔ “often”
+C b bʷ d ɡ → p kpʷ t k
+C mʷ → ŋmʷ
+T <p>thetha says “intervening consonants sometimes optional in the [following] sound changes”:
+C — iCV[- high] → aC
+C — eCV[+ mid] → ɛC
+C — eCV[+ low] → aC
+C — aCV[+ high] → {ɛ,œ}C
+C — aCa → {ɘ,a}C
+C — oCV[+ high] → øC
+C — oCo → œC (sporadic)
+C — oCV[- high] → ɔC
+C — uCV[- high] → oC
+C o e → ʊ ɪ
+C ia → ɪ “(only somoetimes?)”
+C V → ∅ / #_C”V
+C V → ∅ / CVC_C”V
+C CV₁C”V₂ → CV₂C”V₂
+S 10.3.4 Proto-Oceanic to Mwotlap
+T <p><i>thetha</i>, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”
+C q → ∅
+C V0V0 → V0
+C ndr → d
+C R → r
+C d → r (sporadic)
+C p pʷ bʷ k ɡ → β w kpʷ ɣ k
+C mʷ ɲ → ŋmʷ n
+C {c,*j} → s
+C s → h “(often)”
+C r → j
+C o e i → ɔ ɛ ɪ / C_V[- high]
+C V[- high] → ∅ / {ɔ,ɛ,ɪ}C_
+T <p>oCV[+ high] / ɪC (sporadic)
+C uCi → iC (sporadic)
+C u a → ʊ ɛ / _CV[+ high]
+T <p>V[+ high] / {ʊ,ɛ}C_
+C o e → ʊ ɪ
+C aCV[+ high] → ɪ / when stressed unless primarily stressed
+C (C)V₁C”V₂ → (C)V₂V₂
+C V₁ → ∅ / _”V₂
+C V → ∅ / (C)V_VC”V
+C b β d → m p n / _{C,#}
+C kpʷ → k / _C (sporadic)
+T <p>*u *o “sometimes offload their labialization onto the previous labial consonant” when they change to something else
+S 10.3.5 Proto-Oceanic to Proto-New Caledonia
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C c → s
+C {l,ɲ} → n
+C *R → ∅
+C r → ʈ
+C V → ∅ / _C”V
+C NS → ⁿS
+C CC → Cː (fortis)
+S 10.3.5.1 Proto-New Caledonia to Caaàc
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C pː pwː tː ʈː qː kː → pʰ pwʰ cʰ tʰ h jʰ
+C q {k,t} {s,ʈ} → k c t
+C k → ∅ / _{o,a}
+C N → ∅ / _#
+C V → ∅ / #(C)V(C)(C)_#
+C jʰ → h / _i
+C {p,pw,k} → ∅ / V_V
+C t c → l j / V_V
+C VnV → ṼlṼ
+C ⁿS → N / _#
+C u → i (typical)
+C u i → o e (not always)
+S 10.3.5.2 Proto-New Caledonia to Jawé
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C q k {ʈ,s} → k c t̪
+C pː pwː t̪ː tː kː cː → pʰ hʷ t̪ʰ tʰ h jʰ
+C t̪ → l / V_V
+C Cː → Cʰ
+C t̪ t̪ʰ t tʰ → t tʰ c s
+C jʰ → h / _i
+S 10.3.5.3 Proto-New Caledonia to Nemi-Pije-Fwai
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C q k {ʈ,s} → k c t̪
+C pː pwː tː t̪ː kː cː → f hʷ t̪ʰ tʰ h jʰ
+C t̪ → l / V_V
+C Cː → Cʰ
+C t tʰ → c h / _E
+C t̪ t̪ʰ → t tʰ
+C jʰ → h / _i
+C bw mw → ɡ ŋ
+C n n̥ → ɲ ɲ̊ / _E
+C ONV → SʰṼ / Pije and Fwai
+C f → ɸ / Pije and Fwai
+S 10.3.5.4 Proto-New Caledonia to Proto-Northern
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C q qː k kː s sː → k kː c cː t̪ t̪ː
+C Cː → Cʰ
+T <p>Velars were in the process of palatalizing
+C C → ∅ / _$(possessive suffix)#
+C ∅ → j / #_a
+S 10.3.5.4.1 Proto-Northern to Nixumwak-Nêlêmwa
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C V → ∅ / _#, often
+C k → c / V_V
+C k → c / _#
+C t → k
+C t̪ → t
+C k → ∅ / _{o,a}
+C cʰ → {ʃ,jʰ}
+C kʰ → h / _a
+C pw p t ʈ k c → (v)w v r l ɣ j / V_V
+C pw → w
+C ʈ → t
+C VnV → ṼlṼ
+C ⁿS → N / _#
+C SN → N[- voice]
+C pwʰ pʰ tʰ kʰ → fw f rʰ x / in Nelemwa
+C uCu → iCi
+C V[+ mid] → a / near nasals?
+C u i → o e / “in monosyllabic forms almost always”
+C ”V → Vː (usually)
+T <p>/ɨ ə/ gained
+C ŋ → n
+S 10.3.5.5 Proto-New Caledonia to Nyelâyu
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C V → ∅ / #(C)V(C)(C)_#
+C C → ∅ / _# “sometimes”
+C k → c
+C k t s → j c t̪
+C p pw t̪ ʈ c → v (v)w r l j / V_V
+C t̪ ʈ → r l / _#
+C pw → w (sporadic)
+C {t̪,ʈ} → t
+C ɴq → ŋk
+C pː pwː tː qː cː → pʰ pwʰ tʰ h cʰ
+C q → ∅
+C jʰ j → h ∅ / _i
+C w → ɣ (sporadic, conditioning unknown)
+C ⁿS → N / _#
+C SN → N[- voice]
+C VnV → ṼlṼ 
+C V → Ṽ / _N
+C ⁿS → N / _Ṽ
+C u → i “often”
+C u i → o e (not always)
+C ŋ → n
+S 10.3.5.6 Proto-New Caledonia to Pwaamei
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C V → ∅ / _# (sporadic?)
+C q k t s → k j c t
+C pː pwː tː ʈ kː cː → f hʷ tʰ lʰ h s
+C ʈ → l / V_V
+C k c → ∅ {j,∅} / V_V
+C Cː → Cʰ
+C jʰ j → s z
+C s → h / _i
+C bw mw → ɡ ŋ
+S 10.3.5.7 Proto-New Caledonia to Pwapwâ
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C V → ∅ / _# (sporadic?)
+C q k {ʈ,s} → k c t̪
+C pː pwː t̪ː tː kː cː → pʰ xʷ t̪ʰ tʰ x s
+C t̪(ʰ) t(ʰ) → cʰ tʰ
+C Cː → Cʰ
+C p pw t {k,c} → {v,∅} w l ∅ / V_V
+C j → z
+C bw mw → ɡw ŋw (→ ɡ ŋ / _V[+ rounded])
+S 10.3.5.8 Proto-New Caledonia to Proto-Yunaga
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C q k s → k c t̪
+C pː pwː t̪ː tː ʈː cː kː → pʰ pwʰ t̪ʰ tʰ ʈʰ jʰ h
+C Cː → Cʰ
+C k → ∅ / _{o,a}
+C t(ʰ) → k(ʰ)
+C jʰ → h / _i
+C p pw t̪ ʈ k c → v w ð l ∅ j / V_V
+C V → ∅ / _#
+C SN → N[- voice]
+C ⁿS → N / _#
+C u i → o e / in monosyllables
+C au ai → ɔ ɛ
+C o → ɔ “sometimes”
+C a → {ɛ,e} “in some words”
+C ŋ → n
+S 10.3.5.8.1 Proto-Yunaga to Yunaga 1
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C V → Ṽ / _N#
+C C → ∅ / _#
+C jʰ → θ
+C j → {ð,z} ?
+S 10.3.5.8.2 Proto-Yunaga to Yunaga 2
+T <p><i>thetha</i>, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. <i>Oceanic Linguistics</i> 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. <i>Oceanic Linguistics</i> 34(1):44 – 72
+C {t̪,ʈ} → t
+C ð → l
+S 10.3.6 Proto-Oceanic to Proto-Reefs/Santa Cruz
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C p → ∅ / _B
+C p → v
+C r → ∅ / d_
+C r → l
+C C → ∅ / _#
+S 10.3.6.1 Proto-Reefs/Santa Cruz to Äiwoo
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C {t,k} → ∅ / V_V
+C k → {k,∅} / #_
+C q → {k,∅}
+C *R → l
+S 10.3.6.2 Proto-Reefs/Santa Cruz to Nagu
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C mʷ → m
+C t → l / V_V
+C k → {k,∅} / #_
+C ŋ → n / _i
+C q *R → ∅ {l,∅}
+S 10.3.6.3 Proto-Reefs/Santa Cruz to Natügu
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C mʷ → m
+C t → {t,l} / #_
+C t → l / _{u,i}
+C t k → l ∅ / V_V
+C r → l / _{u,#}
+C ŋ → n / _i
+C q *R → ∅ {l,∅}
+S 10.3.7 Proto-Oceanic to Shark Bay
+T <p><i>thetha</i>, from Guy, Jacques (1978), “Proto-North New Hebridean Reconstructions”
+C C → ∅ / _#
+C q → ∅
+C *R → {∅,r}
+C ɲ c *j → n s z
+C p pʷ k → v vʷ ɣ
+C b bʷ ɡ → p pʷ k
+C V[+ high] → ∅ / _# ! {p,z,d(r)}_
+C v t l r → p dr n w / _#
+C t → ts / _V[+ high]
+C ”a → i / _CV[- high]
+C ”a → e / _CV[+ high]
+C p ŋ → f ∅ / ”V_V
+C ɣ s d → ∅ {j dr} / _#
+C ɣ s d → ∅ {j dr} / “before a post-tonic vowel”
+C V → e / C_# ! C = j
+C V → ∅ / {”V,j}_
+C p v m → t θ n / _{a,e,i}
+C z → s
+C ∅ → h / #_V (“it isn’t clear if this happens unconditionally”)
+T <p>An /o ɔ/ distinction is gained somehow
+S 10.3.8 Proto-Oceanic to Tolomako
+T <p><i>thetha</i>, from Lynch, John (2005), “The Apicolabial Shift in Nese”. <i>Oceanic Linguistics</i> 44(2):389 – 403; and <a href="http://language.psy.auckland.ac.nz/austronesian/">http://language.psy.auckland.ac.nz/austronesian/</a>
+C C → ∅ / _#
+C q → ∅
+C *R → {∅,r} (the former seems more common)
+C ɲ c *j → n s z
+C m b → n̼ t̼ → n t / _{a,e,i}
+C p(ʷ) k → v(ʷ) ɣ
+C mʷ b(ʷ) vʷ → m p b
+C d ɡ → r k
+C {z,dr} → ts
+C u → i (“sporadic”)
+C a → e (rare?)
+S 10.3.9 Proto-Oceanic to Proto-Utupua
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C p q → v ∅ (in general, seems like there was something going on with conditioning in the case of *p?)
+C w → ∅ (? Tanibili [w] may just be phonetically determined)
+C C → ∅ / _# (except for *k?)
+S 10.3.9.1 Proto-Utupua to Asuboa
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+T <p>PU *p had occasional reflexes of p or ∅
+C p → w / _B
+C pʷ mʷ → w m
+C dr s l → {d,ɟ} {∅,s} {n,∅}
+C c ɲ → ∅ {ɲ,j}
+C t r l → {j,s} {j,∅} j / _u
+C t → s / _i
+C k → {k,∅} / #_
+C k → {∅,s} / _#
+C r → {l,n,∅}
+C *R → {l,∅}
+S 10.3.9.2 Proto-Utupua to Nebao
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+T <p>PU *p had occasional h or ∅ reflexes
+C pʷ → vʷ
+C t k → r ∅ / #_ (though *t seems to have occasionally survived?)
+C t → {r,t} / _B
+C t → {r,t} / V_V
+C r → {l,∅} / _u
+C r *R → l ∅
+C l → ∅ (occasionally?)
+C c ɲ → ∅ n
+C ŋ → n / _i
+S 10.3.9.3 Proto-Utupua to Tanibili
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+T <p>PU *p seems to have remained; PU *w is listed as having both ∅ and w as reflexes although the latter may just be an epenthetic glide between vowels of unlike rounding
+C {s,*R} → ∅
+C p t {r,l} → ∅ s j / _u
+C pʷ bw → p b
+C t → {t,r,kʷ} / #_ (I’m not kidding. That’s what’s listed as the reflexes.)
+C k → {k,∅} / #_
+C t k → {t,r,kʷ,∅} ∅ / V_V
+C k → {∅,j} / _#
+C dr → ɟ / _i
+C d c ɲ → ɟ {s,∅} n
+C {r,l} → l (occasionally → ∅?)
+S 10.3.10 Proto-Oceanic to Proto-Vanikoro
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C p → ∅ / _u
+C p q → {v,p} ∅
+C r → ∅ / d_
+C k → ∅ / V_V
+C {s,*R} → r / _#
+S 10.3.10.1 Proto-Vanikoro to Buma
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C p t → ∅ {s,k} / _u
+C p → ∅ / _#
+C k → ∅ / #_
+C r → l / ! _#
+C pʷ bw mʷ → p b m
+C c *R → ∅ {l,∅}
+C ŋ → {ŋ,ɡ} (ŋ remains when _i)
+S 10.3.10.2 Proto-Vanikoro to Tanema
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C p → v / _#
+C pʷ w → b ∅
+C t → {∅,t} / #_
+C t → s / _u
+C r → l / ! _#
+C c *R → ∅ {l,∅}
+C s → {s,d,c}
+S 10.3.10.3 Proto-Vanikoro to Vano
+T <p><i>Pogostick Man</i>, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. <i>Oceanic Linguistics</i> 46(II):456 – 498
+C w → {∅,w}
+C pʷ mʷ → p m
+C t → l / #_, in nouns
+C t → s / _{u,i}
+C t → l / V_V
+C r → l / ! _{u,#}
+C s → r / _#
+C c *R → {j,∅} l
+S 10.3.11 Proto-Oceanic to Proto-Southern Vanuatu
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C m b → mʷ bʷ / _u
+C p → b(ʷ) (sporadic)
+C p → vʷ / _u (a change thetha reconstructs in order to account for phenomena in later posts about this group of languages)
+C p → v
+C k *R → ɣ r “(frequently)”
+C *R → ∅
+C dr → {d,r}
+C ɲ → j
+C n → ŋ / qV[- stress]_
+C n → ŋ / _V[- stress]q
+C c → s
+C t → c / _E
+C q (→ kw ?) → v (rare)
+C a → e / _(C)i
+C a → ə / _Ca
+S 10.3.11.1 Proto-Southern Vanuatu to Anejom
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C C → ∅ / _# ! C = t
+C t → s / _#
+C v(ʷ) → h
+C k → ∅ / V_V (sporadic?)
+C b(ʷ) ɡ → p(ʷ) k
+C s → h / “rarely”
+C s → θ / ! _i, occasionally
+C d {c,*j} → tʃ s
+C {n,ŋ} → ɲ / _E
+C w → v
+C l → tʃ / _{o,E}
+C q → ∅
+C V → ∅ / _# (with very few exceptions)
+C {r,h} → ∅ / _#
+T <p>“a lot of word medial vowels get elided, sometimes even when they should be stressed”
+C {i,o} → e
+C u → o
+C i → o / {u,w}_
+C u → e / {θ,ɣ}_
+C u → e / _θ
+C ai → i / _C
+C ei → i
+C ua → ou
+C au → {u,o} “sometimes”
+C e → i / Ḱ_ “[tendency]”
+C e → i / _Ḱ “[tendency]”
+C a → o / P_ “[tendency]”
+C a → o / _P “[tendency]”
+S 10.3.11.2 Proto-Southern Vanuatu to Proto-Erromango
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C mʷ pʷ bʷ vʷ → m p b v
+C v → p / #_
+C v → f / C[+ sibilant]%
+C v → f / %C[+ sibilant]
+C r → *L (some sort of lateral?) / occasionally
+C s {c,*j} → h s
+C o → a
+C u i → o e (sporadic)
+C a → i / _CV[+ high]
+T <p>“many word medial vowels lost”
+S 10.3.11.2.1 Proto-Erromango to Sye
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C *L → r
+C b d ɡ → p t k / {#,C}_
+C b d ɡ → m n ŋ / _#
+C b d ɡ → mp nt ŋk
+C f → p / #_
+C f → v / V_V
+C k → ɣ
+C ɣ → k / _i
+C s → h “often”
+C s → ∅ / _C (occasionally blocked)
+C i → e / O[+ labial]_
+C i → e / _O[+ labial]
+C e → o / K_
+C e → o / _K
+C a → o / {w,m,ŋ}_
+C a → e / _#
+C ə → {o,e}
+S 10.3.11.2.2 Proto-Erromango to Ura
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C h → ∅
+C *L → l
+C nr → d
+C b d ɡ → m n ŋ / _C
+C b d ɡ → p t k / _#
+C p → b / V_V
+C u → e / ɣ_# (? this change is a bit unclear)
+C ɣ → ∅ / _#
+C k → ∅ (perhaps doesn’t always happen but happens often)
+C {s,t} → h / _{n,l,r}
+C t → r / ! at word boundaries
+C ə → i
+S 10.3.11.3 Proto-Southern Vanuatu to Proto-Tanna
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C {vʷ,w} → kʷ
+C s c *J → {h,z} {s,z} z
+C ɡ q → k ∅
+C l → r
+C o e → {u,ə} i
+C a → o / _{P,Cu}
+C a → o / P_
+C a → e / _Ci
+C a → ə / _Ca
+T <p>“vowels tend to lower near h”
+S 10.3.11.3.1 Proto-Tanna to Kwamera
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C t → r
+C b(ʷ) d → p(ʷ) t
+C ɣ → ∅
+C s → h “irregularly”
+C {p(ʷ),v}Vh → fV
+T <p>/fʷ/ gained
+C u → {e,i} / _Cu
+C ə → a / in U#
+C ə → e / else
+S 10.3.11.3.2 Proto-Tanna to Lenakel
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C r → {l,i}
+C t → r
+C b(ʷ) d → p(ʷ) t
+C kʷ → {w,u}
+C ɣ → ∅ / E_
+C ɣ → ∅ / _E
+C ɣ → k
+C r → l / _Vl
+C c *j → s {z,s}
+C z → t
+C s → h “irregularly”
+C {p(ʷ),v}Vh → fV
+S 10.3.11.3.3 Proto-Tanna to North Tanna
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C kʷ → p / _#
+C kʷ → ∅ / _u
+C kʷ → ∅ / _a (rare)
+C kʷ → {w,u}
+C v → ∅ / _i
+C v → {w,u} (“sporadically”)
+C ɣ → ∅ / #_
+C ɣ → ∅ / _E
+C ɣ → ŋ
+C r → l / _{o,E}
+C r → i
+C d → t (often)
+C d → k / _ŋ
+C z → r
+C {s,c} → {h,s}
+S 10.3.11.3.4 Proto-Tanna to Southwest Tanna
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C t → r
+C b(ʷ) d → p(ʷ) t
+C ɣ → ∅ / #_
+C ɣ → k
+C r → l
+C {c,*j} → s
+C s → h “irregularly”
+C {p(ʷ),v}Vh → fV
+C u → {e,i} / _Cu
+C ə → a / in U#
+S 10.3.11.3.5 Proto-Tanna to Whitesands
+T <p><i>thetha</i>, from Lynch, John (2001), <i>The Linguistic History of Southern Vanuatu</i>
+C r → {l,i}
+C d → r / _ŋ (occasionally elsewhere as well)
+C b(ʷ) d → p(ʷ) t
+C kʷ → ∅ / u_
+C kʷ → ∅ / _u
+T <p>kʷ / {w,u}
+C ɣ → ∅ / {#,E}_
+C ɣ → ∅ / _E
+C ɣ → ŋ
+C c *j → s {z,s}
+C s → h “often”
+C z → r
+S 10.3.12 Proto-Oceanic to Vera’a
+T <p><i>thetha</i>, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”
+C p pʷ k q → β w ɣ ∅
+C VV → V
+C ndr *R → d r
+C {c,*j} ɲ → s n
+C t → ʔ “often”
+C β → f / #_ (usually)
+C β → f / else (rarely)
+C bʷ ɡ → kpʷ k
+C mʷ → ŋmʷ
+C i(C)V[+ high] → i(C)
+C i(C)V[- high] → i(C)ɪ
+C e(C)V[- low] → e(C)
+C e(C)V[+ low] → ɛCɛ
+C a(C)i a(C)u → {a,ɛ}(C) {ɔ,a,ɛ}(C)
+C a(C){o,e} → a(C)
+C oCa → ɔCɔ
+C uCV[+ high] → iC “sometimes”
+C uCV[- high] → uCʊ
+C oa {ae,ea} → uɔ iɛ
+C o e → ʊ ɪ
+C V → ∅ / #_C”V
+C V → ∅ / CVC_C”V
+C CV₁C”V₂ → CV₂C”V₂
+C b d → m n / _{C,#}
+S 10.4 Micronesian
+S 10.4.1 Proto-Micronesian to Marshallese
+T <p><i>Ketsuban</i>, from Hale, Mark, <i>Historical Linguistics: Theory and Method</i>
+T <p><i>NB: “. . .the precise contrast between *s and *S, and *t and *T is unknown, as is the precise phonetic nature of *c and *Z.” Blust (</i>v.s.<i>) rejected *T and *D; according to his reconstruction. . .*s and *S were /ç s/, respectively. The substitution of /ts/ for *T is inferred from the Wikipedia article but may be incorrect.</i>
+C K → Kʷ / _{C[+round],V[+round]}
+C V[+high] → ɘ / _C[-high]
+C V → ∅ / _#
+C V[+mid] → ɘ / _C[+high] when stressed
+C V → ∅ / ”VC_
+C V → ∅ / “in CV reduplications”
+C a → ɜ / _wo
+C f → ∅ / #_{C[-low],V[-low]}
+C f → ɰ / #_aCo
+C f → j / else
+C ∅ → ɰ / #_aC[-low]
+C ∅ → j / #_{aC[+low],V[-back],C[-back]}
+C ∅ → w / #_{C[+round],V[+round]}
+C {i,u} {e,o} → ɨ ɜ
+C p {t,ts} c → pʲ tʲ rʲ
+C {ç,s} x → tᵚ ∅
+C m ɲ → mʲ nʲ
+T <p>“The author does not elaborate on the complex development of vowels without an onset consonant, other than to say that a glide is inserted (*Saa &gt; tᵚaɰ), nor does he go into more detail than to say that l and n generally develop into lʲ and nʲ before Proto-Micronesian front vowels, and l, r, and n turn into lᶬ, rᶬ, and nᶬ before a and lʷ, rʷ, and nʷ before Proto-Micronesian round vowels, but the author does not elaborate.”
+S 10.5 Proto-Austronesian to Proto-Ongan
+T <p><i>Pogostick Man</i>, from Blevins, Juliette (2007), “A Long Lost Sister of Proto-Austronesian? Proto-Ongan, Mother of Jarawa and Onge of the Andaman Islands”. <i>Oceanic Linguistics</i> 46(I):154 – 198
+T <p><i>NB: Blevins floats the idea that Proto-Ongan was a sister of rather than a daughter of Proto-Austronesian, but for reasons of simplicity in editing this document it is placed here.</i>
+C b → ∅ / #_{u,i}
+C q → ∅ / #_V
+C q → k
+C {qʷ,ku,qu} → kʷ (note that PAn might have had *qʷ *kʷ → q {k,w} instead; may be a change from POn-PAn, if it existed)
+C {c,*C,s,*S} → c (again, possibly a change from POn-PAn, if it existed)
+C S → ∅ / _#
+C u a ə → {u,o} {a,e} e
+C ɟ ɡ *N *R → {ɟ,j} {ɟ,ɡ} {l,j} {l,r}
+C z → c (again, possibly evidence of a change from POn-PAn, if it existed)
+C h → {h,j,∅} (Blevins has marked what apparently is *ɟ but I’m assuming it’s an error)
+C e → ə / _N when unstressed ! Ḱ_ (?; included here based on a comment earlier in the paper, but not listed on the correspondence list)
+C {m,ɲ} n → {ɲ,∅} {ŋ,∅} / _# (first change marked “in progress?”)
+C aj → e
+S 10.5.1 Proto-Ongan to Jarawa
+T <p><i>Pogostick Man</i>, from Blevins, Juliette (2007), “A Long Lost Sister of Proto-Austronesian? Proto-Ongan, Mother of Jarawa and Onge of the Andaman Islands”. <i>Oceanic Linguistics</i> 46(I):154 – 198
+C e → ə / _N, when unstressed (?)
+C n → ŋ / _# (?)
+C k(ʷ) → h(ʷ)
+C ∅ → a / h#_ (that’s not a typo; this happens across the word boundary)
+C ɡ → j
+C e → {e,ə,o} / _V
+C e → ∅ / _# (?)
+C p → b / #_ (change seems to be ongoing)
+T <p>/a e/ reduce when unstressed (change seems to be ongoing?)
+S 10.5.2 Proto-Ongan to Onge
+T <p><i>Pogostick Man</i>, from Blevins, Juliette (2007), “A Long Lost Sister of Proto-Austronesian? Proto-Ongan, Mother of Jarawa and Onge of the Andaman Islands”. <i>Oceanic Linguistics</i> 46(I):154 – 198
+C e → ə / _N, when unstressed (?)
+C n → ŋ / _# (?)
+C d → r / V_{V,#}
+C {w,r} → ∅ / {a,e}_#
+C ∅ → e / C_#
+C p → b
+C aw → o
+C e → {e,ə,o} / _V
+C N → n / _{d,l}
+C ɡd ɡl → dː lː
+S 10.6 Proto-Austronesian to Proto-Paiwan
+T <p><i>Pogostick Man</i>, from Chen, Chun-Mei (2006), <i>A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai</i> 313 – 320
+C t₁ d₁ d₃ Z → t d ɖ ɟ
+C l *L → ɭ ʎ
+C b d₂ → {v,b} z
+C S₁ s c → s t ts
+C Vː → V[- long]
+S 10.6.1 Proto-Paiwan to Northern Paiwan
+T <p><i>Pogostick Man</i>, from Chen, Chun-Mei (2006), <i>A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai</i> 313 – 320
+C c ɟ q ɭ → t d ʔ l
+T <p>Something about final stress and preceding /ə/
+S 10.6.2 Proto-Paiwan to Central Paiwan
+T <p><i>Pogostick Man</i>, from Chen, Chun-Mei (2006), <i>A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai</i> 313 – 320
+C w → v / _#
+T <p>Something about final stress and preceding /ə/
+S 10.6.3 Proto-Paiwan to Southern Paiwan
+T <p><i>Pogostick Man</i>, from Chen, Chun-Mei (2006), <i>A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai</i> 313 – 320
+C k r → ʔ ɣ
+T <p>Something about final stress and preceding /ə/
+S 10.7 Proto-Austronesian to Proto-Rukai
+T <p><i>Pogostick Man</i>, from Chen, Chun-Mei (2006), <i>A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai</i> 313 – 320
+C {t₁,c} {d₁,z} d₃ → t d ɖ
+C R l L → {r,ʔ} ɭ l
+C S₁ s d₂ *C → s θ ð ts (not sure what *C stands for here)
+T <p>Something about echo-vowel epenthesis and stress that isn’t really clear from skimming it
+S 10.7.1 Proto-Rukai to Budai Rukai
+T <p><i>Pogostick Man</i>, from Chen, Chun-Mei (2006), <i>A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai</i> 313 – 320
+C {v,ʔ} ð → ∅ j
+T <p>Long vowels acquire a high-low contour, but it looks like this is more prosodic than anything
+S 10.8 Proto-Austronesian to Proto-Tsouic
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2016), “Tsouic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Tsouic_languages&amp;oldid=602917078">https://en.wikipedia.org/w/index.php?title=Tsouic_languages&amp;oldid=602917078</a>&gt;
+C {*C,d} j *R → c z r

@@ -1,0 +1,281 @@
+S 18 Je-Tupı́-Carib
+S 18.1 Cariban
+S 18.1.1 Pre-Bakairi to Eastern Bakairi
+T <p><i>Pogostick Man</i>, from Meira, Sérgio (2005), “Reconstructing Pre-Bakairi Segmental Phonology”. <i>Anthropological Linguistics</i> 47(3):261 – 291
+C VNV → ṼṼ / ! _(C)#
+C ʔ → ∅ / _C[+ fricative - voiced]
+C ɾ → ∅ / V_V, when neither vowel is stressed
+S 18.1.2 Pre-Bakairi to Western Bakairi
+T <p><i>Pogostick Man</i>, from Meira, Sérgio (2005), “Reconstructing Pre-Bakairi Segmental Phonology”. <i>Anthropological Linguistics</i> 47(3):261 – 291
+C V[- stress]NV → ṼṼ
+C z → h / V_a
+C z → ∅ / V_V
+C C[+ fricative - voiced] → ∅ / ʔ_
+C ɨ → ə / P_
+C ɨ → i
+C ʒ → ∅
+C ɾ → ∅ / V_V, where at least one of the vowels is nasalized
+S 18.2 Ofaié-Jê
+S 18.2.1 Proto-Ofaié-Jê to Proto-Jê
+T <p><i>Pogostick Man</i>, from Gudschinsky, Sarah C. (1971), “Ofai?-Xavante, a J? Language”
+C Vm → Ṽ / _#
+C VS → r / C_V
+C c → {c,z}
+C ŋʷ {kʷ,hʷ} → m p
+C ə → ∅ / C_CV (not sure if this happened all the time or not)
+S 18.2.2 Proto-Ofaié-Jê to Ofaié-Xavante
+T <p><i>Pogostick Man</i>, from Gudschinsky, Sarah C. (1971), “OfaiÃ©-Xavante, a JÃª Language”
+C m → w / _#
+C m → {w,p}
+C ɲV → jṼ
+C k(ʷ) → ʔ / _#
+C kʷ → k
+C ŋ → n / V_V
+C ŋ → j̃ / #_ (not sure if this nasalizes the following vowel or not)
+C ŋʷ hʷ → j̃ h
+S 18.3 Tuparí
+T <p>As pertains to this section, the vowels given in the form 〈{V₁/V₂}〉 herein may have apparently been some sort of alternation in vowel grade or quality. Also, the names of these languages were researched on the Wikipedia; they are in many cases different from the names cited within the source papers proper.
+T <p>Moore and Galucio (1994) give the following inventory for Proto-Tuparí:
+<
+R 	 Bilabial 	 Alveolar 	 Palatal 	 Velar 	 Labiovelar 	 Glottal
+R Stop 	 p 	 t 	 	 k 	 kʷ 	 ʔ
+R Nasal 	 m 	 n 	 	 ŋ 	 ŋʷ
+R Fricative 	 β 	 	 	 	 	 h
+R Affricate 	 	 ts (n)dz
+R Liquid 	 	 r~D 	 j~j̃~ɲ
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i ı̃ 	 ɨ ɨ̃ 	 u ũ
+R Mid 	 e ẽ 
+R Low 	 	 a ã
+>
+T <p>*u *ũ may have actually been *o *õ, respectively. Additionally, the following ablaut pairs have been reconstructed:<br>
+T <br>*a~*e
+T <br>*e~*a
+T <br>*ı̃~*ẽ
+T <p>(From Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. <i>Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993</i>, 119 – 137)
+S 18.3.1 Proto-Tuparí to Makuráp
+T <p><i>Pogostick Man</i>, from Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. <i>Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993</i>, 119 – 137.
+C t → r / _”V
+C t → l / _V
+C t → ∅ / else
+C k → ∅ / _#
+C kʷ → ∅
+C b → β / V_V
+C ɡʷ → β / _V[-nas]
+C ts (n)dz → t nd
+C β → ∅ / _i
+C h → ∅ / V_C
+C ʔ → ∅
+C r → l / V[+nas]_V[+nas]
+C ð nŋʷ → c β / #_V[-nas]
+C ð → {∅,c} / else
+C j ŋʷ m n → ɲ m {m,p} {∅,t} / _V[+nas]
+C ⁿd ŋ → t {ɡ,k} / _V[-nas]
+C u → o / _{p,b}i
+C ɨ → ∅ / ! #_{p,β}e
+C {a/e} {e/a} {ı̃,ẽ} → e a ẽ
+S 18.3.2 Proto-Tuparí to Mekens
+T <p><i>Pogostick Man</i>, from Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. <i>Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993</i>, 119 – 137.
+C t → r / _”V
+C ɡ → k
+C k → ɡ / in U[+stress]
+C ɡʷ → k / _o
+C ɡʷ ŋɡ → kʷ k / _V[-nas]
+C ɡʷ → kʷ / #_V[+nas]
+C ts (n)dz → {s,ts} s
+C β → ∅ / i_
+C h → ∅ / V_C
+C ʔ → ∅
+C {ᵐb,ⁿd,ð} → t / _V[+nas]
+C ð → s / _i
+C ð → h / else
+C ŋ ŋʷ → k m / _V[+nas]
+C ŋʷ → kʷ / #_V[-nas]
+C ɨ → i / #_{p,βe}
+C ɨ → ∅ / else
+C {{a/e},{e/a}} {ı̃,ẽ} → a ẽ
+S 18.3.3 Proto-Tuparí to Tuparí
+T <p><i>Pogostick Man</i>, from Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. <i>Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993</i>, 119 – 137.
+C t → r / _V
+C kʷ ɡ → ∅ k 
+C ɡʷ → ∅ / _o
+C ɡʷ ŋɡ → β k / _V[-nas]
+C {(n)dz,ts} → s / _i
+C {(n)dz,ts} → t / else
+C β ð → ∅ {s,h} / _i
+C ð → h
+C ᵐb ŋʷ → p β / #_V[-nas]
+C n → ∅ / ! #_V[-nas]
+C ŋ → k / #_V[+nas]
+C ŋʷ → m / V[+nas]_V[+nas]
+C u → o / _{p,b}i
+C {a/e} → e
+S 18.3.4 Proto-Tuparí to Wayoró
+T <p><i>Pogostick Man</i>, from Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. <i>Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993</i>, 119 – 137.
+C p → β / V_
+C t → r / _”V
+C p t → ∅ l / _V
+C k → ɡ / in U[+stress]
+C b → ∅ / V_V
+C ɡʷ → ɡ / _o
+C bʷ → β / #_V[+nas]
+C ts (n)dz → t nd
+C h → ∅ / V_C
+C ʔ → ∅
+C r ŋʷ → n β / V[+nas]_V[+nas]
+C ð → (n)d
+C ŋɡ → k / ! _V[-nas]
+C u → ɨ / _{p,b}i
+C {a/e} {e/a} {ı̃,ẽ} → a e ı̃
+S 18.4 Tupí-Guaraní
+S 18.4.1 Proto-Tupí-Guaraní to Akwára
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C p → k / _w
+C t → tʃ / _{i,ı̃}
+C k b r → {ŋ,∅} {w,m} {n,r,t} / _#
+C b → w
+C ts → {h,∅}
+C a → {ɨ,o} / _N#
+C o → a / ! o(C…)_(C…)#
+C u → ∅ / k_w
+C a → o / ! Cw_
+C ã → a / Cw_
+C ã → õ
+C {ẽ,ı̃} ɨ̃ {u,ũ,õ} → i ɨ o
+S 18.4.2 Proto-Tupí-Guaraní to Cocama
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C p → k / _w
+C t → tʃ / _{i,ı̃}
+C ʔ ts ŋ → ∅ {ts,tʃ} n
+C ∅ → i / j_#, in monosyllables
+C j → i / _#, in polysyllables
+C b → ∅ / _#
+C b → w / else
+C w → ∅ / k_w
+C w → u / k_
+C a → ∅ / _j#
+C eN → y / _#
+C e → ɨ / {k,j}_
+C o → u(a) / ! o(C…)_(C…)#
+C ã {ẽ,ı̃} ɨ̃ → a i ∅
+C u → ũ (? possibly backwards?)
+C iʔ uʔ → j w / C_V
+C V0ʔV0 → V0ː
+S 18.4.3 Proto-Tupí-Guaraní to Guajajara
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C t → ts / _{i,ı̃}
+C ts → {h,∅}
+C b → ∅ / u_#
+C b → w / else
+C u → ∅ / k_w
+C a → ə / _N#
+C a → ə / if N in U#
+C o → u / ! o(C…)_(C…)#
+C ã ẽ ı̃ ɨ̃ {õ,ũ} → ə e i ɨ o
+S 18.4.4 Proto-Tupí-Guaraní to Guaraní
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C m p → ŋ k / _w
+C t → tʃ / _{i,ı̃}
+C k → ∅
+C ts → {tʃ,∅}
+C {b,r} → ∅ / _#
+C u → ∅ / k_w
+C V{m,n} → V[+nas] / _#
+C Vŋ → V[+nas]
+S 18.4.5 Proto-Tupí-Guaraní to Guarayo
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C m p → ŋ k / _w
+C t → tʃ / _{i,ı̃}
+C {b,k} r → ∅ {r,∅} / _#
+C ʔ ts → {ʔ,∅} {ts,tʃ}
+C {Vm,Vŋ} Vn → V[+nas] {Vr,V[+nas]} / _#
+C aN eN iN ɨN uN → ã ẽ ı̃ ɨ̃ ũ / _# 
+C õ → o
+S 18.4.6 Proto-Tupí-Guaraní to Kamayurá
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C p → h / _{o,u,w}
+C t → tʃ / _{i,ı̃}
+C ts → {h,j,∅}
+C b r → p t / _#
+C b → w / else
+C ã → a / Cw_
+T <p>ẽ ı̃ õ lost nasalization sometimes, kept it in others
+C u → õ (? possibly backwards?)
+S 18.4.7 Proto-Tupí-Guaraní to Parintintín
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C k → {ŋ,∅} / _#
+C ts → {h,∅}
+C Vn → V[+nas] (sometimes)
+C ∅ → ŋ / {#,V}_w
+C b r → {b,∅} {r,t} / _#
+C u → ∅ / k_w
+C eN → ı̃ / _#
+C ẽ ı̃ ũ → {ẽ,e} {ı̃,i} {ũ,õ}
+S 18.4.8 Proto-Tupí-Guaraní to Sirionó
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C p → {h,∅} / _{u,o}
+C p → {k,∅} / _w
+C p → h / else
+C t → {ts,tʃ} / _{i,ı̃}
+C k → ∅ / _#
+C ʔ ts → ∅ {s,ʃ}
+C u → ∅ / k_w
+C V{m,n} → V[+nas] / _#
+C Vŋ → V[+nas]
+C j → {j,i} / _#
+C j → {ɲ,tʃ} / else
+C w → {ɡ,k} / {#,V}_
+C {b,r} → ∅ / _#
+C a → {∅,o,e} / _j#
+C o u → {u,o} {u,o,i}
+C aN eN iN ɨN uN → ã ẽ ı̃ {ɨ̃,ĩ} õ / _#
+C {ɨ̃,õ} ũ → {õ,ẽ} õ
+S 18.4.9 Proto-Tupí-Guaraní to Classical Tupi
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C t → tʃ / _{i,ı̃}
+C ts → {s,ʃ}
+C i → ı̃ / ʔ_# (sporadic)
+S 18.4.9.1 Tupian
+S 18.4.9.1.1 Proto-Monde to Gavião
+T <p><i>Pogostick Man</i>, from Anonby, Stan, and David J. Holbrook (2013), “A report and comparative-historical look at the Cinta Larga, Suruí, Gavião and Zoró languages”. <i>Working Papers of the Linguistics Circle of the University of Victoria</i> 23:14 – 31
+C p → v / _#
+C h → ∅ / V_ (sporadic, likely an areal feature)
+S 18.4.9.1.2 Proto-Monde to Proto-Cinta Larga-Suruí-Zoró
+T <p><i>Pogostick Man</i>, from Anonby, Stan, and David J. Holbrook (2013), “A report and comparative-historical look at the Cinta Larga, Suruí, Gavião and Zoró languages”. <i>Working Papers of the Linguistics Circle of the University of Victoria</i> 23:14 – 31
+C V → Ṽ / _h
+C h → ∅ / V_
+C v → w / #_
+C tʃ → ʃ
+S 18.4.9.1.3 Proto-Cinta Larga-Suruí-Zoró to Cinta Larga
+T <p><i>Pogostick Man</i>, from Anonby, Stan, and David J. Holbrook (2013), “A report and comparative-historical look at the Cinta Larga, Suruí, Gavião and Zoró languages”. <i>Working Papers of the Linguistics Circle of the University of Victoria</i> 23:14 – 31
+C o → u
+C Vh → Vː
+C V → Vː / _#
+S 18.4.9.1.4 Proto-Cinta Larga-Suruí-Zoró to Suruí
+T <p><i>Pogostick Man</i>, from Anonby, Stan, and David J. Holbrook (2013), “A report and comparative-historical look at the Cinta Larga, Suruí, Gavião and Zoró languages”. <i>Working Papers of the Linguistics Circle of the University of Victoria</i> 23:14 – 31
+C h → ∅ / V_
+C ᵑɡ → ɡ / #_ (possibly all prenasalized consonants?)
+C b → m / #_
+S 18.4.9.1.5 Proto-Cinta Larga-Suruí-Zoró to Zoró
+T <p><i>Pogostick Man</i>, from Anonby, Stan, and David J. Holbrook (2013), “A report and comparative-historical look at the Cinta Larga, Suruí, Gavião and Zoró languages”. <i>Working Papers of the Linguistics Circle of the University of Victoria</i> 23:14 – 31
+C h → ∅ / V_
+C ∅ → ʔ / V_#
+C ᵑɡ → ɡ / #_ (possibly all prenasalized consonants?)
+C ʃ → tʃ (sporadic, areal feature from Gavião influence)
+S 18.4.10 Proto-Tupí-Guaraní to Urubu
+T <p><i>Pogostick Man</i>, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In <i>Tupi Studies I</i>, from <i>Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29</i>.
+C p k → k ∅ / _w
+C t → ʃ / _{i,ı̃}
+C k → {k,∅} / _#
+C k → {k,ʃ} / else
+C ts → {s,h}
+C Vn → V[+nas] / _# (sometimes)
+C Vŋ → V[+nas]
+C j b → {j,i} ∅ / _#
+C b → w / else
+C u → ∅ / k_w
+C u → o / ! o(C…)_(C…)#
+C aN iN uN → {aN,ã} ı̃ {uN,ũ} / _#
+C ɨ̃ ẽ õ → ∅ {ẽ,e} {o,õ,u,ũ}

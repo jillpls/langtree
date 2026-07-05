@@ -1,0 +1,88 @@
+S 16 Extended West Papuan
+S 16.1 Tabla-Sentani
+T <p>Proto-Tabla-Sentani is reconstructed by Gregerson and Hartzler (1987) as having had the following phonology:
+<
+R 	 Bilabial 	 Alveolar 	 Palatal 	 Velar 
+R  Nasal 	 m 	 n 	 	 
+R Plosive 	 p b 	 t d 	 	 k 
+R Approximant 	 	 	 j 	 w 
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 i 	 	 u 
+R Mid 	 e 	 ə 	 o 
+R Open 	 	 a 	 
+>
+T <p>(From Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. <i>Oceanic Linguistics</i>, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.)
+S 16.1.1 Proto-Tabla-Sentani to Nafri
+T <p><i>Pogostick Man</i>, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. <i>Oceanic Linguistics</i>, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+C p k → b ɡ / V_V
+C p t → f {s,h} / #_
+C N → ŋ / _#
+C e → i / _(C)i
+C e → æ / {P,K}_
+C e → æ / _P
+C e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+C ə → o / _(C)o
+C ə → e / _{C[+palatal],E}
+C ə → æ / ! _{B,K,H}
+C a → æ / _(C)e
+C a → æ / i(C)_
+C o → e (sporadic, highly unusual)
+S 16.1.2 Proto-Tabla-Sentani to Central Sentani
+T <p><i>Pogostick Man</i>, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. <i>Oceanic Linguistics</i>, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+C p k → b ɡ / V_V
+C p b t → f p {s,h} / #_
+C d → l / medially
+C N → m / _#
+C e → i / _(C)i
+C e → æ / {P,K}_
+C e → æ / _P
+C e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+C ə → o / _(C)o
+C ə → e / _{C[+palatal],E}
+C ə → æ / ! _{B,K,H}
+C a → æ / _(C)e
+C a → æ / i(C)_
+C o → e (sporadic, highly unusual)
+S 16.1.3 Proto-Tabla-Sentani to Eastern Sentani
+T <p><i>Pogostick Man</i>, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. <i>Oceanic Linguistics</i>, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+C p k → b ɡ / V_V
+C p t → f {s,h} / #_
+C d → l / medially
+C N → m / _#
+C e → i / _(C)i
+C e → æ / {P,K}_
+C e → æ / _P
+C e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+C ə → o / _(C)o
+C ə → e / _{C[+palatal],E}
+C ə → æ / ! _{B,K,H}
+C a → æ / _(C)e
+C a → æ / i(C)_
+C o → e (sporadic, highly unusual)
+S 16.1.4 Proto-Tabla-Sentani to Western Sentani
+T <p><i>Pogostick Man</i>, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. <i>Oceanic Linguistics</i>, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+C p k → b ɡ / V_V
+C s → t / #_
+C N → ŋ / _#
+C e → i / _(C)i
+C e → æ / {P,K}_
+C e → æ / _P
+C e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+C ə → o / _(C)o
+C ə → e / _{C[+palatal],E}
+C ə → æ / ! _{B,K,H}
+C a → æ / _(C)e
+C a → æ / i(C)_
+C o → e (sporadic, highly unusual)
+S 16.1.5 Proto-Tabla-Sentani to Tabla
+T <p><i>Pogostick Man</i>, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. <i>Oceanic Linguistics</i>, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+C d → r / medially
+C N → ŋ / _#
+C i → ∅ / V_ (with a few exceptions)
+T <p>Some allophony triggered where p~ɸ, and probably some others
+C e → ə / unstressed (possibly only in disyllables?)
+C oi → oe
+T <p>Some vowel assimilations, mostly dealing with central vowels
+C o → e (sporadic, highly unusual)

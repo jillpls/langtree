@@ -1,0 +1,166 @@
+S 46 Vowel Shifts
+T <p>A miscellaneous collection of vowel shifts.
+S 46.1 7-to-5 Vowel Merger (Bantu)
+T <p><i>Pogostick Man</i>, from Schadeberg, Theo C. (1995), “Spirantization and the 7-to-5 Vowel Merger in Bantu”. In <i>Sound Change</i>, M. Dominicy and D. Demolin (Eds.), Amsterdam: John Benjamins, 1995.
+C S → F / _{i,u} (Do not necessarily have to be fricatives at the same POA; in some cases, the phones go to null or to /l/) 
+C ɪ ʊ → i u
+S 46.2 California Vowel Shift (English)
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “California English”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=California_English&amp;oldid=584388388">https://en.wikipedia.org/w/index.php?title=California_English&amp;oldid=584388388</a>&gt;; and Eckert, Penelope, “Vowel Shifts in Northern California and the Detroit Suburbs”. &lt;<a href="http://www.stanford.edu/~eckert/vowels.html">http://www.stanford.edu/~eckert/vowels.html</a>&gt;
+C æ ɪ → e i / _ŋ; some speakers (esp. in southern regions) may also have <span class="smallcaps">pin-pen</span> and “a single phoneme in contrast to the nasal diphthong [ãɪ̃] of the U.S. Northeast” (though the article doesn’t specify what this is; maybe it’s just plain ã)
+T <p>/ɪ/ otherwise has a highly variable pronunciation
+C æ → {eə̯,ɪə̯} / _N
+C {æ,e} → ɛ / _ɹ
+C æ → a
+C ʊ ʌ ɛ → ʌ ɛ æ
+C ɑ → ɔ (does not occur in Sacramento)
+C u → {iʊ̯,ʉ,ɯ}
+C oʊ̯ → eʊ̯ (“common only within certain social groups”)
+S 46.3 Belgian and Netherlandish Dutch Monophthongization
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Dutch Phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868">https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868</a>&gt;
+C ɛi œy ɔu → ɛː œː ɔː
+S 46.4 Polder Dutch Vowel Shift
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Dutch Phonology”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868">https://en.wikipedia.org/w/index.php?title=Dutch_phonology&amp;oldid=602553868</a>&gt;
+C ɛi œy ʌu → ai ay au
+C eː øː oː → ɛi œy  ɔu
+S 46.5 Old English-to-Scots Vowel Shifts
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Phonological history of Scots”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Phonological_history_of_Scots&amp;oldid=582962563">https://en.wikipedia.org/w/index.php?title=Phonological_history_of_Scots&amp;oldid=582962563</a>&gt;; and Wikipedia contributors (2014), “Scottish Vowel Length Rule”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Scottish_vowel_length_rule&amp;oldid=589349104">https://en.wikipedia.org/w/index.php?title=Scottish_vowel_length_rule&amp;oldid=589349104</a>&gt;
+C ai → ɛi → əi / when stem-final
+C uː → ʌu / when-stem final, in northern varieties
+C øː → wi / {k,ɡ}_ (in Mid Northern dialects)
+C øː → i (in northern dialects)
+C øː → (j){u,ʌ} / _{k,x} (outcome varies depending upon dialect)
+C a → i / _n (in northern varieties)
+C a → e / _n (otherwise)
+C a → {ɛ,e} / _rC
+C ai oi ui ei au ou iu ɛ(o)u → eː oe əi iː {ɑː,ɔː} ʌu ju j(ʌ)u
+C ɛː → ɛi (→ əi?) / in some northern varieties
+C iː eː ɛː aː oː uː {øː,yː} → əi i {i,e} e o u ø
+C æ → ɛ / _C[+alveolar]
+C a ɔ u → {a,ɑ} ɔ ʌ
+T <p>Application of the Scottish vowel-length rule:
+C — V → Vː / _{r,F[+voiced],$,#}
+C — əi → aɪ / _{r,F[+voiced],$,#} (pursuant to the above)
+S 46.6 Great Ngamo Tone Shift
+T <p><i>Pogostick Man</i>, from Schuh, Russel (2005), “The Great Ngamo Tone Shift”
+T <p>In the Gudi dialect, the tone on a given domain (which can be more than one syllable/mora, as long as said syllables/morae are consecutive and share the same tone) shift to the following domain, with a low tone cropping up on the first domain. The original tone of the word-final domain floats or tacks itself onto the next domain, depending upon the surrounding conditions. When utterance-final, these tones remain on that domain. This can cause a falling tone, but not a rising tone, which Ngamo does not permit; where such would occur, tone goes to high.
+S 46.7 Great Vowel Shift (English)
+T <p><i>Jaaaaaa and Ran</i>, citing <a href="http://www.peak.org/~jeremy/dictionary/chapters/history.php">http://www.peak.org/~jeremy/dictionary/chapters/history.php</a>
+C iː uː → əj əw → ɑj ɑw 
+C eː oː → iː uː 
+C ɛː → eː → iː 
+C aː ɔː → ɛː oː → eː ow → ej (əw)
+S 46.8 Greek Vowel Shift
+T <p><i>Chris Zoller</i>, from Trask, R.L. (1996), <i>Historical Linguistics</i>
+C u(ː) → y(ː)
+C oː → uː
+C eː ɛː → iː eː
+C ai ɔi → ɛ yː
+C eː → iː
+C y(ː) ɔː → i(ː) ɔ
+C ɛu au → ɛv av
+S 46.9 Kikuyu Tone Shift
+T <p><i>Pogostick Man</i>, from Schuh, Russel (2007), “The Great Ngamo Tone Shift (GNTS)”
+T <p>Tones move to the following vowel with the initial syllable acquiring a low tone. Original final tones are lost.
+S 46.10 Late Proto-Finnic to Savonian Vowel Shift
+T <p><i>PM_Vanhanen</i>
+T <p>“Long close-mid vowels have become diphthongs:”
+C eː øː oː → ie yø uo
+T <p>“In some dialects, they have shifted further to /uɑ/, /yæ/ and /iæ/ or /iɑ/ depending on front-back vowel harmony: /tieto/ to /tiɑto/ but /tietæ/ to /tiætæ/.”
+T <p>“These shifts have occurred in some eastern dialects.”
+C ɑː æː ɑi æi → uɑ iæ ɑe æe
+C ei oi øi → eː oe øe
+C ɑu ou → ɑː oː
+C æy øy → æː øː
+C eu → eo
+C li ni ri si → lʲi nʲi rʲi sʲi
+S 46.11 Middle Chinese to Cantonese Vowel Shift (“The Inner-Outer Flip”)
+T <p><i>LoneWolf</i>, from Newman, J. (1983). <i>Cahiers de Linguistique Asie Orentale</i> XII.1:65 – 79.
+T <p>Relevant changes occurring before the shift:
+C a → ɔ / _{ŋ,k} 
+C uə yə → ɔ œ / _{n,t} 
+C ə → ∅ / i_{ŋ,k} 
+C ∅ → ə / C[+ labiovelar]_i 
+C ∅ → ə / _u 
+C V → Vː / _#
+T <p>The actual vowel shift:
+C ə → a 
+C a → {aː,ə} “(the environments for these respective changes are somewhat unclear)” 
+C ə → a / _{i,u} 
+C iəu → au 
+C a → aː / _{i,u} 
+C a → ə → ∅ / i_u
+T <p>Other relevant changes occurring at the same time:
+C ə → ∅ / W_ 
+C W → ∅ / C_ 
+T <p>(Apparently, /i u/ either were or became glides in the appropriate positions)
+S 46.12 Northern Cities Vowel Shift (English)
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2013), “Northern Cities Vowel Shift”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Northern_Cities_Vowel_Shift&amp;oldid=581062574">https://en.wikipedia.org/w/index.php?title=Northern_Cities_Vowel_Shift&amp;oldid=581062574</a>&gt;
+T <p>æ raises and diphthongizes, typically becoming one of {ɛə eə ɪə}
+C ɑ ɔ → a ɑ
+C ɛ → ɐ
+C ʌ → ɔ
+C ɪ → ɪ̞
+S 46.13 Old Norse to Faroese Vowel Shift
+T <p><i>johanpeturdam</i>
+T <p><i>NB: “The reflexes of the vowels are given in the order of their reflex when stressed/long, and unstressed/short”</i>
+C {a,æː} → ɛa / a
+C aː → ɔa “(except NE of the Faroes → aː)” / ɔ
+C e → eː / ɛ
+C eː → ɛa “(except Suðuroy → eː)” 	/ a “(except Suðuroy → ɛ)”
+C {i,y} → iː / ɪ
+C {iː,yː} → ʊi / ʊ(i)
+C o → oː / ɔ
+C oː → {ɔu,ɛu,œu} / œ “(except Suðuroy → ɔ)”
+C u → uː / short: ʊ / unstressed: {o,ɔ}
+C uː → ʉu / ʏ
+C {œ,ɔ} → øː/œ “(except Suðuroy → ʏ)”
+S 46.14 Pre-Slavic Vowel Changes
+T <p><i>Macska</i>
+T <p>“PIE *a and *o with their variants have merged in the Balto-Slavic period; below they’re written both as *a.”
+C eː → æ
+C en an → ẽ ã
+C ej → i
+C ew → ju
+C i → ı̆ [ə?] → {e,a} (strong)/∅ (weak) “in modern languages”
+C iː → i
+C a aː → o a
+C aj → {æ₂,i₂} “(reduced)”
+C aw → u
+C u → ŭ [ɤ?] → {e,o,ɤ,a} (strong)/∅ (weak) “in modern languages”
+C uː → ɨ
+S 46.15 Proto-Japanese to Old Japanese Vowel Shift
+T <p><i>Pogostick Man</i>, from Frellesvig, Bjarke and John Witman (2005), “The Japanese-Korean vowel correspondences”
+C e o → je wo / _# 
+C e o → i u / else 
+C {ɨ,ə} → o 
+C {u,ɨ}i {,a,i {ɨi,i{a,ə}} u{ɨ,a,ə} → wi e je wo
+S 46.16 Development of Proto-Lolo-Burmese -i(C)# and -u(C)# to Lahu
+T <p><i>Pogostick Man</i>, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. <i>Diachronica</i> 28:4 (2011), 468 – 498; citing Matisoff 2003:186, 248 – 249, 314
+C -i -i{p,k} -it -i{m,ŋ} -in → -i -ɨʔ -iʔ -ɛ -ɨ
+C -u -up -ut -uk -um -un -uŋ → -u -ɔʔ -əʔ -uʔ -ɔ -ə -ɛ
+S 46.17 Proto-Maidun to Nisenian Vowel Shift
+T <p><i>Pogostick Man</i>, from Ultan, Russell (1964), “Proto-Maidun Phonology”. <i>International Journal of American Linguistics</i>, Vol. 30, No. 4 (Oct., 1964), 355 – 370.
+C u i e a → y e a o
+S 46.18 South African Chain Shift (English)
+T <p><i>Pogostick Man</i>, from Mesthrie, Rajend (2002), <i>Language in South Africa</i>
+T <p><i>NB: The author gives ı̆ as the shifted vowel but calls it “centralized”; based on this description, I’m calling it /ɨ/.</i>
+C æ ɛ ɪ → ɛ e ɨ
+S 46.19 Southern [United States] Shift (English)
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2012), “Southern American English”.
+C ɛ → ɪ / _N 
+T <p>“Lax and tense vowels often neutralize before /l/” 
+C aɪ → aː / _# 
+C aɪ → aː / _C[+ voiced] 
+C aɪ → ɑeː / else (only for some speakers) 
+C aɪ → aː / else (only for some speakers) 
+C æ ɛ ɪ → æj(ə) ɛj(ə) ɪj(ə) 
+C ɛj(ə) ɪj(ə) i eɪ → ej(ə) ij(ə) ɪi ɛi 
+C uʊ oʊ → ʉʊ̈ əʊ̈ (a bit of a guesstimate based upon the prose description in the article and the mean-formant-value chart cited from Labov, Ash &amp; Bobert (2006))
+C ɔ → ɑɒ (for some speakers) 
+C ɑɹ → ɒɹ (“often”) 
+C z → d / _n (not strictly a vowel shift but included here anyway because it’s cool, and also because it doesn’t occur in 〈hasn’t〉 because of the influence of 〈hadn’t〉) 
+T <p>Stress reassignment to the initial syllable (again, not strictly a vowel shift) 
+T <br>Merger of ɔɹ and ɑɹ (“in some regions”) 
+T <br>Loss of distinction between ɪɹ and ɪəɹ, and between ʊəɹ and ɔɹ 
+T <br>Pronunciation of the 〈l〉 in words like 〈walk〉 and 〈talk〉 (again, not really a vowel development)
+C æ/ɑː → æɪ

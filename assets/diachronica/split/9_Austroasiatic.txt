@@ -1,0 +1,134 @@
+S 9 Austroasiatic
+S 9.1 Vietic
+T <p>Thompson reconstructs the following phonetic system for Proto-Viet-Muong:
+<
+R 	 Bilabial 	 Alveolar 	 Palatal 	 Velar 	 Glottal
+R  Nasal 	 m̥ m 	 n̥ n 	 ɲ̊ ɲ 	 ŋ ŋ̊
+R Plosive 	 p b 	 t t* d d* 	 c ɟ 	 k ɡ 	 ʔ
+R Liquid 	 ʍ w 	 l̥ l r̥ r 	 j̊ j
+>
+<
+R 	 Front 	 Center 	 Back
+R  High 	 i iə̯ 	 ɨ ɨə̯ 	 u uə̯ 
+R High-Mid 	 e 	 ə əː 	 o
+R Low-Mid 	 ɛ 	 	 ɔ
+R Low 	 	 a aː
+>
+T <p>Further, Thompson reconstructs Proto-Vietic as having had four tones, *A, *B, *C, and *D. In the development of Vietnamese, *B and *D merged.
+T <p>Thompson lists a few occasional alterations between Muong Khen and Vietnamese, but I’m not sure exactly which two languages were being compared, so I’m shunting the alterations here.
+<
+R -o 	 : 	 *-əw
+R -u 	 : 	 *-əw
+R -i 	 : 	 *-əj
+R -e 	 : 	 *-əj
+R a 	 : 	 ɨa
+>
+T <p>The -e : *-əj correspondence was listed as being rarer than the others.
+T <p>(From Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. <i>Oceanic Linguistics Special Publications</i> 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974">http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974</a>&gt;; Wikipedia contributors (2012), “Vietnamese Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797">http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797</a>&gt;; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. <i>Oceanic Linguistics Special Publications</i> 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”)
+S 9.1.1 Proto-Vietic to Muong Khen
+T <p><i>Pogostick Man</i>, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. <i>Oceanic Linguistics Special Publications</i> 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974">http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974</a>&gt;; Wikipedia contributors (2012), “Vietnamese Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797">http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797</a>&gt;; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. <i>Oceanic Linguistics Special Publications</i> 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+T <p><b>Tonogenesis</b>
+<
+R Reg 	 A 	 B 	 C 	 d
+R  1 	 mid level 	 low rising<sup>1</sup> 	 high rising 	 high rising
+R 2 	 low falling 	 high-mid<sup>2</sup> 	 high-mid<sup>2</sup> 	 high-mid<sup>2</sup>
+R 
+>
+T <p>1. “Constricted” (laryngealized?)
+T <br>2. Terminates in a glottal stop if no final stop
+T <p>Presyllables don’t seem to have affected Muong much.
+T <p><b>Initials:</b>
+C s → h
+C cʰ → s
+C tʰ → h (Only seems to have occurred with first-register tones)
+C {kʰ,ɡʱ} → x (Presyllables don’t seem to have affected this much)
+C m n → b d (Only seems to have occurred with first-register tones)
+C {pj,bj} {tj,dj} {cj,ɟj} → b d j
+C ɓ ɗ → b d (Only seems to have occurred with first-register tones)
+C {n̥j,nj,ɲ̊j,ɲj} → ɲ j
+C N[-voiced] W[-voiced] → N[+voiced] W[+voiced]
+C (h)ə{p,b} → t / _l
+C m → ∅ / _l
+C tɹ → tʰ
+T <p><b>Miscellanea:</b>
+C w → ∅ / tʰV_k (conjectured)
+S 9.1.2 Proto-Vietic to Middle Vietnamese
+T <p><i>Pogostick Man</i>, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. <i>Oceanic Linguistics Special Publications</i> 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974">http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974</a>&gt;; Wikipedia contributors (2012), “Vietnamese Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797">http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797</a>&gt;; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. <i>Oceanic Linguistics Special Publications</i> 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+T <p><b>Initials:</b>
+C bʱ {tʰ,dʱ} {t*ʰ,d*ʱ} {kʰ,ɡʱ} → pʰ t tʰ kʰ (after *kʰ *ɡʱ, only first-register tones may occur)
+C (h)ə{p,b} (h)ə{t,d} (h)ə{c,ɟ} (h)ə{k,ɡ} → β dʲ ɟ ɡ
+C {pj,bj} {tj,dj} {cj,ɟj} → {β,w} dʲ ɟ
+C ɓ ɗ → m n (For some reason it seems that only first-register tones can occur in this environment)
+C {n̥j,nj,ɲ̊j,ɲj} → ɲ (Thompson appears to me to have hedged a bit on the last one; based on other evidence in the paper I’m sticking this one as a palatal nasal)
+C tʃ → Ω (This is my own notation. I don’t have a clue what the intermediate form was; became something else in different dialects)
+C N[-voiced] W[-voiced] → N[+voiced] W[+voiced]
+C ((h)ə)p d → b t / _l
+C t → ∅ / _ɹ (only first-register tones can occur in this environment)
+C t*ʰ d ɡ → tʰ t k / _w
+C s → t(ʰ?)
+C {əkʰ,əɡɦj} → ɟ (I think Thompson implied this was just a bit of a kludge)
+T <p><b>Finals:</b>
+C l → ∅ / {i,e}_
+C l → j / else
+C c ɲ → t n / ! E_ (apparently the precursor to Vietnamese short *a was treated as a short vowel here)
+T <p>Thompson seems to list some changes as affecting Modern Vietnamese but I was unsure of where to put them so they’ll go here:
+C <b>a ɔ</b> → ɨə uə
+T <p>In the original those first vowels were underlined.
+S 9.1.2.1 Middle Vietnamese to Hanoi Vietnamese
+T <p><i>Pogostick Man</i>, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. <i>Oceanic Linguistics Special Publications</i> 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974">http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974</a>&gt;; Wikipedia contributors (2012), “Vietnamese Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797">http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797</a>&gt;; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. <i>Oceanic Linguistics Special Publications</i> 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+T <p><b>Tonogenesis</b>
+<
+R Reg 	 A 	 B/D 	 C
+R  1 	 mid trailing 	 high rising 	 dipping
+R 2 	 low trailing 	 low dropping<sup>1</sup> 	 high rising<sup>2</sup>
+R 
+>
+T <p>1. Tense when _S#; laryngealized elsewhere
+T <br>2. Laryngealized
+T <p><b>Initials:</b>
+C pʰ → f
+C kʰ → x (only seems to have occurred with first-register tones)
+C {β,w} {dʲ,ɟ} → v z
+C ɹ → z (only seems to have occurred with first-register tones)
+C bl → z
+C ml → mɲ → ɲ (Thompson seems to indicate that this may have become [l] as well; only seems to have occurred with second-register tones)
+C Ω cʰ → s tɕ
+T <p><b>Vowels:</b>
+C ɨ → i / _(ə)w
+C ɛ → a / _C[+palatal]
+T <p><b>Miscellanea:</b>
+C w → ∅ / tV_wk (conjectured)
+S 9.1.2.2 Middle Vietnamese to Saigon Vietnamese
+T <p><i>Pogostick Man</i>, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. <i>Oceanic Linguistics Special Publications</i> 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974">http://en.wikipedia.org/w/index.php?title=Hanoi&amp;oldid=509052974</a>&gt;; Wikipedia contributors (2012), “Vietnamese Language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797">http://en.wikipedia.org/w/index.php?title=Special:Cite&amp;page=Vietnamese_language&amp;id=509331797</a>&gt;; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. <i>Oceanic Linguistics Special Publications</i> 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+T <p><b>Tonogenesis</b>
+<
+R Reg 	 A 	 B/D 	 C
+R  1 	 mid trailing 	 high rising 	 mid rising
+R 2 	 low trailing 	 low<sup>1</sup> 	 high rising<sup>2</sup>
+R 
+>
+T <p>1. Level when _S#; dipping otherwise
+T <br>2. Laryngealized
+T <p><b>Initials:</b>
+C pʰ → f
+C kʰ → x (only seems to have occurred with first-register tones)
+C {β,w} → bj~vj~v
+C {bl,tl} → ʈ (?)
+C dʲ ɟ → z j
+C m → ∅ / _l
+C Ω cʰ → ʂ ʈʂ
+C ɹ → ʐ (sometimes?)
+T <p><b>Finals:</b>
+C c ɲ t n → t n k ŋ / a_ (short /a/ only)
+C c ɲ → t n / {i,e}_
+C {c,ɲ} → ∅ / else
+T <p><b>Vowels:</b>
+C ə → ∅ / {i,ɨ}_{p,m.w}
+C ə → ∅ / ɨ_j
+C ə → ∅ / u_{m,j}
+T <p>The contrast between short /a/ and short /ə/ is neutralized when _w{k,ŋ}
+C a → aː / _{w,j}
+C ə(ː) ɛ → ɨ ɛə / _K
+C ɛ → a / _C[+palatal]
+T <p><b>Miscellanea:</b>
+C w → ∅ / tV_wk (conjectured)

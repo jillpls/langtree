@@ -1,0 +1,121 @@
+S 32 Oto-Manguean
+T <p>Rensch (1977) reconstructs Proto-Oto-Manguean as having had the following phonemic inventory:
+<
+R 	 Alveolar 	 Palatal 	 Velar 	 Laryngeal
+R  Nasal 	 n
+R Plosive 	 t 	 	 k kʷ 	 ʔ
+R Fricative 	 s 	 	 	 h
+R Liquid 	 	 Y 	 w
+>
+<
+R 	 Front 	 Back
+R  High 	 i 	 u
+R Low 	 e 	 a
+>
+T <p>Vowels could have had one of four tones, the first of which is denoted as a high tone.
+T <p>(From Rensch, Calvin R. (1977), “Classification of the Otomanguean Languages and the Position of Tlapanec”. <i>Summer Institute of Linguistics Publications in Linguistics</i> 55:53 – 108) 
+S 32.1 Chatino
+T <p>Unless otherwise noted specifically, for Chatino correspondences, assume vowels may be either long or short.
+S 32.1.1 Proto-Chatino to Papabuco Chatino
+T <p><i>Pogostick Man</i>, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+C t → ɾ / _{u,ẽ} when unstressed
+C t → ɾ / _”a
+C t → tʃ / _”{e,iʔ}
+C t → ʃ / i_i
+C t → s / ! “in cluster with š” (presumably [ʃ])
+C tʲ → s / _u
+C tʲ → tʃ / else
+C k → ɡ / a_a
+C kʷ → ɾ / #_ek
+C kʷ → b / else
+C ʔ → ∅ (?)
+C {c,tʃ} → ʃ
+C s → tʃ (in certain cases? Not a lot of data available on this one)
+C l → {lʲ,n} “under obscure conditions”
+C n → nʲ
+C nʲ → l / #_i
+C h → d / _a (…lolwut)
+C h → t / else (…again, lolwut)
+C j → nʲ “under obscure conditions (PC morphophonemics?)”
+C i → e / tʃ_
+C ı̃ → i
+C e → a / _{l,ʔn} when unstressed
+C e → i / {kʲ,nt}_ when stressed
+C e → i / in a few data sets “where obscure morphological developments (in the ultimate or penultimate syllable) have resulted in regressive assimilation of vowel quality”
+C ẽ → a / tʲ_
+C ẽ → i / h_
+C ẽ → i / in U[+long -stress]
+C ẽ → e / else
+C a → {i,e} “under special conditions”
+S 32.1.2 Proto-Chatino to Tataltepec Chatino
+T <p><i>Pogostick Man</i>, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+C t → tʲ / _õ (…again…lolwut)
+C t → tʃ / #_iç
+C tʲ → tʃ / _i[-long -stress]
+C tʲ → t / _a
+C kʲ → tʲ
+C c → tʃ / i_
+C tʃ → c
+C s → ʃ / E_ (? Not a lot of data available on this one)
+C ʃ → s
+C l n → lʲ nʲ / e_ in U[-long -stress]
+C ç → ʔ (? Not sure if I’m reading the phone(me)s right on this one)
+C e → a / _ʔ in U[-stress]
+C et el en → itʲ elʲ enʲ
+C e → i / _j
+C ɛ → ı̃ / S_#
+C ɛ → i / n_#
+C ɛ → e / _ʔ#, in monosyllables
+S 32.1.3 Proto-Chatino to Yaitepec Chatino
+T <p><i>Pogostick Man</i>, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+C tʲ → tj
+T <p>Some consonant disharmony involving reflexes of *k, *kʷ
+C k → tʃ / _Ek(ʷ)
+C kʲ → k / _{a,ã}
+C kʲ → kj / else
+C kʷ → w / _eːj
+C kʷ → w / _ek
+C kʷ → ʍ / ku_ (medial)
+C kʷ → kw / else
+C ts → tʃ / #_{a,õ}ʔ
+C ts → tʃ / V[+high]_
+C ts → ʃ / #_ẽ
+C c → ts
+C tʃ → ts / a_
+C s → ʃ / V_V
+C s → ʃ / if /l/ is present in the same syllable
+C s → tʃ / #_a
+C ʃ → s / _{ik,e,ı̃,ẽ}
+C ʃ → ts / _i, in monosyllables
+C lʲ → l / #_ in U[-long -stress]
+C lʲ → lj / else
+C nʲ → j / _ã (with some exceptions?)
+C nʲ → nj / else
+C h → ʔ / _ã
+C ç → hj
+C hʷ → ʍ
+C ẽ → ı̃ / {t,h}_#
+C ẽ → ı̃ / _ʔ#
+C ẽ → ı̃ / ʔ_# “in one case”
+S 32.1.4 Proto-Chatino to Zenzontepec Chatino
+T <p><i>Pogostick Man</i>, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+T <p><i>NB: This set is likely very incomplete.</i>
+C kʲ → tʃ
+C e → i / l_ when unstressed
+C e → i / kʲ_ when stressed
+S 32.2 Proto-Oto-Manguean to Tlapanec
+T <p><i>Pogostick Man</i>, from Rensch, Calvin R. (1977), “Classification of the Otomanguean Languages and the Position of Tlapanec”. <i>Summer Institute of Linguistics Publications in Linguistics</i> 55:53 – 108
+T <p><i>NB: Y here refers to some sort of palatalizing element; H, to some laryngeal.</i>
+C kʷ → p
+C n → {n,ɲ} (the latter “under obscure conditions”)
+C j → l(V)
+C Yt Ynt Ys → tʃ dʒ ʃ
+C {ns,nt} nkʷ nj nw → (n)d (m)b r m
+C nk → {ɡ,ŋ} (the latter “under obscure conditions”)
+C {in,en} an → a u
+C {iHn,eHn,aHn} uHn → ã ũ
+T <p>“No clearly distinct reflex of **un has been identified”; the author speculates that this most likely turned into /u/, but does not rule out /o/ as a reflex
+C e → i
+C ʔ → ∅ / #_
+C h → ʃ / _C[-voice] (? “both h and š occur before nasals, so it is possible that š has a separate source in Proto Otomanguean”)
+C h → CVʔV / _# (or possibly in just any final syllable?)

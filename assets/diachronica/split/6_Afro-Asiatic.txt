@@ -1,0 +1,554 @@
+S 6 Afro-Asiatic
+T <p>For these Afro-Asiatic changes, s₁, s₂, s₃, h₁, and h₂ are consonants, believed to have most likely been fricatives, of indeterminate reconstruction. Dashes denote stem boundaries.
+T <p>The phonemic inventory of Proto-Afro-Asiatic has been reconstructed as follows:
+<
+R 	 Labial 	 Alveolar 	 Palatal 	 Velar 	 Pharyngeal 	 Glottal 
+R  Nasal 	 m 	 n 	 	 	 	 
+R Plosive 	 p pʼ b 	 t tʼ tˡʼ d dˡ 	 c cʼ ɟ 	 k kʷ kʼ  kʷʼ ɡ ɡʷ 	 	 ʔ 
+R Fricative 	 f 	 s sʼ z 	 	 x xʷ ɣ ɣʷ 	 ħ ʕ 	 h 
+R Lat. Fric. 	 	 ɬ 	 	 	 	 
+R Affricate 	 	 t͜s d͜z 	 	 	 	 
+R Trill 	 	 r 	 	 	 	 
+R Approximant 	 	 l 	 j 	 w 	 	 
+R  
+>
+<
+R 	 Front 	 Central 	 Back 
+R  Close 	 i 	 	 u 
+R Open 	 	 a 	 
+>
+T <p>(From Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In <i>Selected Proceedings of the 39th Annual Conference on African Linguistics</i>, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. <a href="http://www.lingref.com">http://www.lingref.com</a>, document #2182, citing Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>; and from <a href="http://starling.rinet.ru/cgi-bin/response.cgi?root=config&amp;morpho=0&amp;basename=\data\semham\afaset&amp;first=1">http://starling.rinet.ru/cgi-bin/response.cgi?root=config&amp;morpho=0&amp;basename=\data\semham\afaset&amp;first=1</a>)
+S 6.1 Proto-Afro-Asiatic to Proto-Omotic
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C dz ʃ tʃ → ʒ s₁ s₂
+C dʒ → tʃ → ʃ
+C t → ∅ / _s#
+C ɬ → l
+C f → p
+C a(ː) → e(ː) / _{ʕ,q}$
+C q ʕ → ʔ h
+C a → o / #Cw_{(d)l,s₃}
+C w → ∅ / #C_V, except _i(ː)
+C ʃ → s₂ / {i,j}_
+C VNC → VːC[+voiced]
+S 6.1.1 Proto-Omotic to North Omotic
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C u o → i e
+C e → i / #N_C
+C e → i / #l_{P,C[+voiced]}
+C e → i / #b_
+C e → i / p_r
+C e → i / #{s,ʃ,tsʼ}_{k(w),ʔ}
+C e o → i u / #C_P
+C e o → i u / #(ʔ)_C
+C e o → i u / #{k(ʼ),x}_{t(ʼ),tsʼ}
+C e o → i u / #(ʔ)_C$
+C e o → i u / #P_{tsʼ,tʃʼ}
+C a → o / #{z,dʒ}_P
+C e(ː) → i(ː) / #C[+sibilant]_{d,n,r}
+C Cw → C
+C Vː → V / #K[-voice]_C
+C u → uː / #S[+voice]_P[-voice]
+C Vː → V / #C_C$ + $(V)C$ suffix
+C N → ∅ / V_{C[+sibilant],p}
+S 6.1.1.1 North Omotic to Bench
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C x₁ → k
+C x₂ → k / #_
+C x₂ s₃ → ∅ ʃ / V_V
+C tʃ → ts
+C sₓ → ʃ
+C {ʔ,hₓ} → ∅
+C l → d / #_VC
+C l → n / #_VN
+C dʼ → tʼ
+S 6.1.1.2 North Omotic to Dizin
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C pʼ → b
+C z → d / Vj_
+C tsʼ → ʒ / V_
+C x₁ → k
+C x₂ → k / _#
+C x₂ → ∅ / V_V
+C ʒ → {tʃ,ts}
+C ts → tʃ / _i
+C sₓ → tʃ
+C s₁ → ʃ
+C ʔ → ∅
+C {h₁,h₂} → h
+C dʼ → tʼ
+S 6.1.1.3 North Omotic to Kafa
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → w / _$#
+C p → f / V_
+C z zː → j dʒː
+C s → ʃ / !V_
+C tsʼ → tʃʼ
+C x₁ → k
+C x₂ → k / #_
+C x₂ → ∅ / V_V
+C {s₃,ʒ} → ʃ / #_
+C {ts,ʒ} → tʃ / V_
+C s₃ → ʃ / V_V
+C s₃ → s / V_$#
+C tsʼ → tʃʼ 
+C ɲ → n
+C h₂ → w / #_
+C l → d / #_VC
+C l → n / #_Vb
+C dʼ → tʼ
+S 6.1.1.4 North Omotic to Maale
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → w / V_V
+C p → f / V_
+C z → d / V_
+C z → ts / Vj_
+C x₁ → k
+C x₂ → h / #_
+C x₂ → ɡ / V_V
+C ts tsː → s ts / V_
+C sₓ → ʃ 
+C tsʼ → tʃʼ / #_
+C tsʼ → s / V_
+C ɲ → n
+C h₂ → w / #_
+S 6.1.1.5 North Omotic to Shekkacho
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → w / V_V
+C pʼ → p / V_
+C pʼ → b
+C z → j / {#,V}_
+C z → dʒː / Vj_
+C zː → dʒː
+C s → ʃ / ! V_
+C tsʼ → tʃʼ
+C x₁ → k
+C x₂ → ∅ / V_V
+C ʒ → ʃ / #_
+C {s₃,ts,ʒ} → s / _$#
+C ts → ʃ / V_
+C s₃ → ʃ / #_
+C s₃ → s / V_$#
+C s₂ → ʃ
+C s₂ → {s,tʃː} / V_
+C h₁ → {h,∅} / #_
+C h₂ → w / #_
+C l → d / #_VC
+C l → n / #_Vb
+C dʼ → tʼ
+S 6.1.1.6 North Omotic to Wolaytta
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → w / V_V
+C p → f
+C x₁ → k
+C x₂ → ∅ / V_V
+C x₂ s₃ → k ʃ / V_$#
+C s → s₃ / V_(V)
+C s₁ → ʃ 
+C s₂ → s / V_
+C ɲ → n
+C l → n / #_VN
+C dʼ → tʼ / #_
+S 6.1.1.7 North Omotic to Yemsa
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → w / V_V
+C p → f
+C pʼ → b
+C z → d / V_
+C x₁ → k
+C x₂ → k / #_
+C x₂ → ∅ / V_V
+C kʼ → k / #
+C tʃ ʒ → ʔj s
+C ts → s / #_
+C sₓ → ʃ 
+C tʃʼ → tʃ
+C ɲ → n
+C h₁ → {h,∅} / #_
+C h₂ → w / #_
+C l → n / #_VC
+C dʼ → t
+C r → {r,lː} / V_
+S 6.1.1.8 North Omotic to Zayse-Zergulla
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → w / V_V
+C pʼ → ʔp
+C z → ts / Vj_
+C tsʼ → sʼ
+C x₁ → k
+C x₂ → h / #_
+C x₂ → ∅ / V_V
+C x₂ → ɡ / n_
+C x₃ → ɡ / V_#
+C tsː → ts / V_
+C {s₁,s₃} → ʃ 
+C s₂ → tʃ / V_
+C tsʼ → {tʃʼ,s}
+C ɲ → n
+C l → n / #_VN
+S 6.1.2 South Omotic
+S 6.1.2.1 South Omotic to Aari
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C pʼ → {b,p}ʼ
+C z → {d,z} / V_
+C {x₁,x₂} → ɡ
+C kʼ → q
+C tʃ → ts
+C s₁ s₂ s₃ → ʃ z tʃ
+C h₁ → ∅
+S 6.1.2.2 South Omotic to Dime
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C p → f
+C z → {d,z} / V_
+C kʼ → ɡʼ / #_
+C tʃ → ts
+C ts → ʃ / _i
+C s₁ → ʃ
+C s₂ s₃ → tʃː tʃ / V_
+S 6.2 Proto-Afro-Asiatic to Proto-Erythrean
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C tʃ dʒ → ts dz
+S 6.2.1 Proto-Erythrean to Proto-Cushitic
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C b → m / #_Vn
+C ɡ → k / #{d,w}V_
+C ɣ → ɡ / #_Vx$
+S 6.2.1.1 Agaw
+S 6.2.1.1.1 Proto-Agaw to Awngi
+T <p><i>Pogostick Man</i>, from Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In <i>Selected Proceedings of the 39th Annual Conference on African Linguistics</i>, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. &lt;<a href="http://www.lingref.com">http://www.lingref.com</a>&gt;, document #2182, citing Appleyard, David L. (2006), <i>A comparative dictionary of the Agaw languages</i>. (Cushitic Language studies, 24.) Cologne: Rüdiger Köppe Verlag.
+T <p><i>NB: Does not include vowel developments.</i>
+C {x,ɢ}(ʷ) → ∅ / at word boundaries
+C z dz ɡ → ɡ {z,dz} ɡ(ʷ)
+C {x,ɢ}(ʷ) → ɣ(ʷ)
+C kʼ kʷʼ → {ɣ,q} ɣʷ
+C ʔ → ∅
+S 6.2.1.1.2 Proto-Agaw to Blin
+T <p><i>Pogostick Man</i>, from Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In <i>Selected Proceedings of the 39th Annual Conference on African Linguistics</i>, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. &lt;<a href="http://www.lingref.com">http://www.lingref.com</a>&gt;, document #2182, citing Appleyard, David L. (2006), <i>A comparative dictionary of the Agaw languages</i>. (Cushitic Language studies, 24.) Cologne: Rüdiger Köppe Verlag.
+T <p><i>NB: Does not include vowel developments.</i>
+C {x,ɢ}(ʷ) → ∅ / at word boundaries
+C ɢ(ʷ) → x(ʷ) / else
+C {ts,tʃ} z dz → ʃ d dʒ
+C t → r / medially
+S 6.2.1.1.3 Proto-Agaw to Kemantney
+T <p><i>Pogostick Man</i>, from Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In <i>Selected Proceedings of the 39th Annual Conference on African Linguistics</i>, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. &lt;<a href="http://www.lingref.com">http://www.lingref.com</a>&gt;, document #2182, citing Appleyard, David L. (2006), <i>A comparative dictionary of the Agaw languages</i>. (Cushitic Language studies, 24.) Cologne: Rüdiger Köppe Verlag.
+T <p><i>NB: Does not include vowel developments.</i>
+C {x,ɢ}(ʷ) → ∅ / at word boundaries
+C x → ∅
+C xʷ ɢʷ → w ɣʷ
+C {ts,tʃ} dz → ʃ dʒ
+C t → j / medially
+C kʼ → χʷ / #_
+C kʷʼ → χʷ
+C ʔ → ∅
+S 6.2.1.1.4 Proto-Agaw to Xamtanga
+T <p><i>Pogostick Man</i>, from Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In <i>Selected Proceedings of the 39th Annual Conference on African Linguistics</i>, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. &lt;<a href="http://www.lingref.com">http://www.lingref.com</a>&gt;, document #2182, citing Appleyard, David L. (2006), <i>A comparative dictionary of the Agaw languages</i>. (Cushitic Language studies, 24.) Cologne: Rüdiger Köppe Verlag.
+T <p><i>NB: Does not include vowel developments.</i>
+C {x,ɢ} → ∅
+C {xʷ,ɢʷ} → ∅ / at word boundaries
+C {xʷ,ɢʷ} → w / else
+C ts tʃ dz → sʼ tʃʼ z
+C k → {k(ʼ),q}
+C kʼ → {χʷ,qʷ} / #_
+C kʼ → q / else
+C ʔ → ∅
+S 6.2.2 Proto-Erythrean to Proto-North Erythrean
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C V{j,w} → Vː / C_C
+C eː oː → i u
+C {e,o} {i,u} → a ə
+C $VC$ → $CV$ <i>“(This last rule turned all VC roots into CV)”</i>
+C in → ŋ / #_C
+S 6.2.2.1 Proto-North Erythrean to Proto-Chadic
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C aː → a
+C ħ ʕ → h ʔ
+C ts dz {t,ts}ʼ tʃʼ → s z sʼ ʃʼ
+C ŋ → ∅ / V_{ts,q}
+S 6.2.2.1.1 Proto-North Erythrean to Proto-Boreafrasian
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C sʼ → s
+C h → ħ / #_Vs
+C z → d / <i>“when another sibilant is in the word nearby”</i> and (word-finally?) when <i>“noun-stem final”</i>
+C {ɲ,ŋw} → n
+C V → ∅ / _# <i>“in nominals”</i>
+C ŋ → ∅ / #_CV
+S 6.2.2.1.2 Proto-Boreafrasian to Egypto-Berber
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C ə → i
+C h → ħ / _Vz
+C l → ∅ / #{d,tʼ}_VC
+C ɬ → s / #_VC
+C {ʃ,ts,z} dz tʃ {tʼ,tʃʼ} dʒ → s z ts tsʼ dʒ
+C f → p / #_V{Z,C[-voice],r}	
+C pʼ → p
+C p → b / #dlV_
+C xw → ɣw → ħ
+C k → ɡ / _{w,j}
+C CVʕ → ħʔ / ! C = ɡw
+C ɡwVq → ʕ
+C k(w) → tʃ / #_Vt
+C ɡ(w) → dʒ / #_Vd
+C xV → k / _h
+C Kʷ → K
+C q → ∅ / _i
+C q → i / #_V{Z,C[+dental]}
+C ʕ → i / #_VR
+C qu → w / _{f,s} (sporadic)
+C ʔ → ʕ / _V{n,r,ɡ}
+C {h,ħ,q} → ʕ / C[+voice]_V
+C q → ʔ / _C[+dental]
+C {h,ħ} → ʔ / KV_
+C q → ʔ / h_
+C qh → ʕħ
+C ɣ → ʕ / ħ_
+C tlʼ → dl / #_Vħr
+C O[+lateral] → O[+palatal]
+C r → l / #_V(V)O[+labial]
+C r → ʔ / C_{t,w,j}# ! C = {ɡ,m,n,r,w,ʃ,x}
+C l → j / #_iC ?  
+C l → r / #nV_C
+C l → n
+S 6.2.2.1.3 Ancient Egyptian to Coptic
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C n → l / #_Vb
+C n → l / #_(V){s,ʃ,h}V{m,b}#
+C n → l / #_V{m,b}{s,ʃ,h}
+C n → l / #_Vk
+C n → l / mV_C
+C n → l / CV_m
+C r → l / #(C)_c(C)# ?  
+C r → l / #o_#
+S 6.2.2.1.4 Proto-Boreafrasian to Proto-Semitic
+T <p><i>Mecislau</i>, from Ehret, Christopher (1995), <i>Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)</i>
+C q → ʕ
+C {i,u} → ə
+C tlʼ → ɬ / _C[+sibilant]
+C ɣ → ɡ / #_VCH
+C ɣ(w) → ɡ / #_Vx
+C kʼ(w) → k / #dlV_
+C w → ∅ / _C
+C ʔ → ʕ / #K_r#
+S 6.2.2.1.5 Proto-Semitic to Classical Arabic
+T <p><i>Khavaragh</i>
+C p → f
+C θˤ kˤ → ðˤ q
+C ɡ → ɡʲ → dʒ
+C s → {ʃ,h} / in “anaphora and certain derivational prefixes. . .[t]his is common to many other Semitic languages as well”
+C ʃ → s
+C ɬ → ʃ
+C ɬˤ → dɬˤ → dˤ
+C m → n / “in certain contexts, notably in the nunation”
+C V{j,w}V → aː / some sequences
+T <p>“assimilation in some of the longer vowels”
+S 6.2.2.1.6 Classical Arabic to Cypriot Arabic
+T <p><i>Pogostick Man</i>, from Borg, Alexander (1985), <i>Cypriot Arabic</i>
+T <p><i>NB: Changes may not be in chronological order.</i>
+C S[+ voice] → S[- voice]
+C q → k
+C S → [+ voice] / {V,R}_V
+C S → [+ voice] / V_R
+T <p>{θ,ð} {f,v} {x,ɣ} voicing neutralized “in contact with other fricatives”
+C S → F / _S
+C f θ → p t / F_
+C k x → c ç / _{j,E}
+C {l,n}j → jː
+C j → c / {O,r}
+C j → ∅ / Ck_$
+C nx → xː
+C ∅ → F / N_{O,r} ! m_f
+C {ðˤ,dˤ} → ð
+C tˤ sˤ → s t
+C ʔ h → ∅ x
+C ∅ → i / #al$_z
+C dʒ → z
+C ɣ ħ → ʕ x
+C w → v / _%
+C wː → v
+C j(ː) → ∅ / V_E
+C uː iː → oː eː / _ʕ
+C uː iː → oː eː / ʕ_
+C i → a / Cˤ_{q,ɣ,ʕ}
+C i → a / {q,ɣ,ʕ}_Cˤ
+C a → i / _C(C), when stressed
+C u → o / _{ʕ,ɣ,x,r}
+C u → o / {ʕ,ɣ,x,r}_
+C {u,a,i} → ∅ / _%, when stressed (short only)
+T <p>Epenthesis in medial CCC clusters, often so that the syllable break is between the second and third consonants
+C uː iː → u i
+C a → a / _C[+ dorsal]
+C a → e / _(C)(C)i(ː)
+C aː → a / ! _#
+C a → {u,o} / P_
+C a → {u,o} / _P
+C a → ∅ / _t, in the feminine ending
+C aːʔ → e / E(C)(C)_#
+C aː → a / {Cˤ,w}_#
+S 6.2.2.1.7 Classical Arabic to Egyptian Arabic
+T <p><i>Pogostick Man</i>, from Brustad, Kristen, Mahmoud Al-Batal, and Abbas Al-Tonsi (2010), <i>Alif Baa: Introduction to Letters and Sounds</i>, 3rd. Ed.; <a href="http://en.wikipedia.org/wiki/Egyptian_Arabic">http://en.wikipedia.org/wiki/Egyptian_Arabic</a>; At-Tonsi, Abbas, Heba Salem, and Nevenka Korica Sullivan (2013), <i>Umm al-Dunya: Advanced Egyptian Colloquial Arabic</i>; and from correspondence with my own Arabic professor, who is a native speaker of this dialect
+C θ ð → t d / “usually in numbers or cases where a short vowel has been deleted and it’s in contact with another stop, e.g. CA/MSA <i>kaˈθiːr</i> → EA <i>ktiːr</i>”
+C θ ð → s z
+C ðˤ → zˤ, occasionally tˤ
+C dˤ → zˤ (seems to be a sporadic change only affecting a few words, e.g. CA/MSA <i>ˈdˤaːbitˤ</i> → EA <i>ˈzˤaːbitˤ</i>)
+C dʒ → ɡ
+C i u → e o / only when short, ! _#
+C u → {o,u} / short only, _#
+C aj aw → eː oː / in U[+closed]
+C Vː → V / C_C{ː,C}V
+C V → Vː / C_CV in U[-stress]
+C V → Vː / _# + suffix
+C {i,u} → ∅ / VC_CV when unstressed (short only)
+T <p>Some other short-vowel deletions
+C ∅ → e / CVCC_CVCV (applies across word boundaries)
+T <p>Resyllabification across word boundaries to prevent vowel-initial syllables
+T <br>r gains emphatic status except when next to i, and even then it’s becoming more common in that environment
+C a(ː) → ɑ(ː) / near emphatics
+C a(ː) → ɑ(ː) / if ɑ(ː) is elsewhere in the word
+C a(ː) → æ(ː) / else (sometimes it seems more like ɛ(ː) to me)
+C q → ʔ / except in several words, two of which are <i>al-Qâhira</i> and <i>musîqâ</i>
+T <p>Two consecutive consonants assimilate to the voicing of the second (obstruents only?)
+C {{s,z}(ˤ),ʒ}ʃ → ʃː
+C ʕ → {ʕ̞,ħ} / _h
+T <p>Final short vowel loss
+C h → ∅ / in coda
+S 6.2.2.1.8 Classical Arabic to Coastal Hadhrami Arabic
+T <p><i>Pogostick Man</i>, from Wikipedia Contributors (2013), “Hadhrami Arabic”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hadhrami_Arabic&amp;oldid=580700095">http://en.wikipedia.org/w/index.php?title=Hadhrami_Arabic&amp;oldid=580700095</a>&gt;
+C dʒ → j, occasionally ɟ or dʒ in educated speech
+C θ ð ðˤ → t d dˤ
+C q → ɡ
+C aː → eː / in Form VI (<i>tafā‘ala</i>) verbs, though these apparently coexist with forms having the original vowel as well, with semantic distinctions
+C aː → æː / when not near emphatics
+T <p>Epenthesis (it seems i is preferred) breaking up final consonant clusters
+C V[-long] → ∅ / #C_C, in some words
+S 6.2.2.1.9 Classical Arabic to Wādı̄ Hadhrami Arabic
+T <p><i>Pogostick Man</i>, from Wikipedia Contributors (2013), “Hadhrami Arabic”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Hadhrami_Arabic&amp;oldid=580700095">http://en.wikipedia.org/w/index.php?title=Hadhrami_Arabic&amp;oldid=580700095</a>&gt;
+C dʒ → j, occasionally ɟ or dʒ in educated speech
+C θ ð ðˤ → t d dˤ
+C dˤ q → ðˤ ɡ
+C aː → eː / in Form VI (<i>tafā‘ala</i>) verbs, though these apparently coexist with forms having the original vowel as well, with semantic distinctions
+C aː → æː / when not near emphatics
+T <p>Epenthesis (it seems i is preferred) breaking up final consonant clusters
+C V[-long] → ∅ / #C_C (sporadic?)
+S 6.2.2.1.10 Classical Arabic to Hassāniyya Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Hass%C4%81n%C4%ABya">http://en.wikipedia.org/wiki/Hass%C4%81n%C4%ABya</a>
+T <p><i>NB: Words borrowed directly from CA/MSA seem to be immune to these changes. Also, unless otherwise noted, changes also apply to geminate consonants.</i>
+C dˤ q → ðˤ ɡ
+C f θ → v z̪ (the article isn’t exactly clear on what this second phone is) 
+C ʔ → {∅,j,w} / depending on the environment; again, the article is unclear
+C x → χ (conjectured based upon the following but not outright stated in the article)
+C ɣː → ʁː → qː
+C ɣ → {ʁ,q}
+C V[-long] → ∅ / C_{C,#} (except for the feminine marker)
+C aj aw → eː(ʲ) oː(ʷ) (sometimes, the article is unclear)
+T <p>The conditioning on these next two changes is conjectured based upon the source:
+C — j w → i u / #_CV
+C — j w → iː uː / #_CC
+S 6.2.2.1.11 Classical Arabic to Iraqi Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Varieties_of_Arabic">http://en.wikipedia.org/wiki/Varieties_of_Arabic</a>
+C k q → tʃ {ɡ,q} (ɡ is more common)
+C ɡʲ → j / in southern regions
+C ʕ → ʔˤ
+C aj aw → eː oː
+S 6.2.2.1.12 Classical Arabic to Eastern Libyan Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Libyan_Arabic">http://en.wikipedia.org/wiki/Libyan_Arabic</a>
+C dˤ dʒ q → ðˤ ʒ ɡ
+C aj aw → e(ː,j) o(ː,w)
+C ∅ → ə / C_CV(ː,V)CC
+S 6.2.2.1.13 Classical Arabic to Western Libyan Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Libyan_Arabic">http://en.wikipedia.org/wiki/Libyan_Arabic</a>
+C q dʒ → ɡ ʒ
+C θ ð(ˤ) → t d(ˤ)
+C aj aw → eː oː
+C ∅ → ə / CCV(ː,V)C_C
+S 6.2.2.1.14 Classical Arabic to Moroccan Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Moroccan_Arabic">http://en.wikipedia.org/wiki/Moroccan_Arabic</a>
+C t → t͜s / plain t only, distinguishable from the sequence ts
+C {a,i} → ə / short only; the change of short a blocked for some speakers before ħ ʕ
+C u → ə / short only, except near “a labial or velar consonant”
+C C[+labial/+velar] → ʷ / adjacent to short u
+C {u,ə} → ∅ / ! C_C(C)#
+C ə → a / near ħ ʕ
+C ə → ɐ / near emphatics
+C ə → ɪ / else
+C u → ʊ / short only
+C aː iː uː → ɑː eː oː / near emphatics
+C aː → æː / else
+C C₁ˤC₂ → C₁C₂ˤ
+C Cˤ → C / {#,V}_V
+C q → {q,ɡ}
+C dʒ → {d,ɡ} / if s or z occur somewhere else in the word
+C dʒ → ʒ / else
+C s → ʃ / if ʃ is somewhere in the stem after it
+C z → ʒ / if ʒ is somewhere in the stem after it
+S 6.2.2.1.15 Classical Arabic to Sa‘idi Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Sa%27idi_Arabic">http://en.wikipedia.org/wiki/Sa%27idi_Arabic</a>
+T <p><i>NB: This is probably highly incomplete.</i>
+C q x ɣ → ɡ χ ʁ
+S 6.2.2.1.16 Classical Arabic to Sudanese Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Sudanese_Arabic">http://en.wikipedia.org/wiki/Sudanese_Arabic</a>
+C dʒ q → ɡʲ ɢ
+C u(ː) → {ɵ,o}(ː)
+S 6.2.2.1.17 Classical Arabic to Tunisian Arabic
+T <p><i>Pogostick Man</i>, from <a href="http://en.wikipedia.org/wiki/Tunisian_Arabic">http://en.wikipedia.org/wiki/Tunisian_Arabic</a>
+C a → ɑ / near emphatics
+C a → ɛ (sometimes)
+C dˤ q → ðˤ {ɡ,q}
+C dʒ x ɣ → ʒ χ ʁ
+C aj aw → {aj,eː,iː aw,oː,uː}
+C Vː → V[-long] / _# (except as below)
+C V(ː) → Vː / in accented or stressed monosyllables
+S 6.2.2.1.18 Proto-Semitic to Biblical Hebrew
+T <p><i>Maknas</i>, from <a href="http://www.adath-shalom.ca/history_of_hebrew.htm">http://www.adath-shalom.ca/history_of_hebrew.htm</a> “and other sources”
+T <p><i>NB: ə could be realized as an ultrashort [a], [e], or [o] depending on its surroundings.</i>
+C θ θˤ ð ɬ ɬˤ → ʃ ʃˤ z s sˤ
+C x ɣ kˤ → ħ ʕ q
+T <p>Some mergers involving j and w
+T <br>Frequent h-dropping
+T <p>Stressed-vowel correspondences:
+C — aː → oː / ! _#
+C — i iː u uː → eə iːə oə uːə / _R
+C — iː → eː / _#
+C — a → aː / _$
+C — a → {a,ɛ} (not common)
+C — i u → e a / _R{$,#} (in verbs)
+C — i u → e o / _C{$,#} (in verbs)
+C — i → eː oː / else
+C — aw → aːw
+C — aj → eː / _$
+C — aj → ɛː / _#
+T <p>Unstressed-vowel correspondences:
+C — {o,u}(ː) → iː / _$%oː
+C — oː → uː
+C — a → ∅ / _#
+C — a → _$%%(…)”
+C — a → ə / _R if ə in an adjacent syllable
+C — a → ə / R_ if ə in an adjacent syllable
+C — i → ə / _R if a frontal allophone of ə in an adjacent syllable
+C — i → ə / R_ if a frontal allophone of ə in an adjacent syllable
+C — u → ə / _R if a backed allophone of ə in an adjacent syllable
+C — u → ə / R_ if a backed allophone of ə in an adjacent syllable
+C — i → a / _R
+C — i → a / R_
+C — a i → aː eː / _%”
+C — u → ɔ / _C{$,#}
+C — u → ∅ / ! _Cː
+C — aj aw → eː oː
+C p b t d k ɡ → b v θ ð x ɣ / non-intial singletons
+C ʕ → ∅ / _{$,#}
+C j → ∅ / E_ (not clear whether only short E or long also)
+C at → aː / _# (in feminine noun endings)
+S 6.2.2.1.19 Biblical Hebrew to Modern Israeli Hebrew
+T <p><i>Maknas</i>, from <a href="http://www.adath-shalom.ca/history_of_hebrew.htm">http://www.adath-shalom.ca/history_of_hebrew.htm</a> “and other sources”
+T <p><i>NB: These aren’t all true sound changes per se, since Modern Israeli Hebrew was artificially revived and is an amalgamation of dialects.</i>
+C {e(ː),ɛ} → ɛ
+C Vː → V[-long]
+C ə → a / near gutturals
+C ə → ɛ / #R_C or when breaking up what would otherwise be a three-consonant cluster; in the case of two schwas, only the first one is dropped
+C ə → ∅ / else
+C w θ ð ɣ → v t d ɡ (sometimes)
+C x ʕ → χ ʔ
+C sˤ tˤ ħ q → s t χ k
+C h → ∅ / _#
+C ʔ → ∅ / ! in onset of U[+stress] (colloquial)
+C h → ∅ (colloquial)
+C Cː → C[-long]
+C r → ʁ

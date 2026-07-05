@@ -1,0 +1,78 @@
+S 22 Macro-Arawakan
+T <p>Dixon (2004) gives the following reconstruction for Proto-Arawá:
+<
+R 	 Bilabial 	 Coronal 	 Postalveolar 	 Velar 	 Glottal 
+R  Nasal 	 m 	 n
+R Plosive 	 p pʰ b ɓ 	 t tʰ d ɗ 	 	 k kʰ ɡ ɠ 	 ʔ
+R Fricative 	 	 s 	 	 	 h
+R Affricate 	 	 ts tsʰ dz 	 tʃ
+R Liquid 	 	 r
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>Dixon states “[i]t is likely that, as in modern languages, <i>*o</i> ranged over [u] and [o]”. Further, he notes that “<i>*w</i> could have been a voiced bilabial fricative [β], or a labial-velar semivowel [w] (or could have had both as allophones), and <i>*j</i> could have been a voiced alveolar affricate [dz], a voiced postalveolar affricate [dʒ], or a voiced palatal stop [ɟ]”.
+T <p>Dixon also hypothesizes that there was an Arawán language that eventually died out after gaining substrate status; he has attempted to identify sound changes from Proto-Arawá to this hypothetical language. While most likely incomplete his findings are presented below along with those of the other languages.
+T <p>(From Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83)
+S 22.1 Proto-Arawá to Arawá
+T <p><i>Pogostick Man</i>, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C p → f
+C pʰ → p / #_
+C pʰ → ɸ / else
+C ɗ → t / #_
+C dz → s / medially
+C tsʰ → s
+S 22.2 Proto-Arawá to Banawá-Jamamadi
+T <p><i>chris_notts &amp; Pogostick Man</i>, the latter citing Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C ɓ → b / #_
+C ɓ → ɸ / medially
+C p(ʰ) → ɸ
+C {tʰ,ɗ} → t
+C kʰ ɡ → k w
+C {ts(ʰ),tʃ} dz → s ɟ
+C ʔ → ∅
+S 22.3 Proto-Arawá to Hypothetical Arawán Substrate
+T <p><i>Pogostick Man</i>, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C e → a / medially
+C e → i / #_
+C p → ʔ
+C pʰ → h / medially
+C dz → s
+S 22.4 Proto-Arawá to Jarawara
+T <p><i>chris_notts &amp; Pogostick Man</i>, the latter citing Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C ɓ → b / #_
+C ɓ → f / medially
+C ɗ → t
+C p(ʰ) {tʰ,d} → ɸ t
+C kʰ ɡ → k w
+C dz → ɟ
+C {ts(ʰ),tʃ} → s
+C ʔ → ∅
+S 22.5 Proto-Arawá to Kulína-Dení
+T <p><i>Pogostick Man</i>, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C ɓ → b / #_
+C ɓ → p / medially
+C ɗ → t
+C ɡ → w
+C tʃ → ʃ (?)
+C ʔ → ∅ / #_
+S 22.6 Proto-Arawá to Sorowahá
+T <p><i>Pogostick Man</i>, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C e → ɨ / _#
+C e → a / else
+C {p(ʰ),ɓ} → h
+C ɗ → d / #_
+C {tʰ,ɗ → t
+C kʰ → k
+C ts(ʰ) → s
+C ʔ → ∅ / #_, possibly everywhere?
+S 22.7 Proto-Arawá to Paumarí
+T <p><i>Pogostick Man</i>, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. <i>Anthropological Linguistics</i> 46(1):1 – 83
+C e → a / medially
+C e → {a,i} / #_
+C pʰ → p / #_
+C pʰ t → ɸ ʔ / medial
+C ts(ʰ) → s

@@ -1,0 +1,42 @@
+S 39 Tanoan
+T <p>Proto-Tanoan is reconstructed as having had the following consonantal phonology, at least for phones in initial position:
+<
+R 	 Bilabial 	 Alveolar 	 Velar 	 Glottal 
+R  Nasal 	 m 	 n 	 	 
+R Stop 	 p pʰ pʼ b 	 t ts tʰ tsʰ tʼ tsʼ d dz 	 k kʷ kʰ kʷʰ kʼ kʷʼ ɡ ɡʷ 	 ʔ 
+R Fricative 	 	 s 	 	 h 
+R Glide 	 w 	 	 	 
+R  
+>
+T <p>Only initials are reconstructed here. Vowels are believed to have had nasality and possibly length, though no correspondences are given here for sure. The affricates, as per Hale (1967), appear to have patterned as stops.
+T <p>(From Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. <i>International Journal of American Linguistics</i>, 33.2:112 – 120; and Wikipedia contributors (2012), “Tanoan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321">http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321</a>&gt;)
+S 39.1 Proto-Tanoan to Jimez
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2012), “Tanoan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321">http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321</a>&gt;, citing Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. <i>International Journal of American Linguistics</i>, 33.2:112 – 120
+C h → ∅
+C p b → ɸ ɱ
+C ts dz → s z
+C {tʰ,tsʰ} → ʃ
+C s → c
+C tsʼ → tʼ
+C d → n / _V[+nas]
+C k(ʷ)ʰ kʷ(ʼ) ɡ ɡʷ → h ɡ k kʷ
+S 39.2 Proto-Tanoan to Kiowa
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2012), “Tanoan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321">http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321</a>&gt;, citing Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. <i>International Journal of American Linguistics</i>, 33.2:112 – 120
+C ʔ → ∅
+C ts tsʰ tsʼ dz → t tʰ tʼ d
+C w → j
+C kʷ kʷʰ kʷʼ ɡʷ → k kʰ kʼ ɡ
+S 39.3 Proto-Tanoan to Taos
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2012), “Tanoan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321">http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321</a>&gt;, citing Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. <i>International Journal of American Linguistics</i>, 33.2:112 – 120
+C b → m
+C s → ɬ
+C ts tsʰ tsʼ dz → tʃ s tʃʼ j
+C d → l / _V[-nas]
+C d → n / _V[+nas]
+C kʰ kʰʷ ɡ ɡʷ → x xʷ k w
+S 39.4 Proto-Tanoan to Tewa
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2012), “Tanoan languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321">http://en.wikipedia.org/w/index.php?title=Tanoan_languages&amp;oldid=496916321</a>&gt;, citing Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. <i>International Journal of American Linguistics</i>, 33.2:112 – 120
+C pʰ tʰ tsʰ → f θ s
+C b → m
+C dz → {j,dʒ}
+C kʰ kʷʰ ɡʷ → x xʷ w

@@ -1,0 +1,123 @@
+S 26 Mande
+T <p>Dwyer (1987/1988) gives the following consonants for Proto-Mande.
+<
+R 	 Labial-Velar 	 Bilabial 	 Alveolar 	 Palatal 	 Velar
+R  Nasal 	 	 m 	 n 	 	 ŋ
+R Stop 	 kp kpʼ ɡb 	 p b 	 t tʼ d 	 	 k kʼ ɡ
+R Fricative 	 	 f 	 s z
+R Approximant 	 	 l 	 j 	 w
+>
+T <p>(From Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152)
+S 26.1 Proto-Mande to Bobo
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p → f
+C tʼ {kʼ,ɡ} → t k
+C l → d
+C z → {s,j}
+C w → ɡ
+C ŋ → ɲ
+C kp ɡb → k ɡw
+S 26.2 Proto-Mande to Busa
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C tʼ kʼ → t k
+C d → l
+C ŋ → ɲ
+C kp kpʼ → {kp,k} ɡb
+C j → i
+S 26.3 Proto-Mande to Dan
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C tʼ kʼ → t k
+C d → l
+C ŋ → ɲ
+C kpʼ → ɡb
+S 26.4 Proto-Mande to Guro
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p f → f v
+C tʼ kʼ → t k
+C d → l
+C ŋ → ɲ
+C kp {kpʼ,ɡb} → p b
+S 26.5 Proto-Mande to Kono-Vai
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p → f
+C l → d
+C z → s
+C {ɡ,w,kp} kpʼ ɡb → k kp b
+C tʼ kʼ → t k
+C ŋ → ɲ
+S 26.6 Proto-Mande to Southwest Mande
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C f → p
+C {tʼ,d} {kʼ,ɡ} → l k
+C z → s
+C w → ɡ
+C ŋ → ɲ
+C kp kpʼ ɡb → {k,B} kp B (it’s unclear what this 〈B〉 is)
+S 26.7 Proto-Mande to Mandekan
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p → f
+C l → d
+C z → s
+C {k,ɡ,kp} {kpʼ,ɡb} → s b
+C tʼ kʼ → t k
+C ŋ → ɲ
+C w j → k dʒ
+S 26.8 Proto-Mande to Mano
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C f → v
+C tʼ kʼ → t k
+C d → l
+C ŋ → ɲ
+C kpʼ → ɡb
+S 26.9 Proto-Mande to Mwa
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C f → v
+C tʼ kʼ → t k
+C d → l
+C ŋ → ɲ
+C kpʼ → ɡb
+S 26.10 Proto-Mande to San
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C tʼ kʼ → t k
+C d → l
+C ŋ → ɲ
+C kp kpʼ → k b
+S 26.11 Proto-Mande to Sembla
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p → f
+C f → d (yes, really)
+C tʼ {kʼ,ɡ,w} → {t,d} k
+C l → d
+C z → s
+C ɡb → b
+C j → dʒ
+C ŋ → ɲ
+S 26.12 Proto-Mande to Soninka
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p → f
+C tʼ {kʼ,ɡ} → {t,d} k
+C z → j ?
+C {w,ŋ} → j
+C kp ɡb → k b
+S 26.13 Proto-Mande to Susu
+T <p><i>Pogostick Man</i>, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. <i>Mandekan: Bulletin semestriel d’études linguistiques</i> 14/15:139 – 152
+T <p><i>NB: These changes only deal with consonants.</i>
+C p → f
+C tʼ → t
+C l → d
+C z → s
+C w → x
+C ŋ → j
+C kp ɡb → k b

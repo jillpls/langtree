@@ -1,0 +1,308 @@
+S 12 Northwest Caucasian
+T <p>Wikipedia contributors (2014) give the following reconstruction for Proto-Northwest Caucasian consonants; due to the size of the reconstructed inventory, the usual table format has been modified:
+<
+R 	 Stop 	 Fricative 	 Affricate 	 Resonant
+R  Plain Labial 	 p pː pʼ b 	 f 	 	 mˤ
+R Palatalized Labial 	 pʲ pʲː pʲ bʲ
+R Labialized Labial 	 pʷ bʷ
+R Palatalized Labialized Labial 	 pʷʲ pʷʲʼ bʷʲ
+R Pharyngealized Labial 	 pˤ pˤː pˤʼ bˤ
+R Plain Coronal 	 t tː tʼ d 	 s z 	 ts tsː tsʼ dz 	 r n
+R Palatalized Coronal 	 tʲ 	 sʲ zʲ 	 tsʲ tsʲː tsʲ dzʲ 	 rʲ
+R Labialized Coronal 	 tʷ tʷː tʷʼ dʷ 	 tsʷ tsʷʼ dzʷ
+R Palatalized Labialized Coronal 	 tʲʷ tʷʲʼ 	 tsʲʷ tsʲʷ dzʲʷ
+R Plain Lateral 	 	 ɬ ɬː 	 tɬ tɬː tɬʼ dɮ 	 l
+R Palatalized Lateral 	 	ɬʲ(~ɬʲʼː) ɮ 	 tɬʲ tɬʲʼ dɮʲ 	 lʲ
+R Labialized Lateral 	 	 ɬʷ ɬʷː 	 tɬʷ tɬʷː tɬʷʼ dɮʷ
+R Palatalized Labialized Lateral 	 	 ɬʲʷ(~ɬʷː) ɮʲʷ 	 tɬʲʷ tɬʲʷː tɬʲʷʼ dɮʲʷ
+R Plain Postalveolar 	 	 ʃ(~ʃː) ʒ 	 tʃ tʃʼ dʒ
+R Labialized Postalveolar 	 	 ʃʷ ʃʷː ʒʷ 	 tʃʷ tʃʷː tʃʷʼ dʒʷ
+R Plain Palatal 	 	 ɕ ɕː ʑ 	 tɕ tɕː tɕʼ dʑ 	 j
+R Labialized Palatal 	 	 ɕʷ ɕʷː ʑʷ 	 tɕʷ tɕʷː tɕʷʼ
+R Plain Velar 	 k kʼ ɡ 	 x ɣ
+R Palatalized Velar 	 kʲ ɡʲ 	 xʲ ɣʲ
+R Labialized Velar 	 kʷ kʷː kʷʼ ɡʷ 	 xʷ
+R Palatalized Labialized Velar 	 kʲʷʼ ɡʲʷ 	 xʲʷ ɣʲʷ(?)
+R Plain Uvular 	 q qː qʼ ɢ 	 χ ʁ
+R Palatalized Uvular 	 qʲː qʲ ɢʲ 	 χʲ ʁʲ
+R Labialized Uvular 	 qʷ qʷː qʷʼ ɢʷ 	 χʷ ʁʷ
+R Labialized Palatalized Uvular 	 qʲʷ qʲʷː qʲʷʼ ɢʲʷ 	 χʲʷ ʁʲʷ
+R Pharyngealized Uvular 	 qˤː qˤʼ 	 χˤ ʁˤ
+R Pharyngealized Palatalized Uvular 	 qˤʲ qˤʲː qˤʲʼ 	 χˤʲ ɾˤʲ
+R Pharyngealized Labialized Uvular 	 qˤʷ qˤʷː qˤʷʼ 	 χˤʷ ʁˤʷ
+R Pharyngeal Labialized Palatal Uvular 	 qˤʲʷ qˤʲʷː qˤʲʷʼ 	 ʁˤʲʷ
+>
+T <p>(From Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618">http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618</a>&gt;, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), <i>A North Caucasian Etymological Dictionary</i>)
+S 12.1 Proto-Northwest Caucasian to Proto-Abazgi
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618">http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618</a>&gt;, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), <i>A North Caucasian Etymological Dictionary</i>
+C {pʷ,pʲ} {p(ʲ)ː,bˤ} bʷ pʷʲ bʷʲ → p b f tsʲ dzʲ
+C mˤ → m
+C rʲ → r
+C tʷː tʷʲ(ʼ) → d(w) tʷ(ʼ)
+C tsʲː → dzʲ (marked as dubious in the source)
+C sʷʲ zʲ → sʲ z
+C tsʷː tsʷʲ → tsʷ (tʃ)
+C zʷʲ tsʷʲʼ dzʷʲ → dzʲ~zʲ tʃʼ dʒ~ʒ
+C tʃ(ʼ) dʒ → tsʲ(ʼ) dzʲ
+C ʃ(~ʃː) ʒ → sʲ sʲ
+C tɕː → dzʲ(~tɕ)
+C ɕ(ː) ʑ → ʃ ʒ (the change of singleton *ɕ to ʃ is marked as dubious)
+C tʃʷ(ʼ) tʃʷː dʒʷ → tʃ(ʼ) zʷ dzʷ~zʷ
+C ʃʷ ʃʷː ʒʷ → sʷ ʃ zʲ (this final change is marked as dubious)
+C tɕʷ(ʼ) tɕʷː → tʃ(ʼ) dʒ~ʒ
+C ɕʷ ɕʷː ʑʷ → ʃʷ ʃ ʒʷ
+C tɬ tɬː tɬʼ dɮ → x ts {x,tsʼ} l
+C ɬː → x
+C tɬʲ tɬʲʼ dɮʲ → xʲ ɕ ɣʲ
+C ɬʲ(~ɬʲʷː) ɮʲ → ɕ ʑ
+C lʲ → r / #_
+C lʲ → l~ɣʲ
+C tɬʷ(ː) tɬʼ dɮʷ → tsʷ tsʼ(ʷ) l
+C ɬʷ(ː) → ʃ
+C tɬʷʲ tɬʷʲː tɬʷʲʼ dɮʷʲ → tʃʷ ʒʷ tʃʷʼ dʒʷ
+C ɬʷʲ(~ɬʷː) → ʃ
+C ɮʷʲ → ʒ
+C kʷː → ɡʷ
+C kʷʲʼ → kʷʼ
+C xʷʲ ɣʷʲ → sʷ zʷ (*ɣʷʲ is marked as dubious)
+C q qː ɢ → (ħ) q ɣ (*ɢ is marked as *G in the document)
+C χ(ʲ) ʁ(ʲ) → ħ ʕ
+C qʲː ɢʲ → q ɣʲ
+C qʷ qʷː ɢʷ → ħʷ qʷ ɣʷ
+C χʷ ʁʷ → ħʷ ʕʷ
+C qʷʲ ɢʷʰ → ħ(ʷ) ɣ(ʷ)
+C qʷʲʼ → ʕʷ (qʷʼ?)
+C χʷʲ ʁʷʲ → ħ(ʷ) ʕ(ʷ)
+C qˤː qˤʼ → ʕ ħ (this latter is marked as dubious)
+C ʁʕ → ʕ
+C qˤʲ qˤʲː qˤʲʼ → q ʔ ħ(?)
+C χˤʲ ʁˤʲ → ħ ʕ
+C qˤʷ qˤʷː qˤʷʼ χˤʷ ʁˤʷ → ħʷ ʕʷ qʷ(ʼ) ħʷ (ħʷ?)
+C qˤʷʲ qˤʷʲ qˤʷʲʼ ʁˤʷʲ → qʷ ʕʷ ħʷ ʕʷ
+S 12.1.1 Proto-Abazgi to Ashkharywa Abaza
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ(ʼ) tɕ(ʼ) dʒʷ dʑ → f(ʼ) ts(ʼ) v dz
+C ɕ ʑ → s z
+C ”Vʕ ʕ”V → ”aa a”a (but stays /ʕ/ sometimes?)
+C ʕʷ → ɥ
+C tʷ(ʼ) dʷ → {tʷ(ʼ),p(ʼ)} {dʷ,b}
+S 12.1.2 Proto-Abazgi to Tapanta Abaza
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C {tʃʷ(ʼ),tɕ} {dʒʷ,dʑ} → ts(ʼ) dz
+C tɕʷ(ʼ) dʑʷ → {tɕ(ʷ)(ʼ),tʃʷ(ʼ)} {dʑ(ʷ),dʒʷ}
+C ɕ ʑ → s z
+C ʃʷ ʒʷ ɕʷ ʑʷ → {ɕ(ʷ),ʃ(ʷ)} {ʑ(ʷ),ʒ(ʷ)} {ɕ(ʷ),ʃʷ} {ʑ(ʷ),ʒʷ}
+C {tʷ(ʼ),dʷ} → {tɕ(ʷ)(ʼ),tʃ(ʷ)(ʼ)} {dʒ(ʷ),dʑ(ʷ)}
+S 12.1.3 Proto-Abazgi to Ahchypsy Abkhaz
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ tʃʷʼ dʒʷ tɕ(ʼ) dʑ → f pʼ ts(ʼ) v dz
+C ɕ ʑ → s z
+C ”Vʕ ʕ”V → ”aa a”a
+C ʕ ʕʷ → aː ɥ
+C q qʷ → χˤ χˤʷ
+S 12.1.4 Proto-Abazgi to Bzyp Abkhaz
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ tʃʷʼ dʒʷ → pʼ f v
+C ”Vʕ ʕ”V → ”aa a”a
+C ʕʷ → ɥ
+C q qʷ → χˤ χˤʷ
+S 12.1.5 Proto-Abazgi to Abzhywa Proper
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ(ʼ) tɕ(ʼ) tɕʷ(ʼ) dʒʷ dʑ dʑʷ → f(ʼ) ts(ʼ) tɕʷ(ʼ) v dz dʑ
+C ɕ ɕʷ ʑ ʑʷ → s ʃʷ z ʒʷ
+C ”Vʕ ʕ”V → ”aa a”a
+C ʕ ʕʷ → aː ɥ
+C q qʷ → χ χʷ
+S 12.1.6 Proto-Abazgi to Tsabal Abzhywa
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ tʃʷʼ tɕ(ʼ) tɕʷ(ʼ) dʒʷ dʑ dʑʷ → f pʼ ts(ʼ) tɕʷ(ʼ) v dz dʑ
+C ɕ ɕʷ ʑ ʑʷ → s ʃʷ z ʒʷ
+C ”Vʕ ʕ”V → ”aa a”a
+C ʕ ʕʷ → aː ɥ
+C q qʷ → χˤ χˤʷ
+S 12.1.7 Proto-Abazgi to Khaltsys Sadz
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ(ʼ) tɕ(ʼ) tɕʷ(ʼ) dʒʷ dʑ dʑʷ → f(ʼ) ts(ʼ) tɕʷ(ʼ) v dz dʑʷ
+C ɕ ɕʷ ʑ ʑʷ → s {ʃʷ,ɕʷ} z {ʒʷ,ʑʷ}
+C ”Vʕ ʕ”V → ”aa a”a
+C ʕʷ → ɥ
+C q qʷ → χ χʷ
+S 12.1.8 Proto-Abazgi to Tswydzhy Sadz
+T <p><i>Nortaneous</i>, from Chirikba, Viacheslav A. (2003), “Abkhaz”. <i>Languages of the World/Materials</i> 119.
+C tʃʷ(ʼ) tɕ(ʼ) tɕʷ(ʼ) dʒʷ dʑ dʑʷ → f(ʼ) ts(ʼ) tɕʷ(ʼ) v dz dʑʷ
+C ɕ ʑ → s z
+C ”Vʕ ʕ”V → ”aa a”a
+C ʕʷ → ɥ
+C q qʷ → χˤ χʷ
+S 12.2 Proto-Northwest Caucasian to Proto-Circassian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618">http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618</a>&gt;, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), <i>A North Caucasian Etymological Dictionary</i>
+C f → xʷ
+C pʲ(ː) pʲʼ bʲ → t(ː) tʼ d
+C pʷ pʷʲ pʷʲʼ bʷ bʷʲ → p tʷ tʷʼ b d
+C pˤ(ː) pˤ bˤ → p(ː) pʼ b
+C mˤ → m
+C r l → tː tħ / #_
+C l → ɮ
+C tʷ(ː) tʷʼ dʷ → t(ː) tʼ d
+C tʷʲ tʷʲʼ → ts tsʼ
+C ts tsː dz → {s,c} tsː dz~z
+C tsʲ tsʲː tsʲʼ dzʲ → (s) tsː tsʼ dz~z
+C sʲ zʲ → s z
+C tsʷ lʲ {qʲʷ,qˤʷ} → sʷ d qʷ / #_ (data not given for non-initial forms)
+C tsʲʷ tsʲʷ dzʲʷ → tsʲ tsʲʼ dzʲ
+C sʲʷ zʲʷ → sʲ zʲ
+C tʃ tʃʼ dʒ dʑ → s tsʲʼ(?) dz~z dʑ~ʑ
+C ʃ(~ʃː) → s
+C ɕ(ː) ʑ → ʃ(ː) ʒ
+C tʃʷ(ː) tʃʷʼ dʒʷ → tɕ(ː) tɕʼ dʑ~ʑ
+C ʃʷ(ː) ʒʷ → ʃ(ː) ʒ
+C tcʷ(ː) tɕʷʼ → tʃ(ː) tʃʼ
+C ɕʷ ɕʷ ʑʷ → sʲ ʃː zʲ
+C ɬ(ː) tɬ(ː) tɬʼ dɮ → ɕ(ː) tɕ(ː) tɕʼ tħ
+C tɬʲ tɬʲʼ dɮʲ → tɕ tɬʼ ɣ
+C tɬʷ(ː) tɬʷʼ dɮʷ → tʃ(ː) tʃʼ ħ
+C ɬʷ ɬʷː → x(ʷ) ɕː
+C tɬʲʷ tɬʲʷ tɬʲʷ dɮʲʷ → x tɕː tɕʼ ɮ
+C ɬʲʷ(~ɬʷː) ɮʲʷ → x(ʷ) ɣʲ
+C k kʼ ɡ → kʲ kʲʼ ɡʲ
+C xʲ ɣʲ → ɕ ʑ
+C xʷ → x(ʷ)
+C ɡʲʷ xʲʷ ɣʲʷ(?) → ɡʷ xʷ ʁʷ
+C ɢ → ʁ
+C qʲʼ ʁʲ → ʔ ʁ
+C qʷ → qʷː / !_
+C qʷʼ ɢʷ → qʷː ʁʷ
+C qʲʷː qʲʷ ɢʲʷ,ʁʲʷ} χʲʷ → qʷː ʔʷ ʁʷ χʷ
+C {qˤː,qˤʼ} χˤ ʁˤ → qː χ ʁ
+C {qˤʲ,χˤʲ} qˤʲ ʁˤʲ {qˤʲː qˤʲʼ} → ħ ʔ j
+C {qˤʷː,qˤʷʼ} χˤʷ ʁˤʷ → qʷː χʷ ʁʷ
+C qˤʲʷ {qˤʲʷː,qˤʲʷ} ʁˤʲʷ → ħ ʔʷ w~ʁʷ
+S 12.2.1 Proto-Circassian to Adyghe
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Circassian language”. <i>Wikipedia, the Free Encyclopedia</i>, &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172">http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172</a>&gt;; and Wikipedia contributors (2014), “Adyghe language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358">http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358</a>&gt;
+T <p>— Stress changes:
+<
+R ”Ca.Ca	 →	CaːC
+R ”Ca.Cə	 →	CaC
+R ”Cə.Ca	 →	CəC
+R ”Cə.Cə	 →	CəC
+R Ca.”Ca	 →	Caː.Ca
+R Ca.”Cə	 →	Ca.Cə
+R Cə.”Ca	 →	Cə.Ca
+R Cə.”Cə	 →	Cə.Cə
+>
+T <p>— Consonant correspondences:
+C tsʲ → tɕ
+C tsʷ → tsʲʷ
+C tʃ tɕ → ʃ ʂ
+C ʔ(ʷ)~qʼ(ʷ) → ʔ(ʷ)
+C dɮ → ɣ
+C dzʲ dzʷ → dʑ ʑʷ
+C tsʲʼ → ɕʼ~ʃʼ
+C sʷ ɕ → ɕʷ~ʃʷ ɕ~ʃ
+C xʷ χʲ → f~ɸ? ħ
+C ɮ → l
+C zʷ → ʑʷ~ʒʷ
+S 12.2.1.1 Adyghe to Abadzekh Adyghe
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Circassian language”. <i>Wikipedia, the Free Encyclopedia</i>, &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172">http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172</a>&gt;; and Wikipedia contributors (2014), “Adyghe language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358">http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358</a>&gt;
+C tsʲ(ː) → tɕ
+C tsʷ → tʃʷ
+C pː tː tsː tsʷ ʃː tʃː tɕː kʲː kʷː qː~qχ qʷː~qχʷ → p t ts tʃʷ ʃ ɕ tɕ tʃ kʷ qː qʷ
+C tʃʼ tɬʼ → ʔaj~ʔ ɬʼ
+C tʃʷʼ~ʃʷʼ → ɕʷʼ~ʃʷʼ
+C kʲʼ → tʃʼ
+C ʂː ʃː → ʂ ʃ
+C sʼ ʃʼ~ɕʼ → tsʼ ʃʼ
+S 12.2.1.2 Adyghe to Bzhedug Adyghe
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Circassian language”. <i>Wikipedia, the Free Encyclopedia</i>, &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172">http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172</a>&gt;; and Wikipedia contributors (2014), “Adyghe language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358">http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358</a>&gt;
+C tsʲ tsʲː → tɕ tɕː
+C kʲ(ː) kʲʼ ɡʲ → tʃ(ː) tʃʼ dʑ
+C tsʷː → tsʲʷː
+C qː~χ qʷː~qχʷ → qː qʷː
+C tsʷʼ~ʃʷʼ → ɕʷʼ~ʃʷʼ
+C tɬʼ → ɬʼ
+C sʼ ʃʼ~ɕʼ → tsʼ ʃʼ
+S 12.2.1.3 Adyghe to Shapsug Adyghe
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Circassian language”. <i>Wikipedia, the Free Encyclopedia</i>, &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172">http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172</a>&gt;; and Wikipedia contributors (2014), “Adyghe language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358">http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358</a>&gt;
+C tsʲ(ː) tsʷ tʃ tɕ → tɕ tʃʷ ʃ ʂ
+C pː tː tsː tsʷː ʃː tsː tcː kʲː kʷː qː~qχ qʷː~qχʷ → p t ts tʃʷ ʃ tʃ tɕ kʲ kʷ χ~q χʷ~qʷ
+C p(ʷ)ʼ t(ʷ)ʼ tsʼ tsʷʼ~ʃʷʼ → pˤ tˤ tsˤ ʂʷ
+C tɬʼ → ɬˤ
+C ʂː ʃː → ʂ ʃ
+C sʼ ʃʼ~ɕʼ → sˤ ʂ
+S 12.2.1.4 Adyghe to Temirgoy Adyghe
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Circassian language”. <i>Wikipedia, the Free Encyclopedia</i>, &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172">http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172</a>&gt;; and Wikipedia contributors (2014), “Adyghe language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358">http://en.wikipedia.org/w/index.php?title=Adyghe_language&amp;oldid=593857358</a>&gt;
+C tsʲ(ː) tsʷ → tɕ tsʲʷ
+C kʲ(ː) kʲʼ kʷː ɡʲ → tʃ tʃʼ kʷ dʑ
+C q qʷ → qː qʷː / ! #_
+C pː tː tsː tsʷː ʃː tʃː tɕː → p t ts tsʷʲ ʃ tʃ tɕ
+C qː~qχ qʷː~qχʷ → qː qʷː
+C tsʲʼ tsʷʼ~ʃʷʼ → ɕʼ~ʃʼ ɕʷʼ~ʃʷʼ
+C tɬʼ → ɬʼ
+C ʂː ʃː → ʂ ʃ
+C ɣ → ɣ~ɡ
+C sʼ ʃʼ~ɕʼ → tsʼ ʃʼ
+S 12.2.2 Proto-Circassian to Kabardian
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Circassian language”. <i>Wikipedia, the Free Encyclopedia</i>, &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172">http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&amp;oldid=591849172</a>&gt;
+T <p>— Stress changes:
+<
+R ”Ca.Ca	 →	Caː.Ca
+R ”Ca.Cə	 →	CaC
+R ”Cə.Ca	 →	Cə.Ca
+R ”Cə.Cə	 →	CəC
+R Ca.”Ca	 →	Caː.Ca
+R Ca.”Cə	 →	CaC
+R Cə.”Ca	 →	Cə.Ca
+R Cə.”Cə	 →	CəC
+>
+T <p>— Consonant correspondences:
+C tsʲ(ː) tsʷ {tʃ,tɕ} → ɕ f ʃ
+C kʲ → tʃ
+C ʔ~qʼ → ʔʷ
+C pː tː tsː tsʷː ʃː {tʃː,tɕː} kʷː qː~qχ qʷː~qχʷ → b d dz v ɕ ʒ dʒ ɡʷ qʼ~qχ qʷʼ~qχʷ
+C dɮ dzʲ dzʷ dʑ ɡʲ → ʒ ʑ {v,w} ʒ dʒ
+C tsʲʼ tʃʷʼ~ʃʷʼ tʃʼ tɕʼ tɬʼ kʲʼ → ɕʼ fʼ ɕʼ {ɕʼ,cçʼ} ɬʼ tʃʼ
+C sʷ zʷ {ʃ,ʂ} {ʑ,ʐ,ɣʲ} ʑ χʲ → f v ɕ ʑ ʑ~ʒ χ
+C ʂː ʃː → ɕ ʒ
+C sʼ(?) ʃʼ~ɕʼ → tsʼ ɕʼ
+S 12.3 Proto-Northwest Caucasian to Ubykh
+T <p><i>Pogostick Man</i>, from Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618">http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&amp;oldid=596995618</a>&gt;, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), <i>A North Caucasian Etymological Dictionary</i>
+C pʲ(ː) bʲ → t(ː) d
+C pʲʼ → tʷʼ
+C {pʷ,bʷ} → f
+C pʲː → tʷ~dʷ
+C pʷʲ bʷʲ → tʷ dʷ
+C pʷʲʼ pˤ pˤː pˤʼ bˤ → tʷʼ vˤ bˤ pˤʼ bˤ
+C t(ʷ)ː tʷʲʼ → t(ʷ) tʷʼ
+C {r,l} lʲ → d r / #_
+C l lʲ → ∅~j l~ɣʲ
+C r rʲ → r~ʁ ɮ
+C ts(ʲ)ː tsʷː dzʲ → ts tsʷ dz
+C z(ʲ) zʷ → dz(ʲ)~z(ʲ) dzʷ~zʷ
+C sʷʲ zʷʲ tsʷʲʼ dzʷʲ → tʃʷ ʒʷ tʃʲʼ dʒʲ
+C tʃ(ʼ) dʒ → ts(ʼ) dz
+C ʃ(~ʃː) ʒ → s z
+C ɕː tɕː → ɕ tɕ
+C ʃʷ(ː) ʒʷ tʃʷ(ʼ) dʒ → ʃ ʒ tʃ(ʼ) dʒ
+C tɕʷ(ː) tɕʷʼ → tɕ tɕʼ
+C ɕʷ ɕʷː ʑʷ → ʃʷ sʷ ʒʷ
+C tɬ tɬː tɬʼ dɮ → ɕ (sʲ) tsʲʼ ɮ
+C ɬ(ː) → sʲ
+C  tɬʲ tɬʲʼ dɮʲ → ɕ tɬʼ ɕ ʁ(~zʲ)
+C ɬʲ(~ɬʲʼː) → ɬ
+C ɮ → ʑ
+C tɬʼ → tsʲʼ
+C {ɮʲ,lʲ} → ɮ
+C tɬʷ(ː) tɬʷʼ dɮʷ → tsʷ ts(ʷ)ʼ w
+C ɬʷ ɬʷː → sʷ s(ʷ)
+C tɬʷʲ tɬʷʲː tɬʷʲʼ dɮʷʲ → f dʑ tsʼ dʒ
+C ɬʷʲ(~ɬʷː) ɮʷʲ → ʃʷ ʒʷ
+C k kʼ ɡ x ɣ → kʲ kʲʼ ɡʲ ɕ ɣ~ʁ
+C xʲ ɣʲ → sʲ zʲ
+C kʷː xʷ → ɡʷ x
+C kʲʷː xʲʷ ɣʲʷ(?) → ɡʲ kʲʼ xʲ ʁʲ
+C ɣ → ʁ
+C qʲː(ʼ) ɢʲ χʲ → qʲ(ʼ) ʁʲ xʲ
+C qʷː ɢʷ → qʷ ʁʷ
+C qʲʷ qʲʷː qʲʷʼ ɢʲʷ χʲʷ ʁʲʷ → xʲ qʲ qʲʼ ʁʲ χʲ ʁʲ
+C qˤʲ → q(ˤ)
+C qˤʲʷ {qˤʲʷː,qˤʲʷ} ʁˤʲʷ → χʷ qʷʼ w

@@ -1,0 +1,233 @@
+S 15 Eskimo-Aleut
+T <p>The following phonological reconstruction of Proto-Eskimo-Aleut is adapted from Wikipedia.
+<
+R 	 Labial 	 Alveolar 	 Palatal 	 Velar 	 Uvular 
+R  Nasal 	 m 	 n (nʲ) 	 	 ŋ 	 
+R Plosive 	 p 	 t tʲ 	 	 k 	 q
+R Fricative/Affricate 	 v 	 ð c sʲ 	 	 ɣ 	 ʁ
+R Lateral Fricative 	 	 (ɬ) 	 	 	 
+R Approximant 	 	 l 	 j 	 	
+>
+<
+R 	 Front 	 Central 	 Back 
+R  High 	 i 	 	 u
+R Mid 	 	 ə 	 
+R Low 	 	 a 
+>
+T <p>It is noted that *n and *nʲ may not have been distinct phonemes; the article cites Fortescue mentioning that Sirilenski Eskimo has instances of initial /j/ whereas others have /n/; that *c *sʲ may have been either fricatives (*s *sʲ) or affricates (*ts *tsʲ), the source being unclear; and that *ɬ may have actually arisen from *l + plosive combinations.
+T <p>(From Wikipedia contributors (2013), “Proto-Eskimo–Aleut language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Proto-Eskimo%E2%80%93Aleut_language&amp;oldid=573345407">http://en.wikipedia.org/w/index.php?title=Proto-Eskimo%E2%80%93Aleut_language&amp;oldid=573345407</a>&gt;)
+S 15.1 Proto-Eskimo-Aleut to Proto-Aleut
+T <p><i>Pogostick Man</i>, from Marsh, Gordon and Morris Swadesh (1951), “Kleinschmidt Centennial V: Eskimo Aleut Correspondences”, <i>International Journal of American Linguistics</i>, Vol. 17, No. 4 (Oct., 1951), pp. 209 – 216
+C a → i / i_ 
+C u → a / a_ 
+C p → h / #_ 
+C v → m / medial 
+C v → w / a_a (in eastern dialects) 
+C {t,ð} → n / _# 
+C ð → t / else 
+C ∅ → t / #_s 
+C z → s / #_ 
+C z → ð / medial 
+C l̥ → l 
+C m → w / #_ 
+C n → t / #_ (except, maybe, “in exclamations”) 
+C dʒ → ð / i_ (in eastern and central dialects) 
+C dʒ → ð / u_a (in eastern dialects) 
+C i → ∅ / #_{z,dʒ}
+C ə → ∅ / #_, “under certain conditions not yet discovered” 
+T <p>Deletion of medial vowels as per stress rules, “mostly affecting vowels before the accented syllable” 
+C nV₁nV₂ → nV₂nV₂
+S 15.2 Proto-Eskimo-Aleut to Proto-Eskimo
+T <p><i>Pogostick Man</i>, from Marsh, Gordon and Morris Swadesh (1951), “Kleinschmidt Centennial V: Eskimo Aleut Correspondences”, <i>International Journal of American Linguistics</i>, Vol. 17, No. 4 (Oct., 1951), pp. 209 – 216
+C ð z → t s 
+C ɣ ʁ → k q / #_ 
+C ə → ∅ / t_, “in certain positions”
+S 15.2.1 Proto-Eskimo to Barrow Iñupiaq
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C l̥ → l / medial 
+C t → s / i_ 
+C ə → i / at word boundaries 
+C ə → u / u_ 
+C ə → a / a_ 
+C ə → ∅ / else 
+C ɣ ʁ → k q / _# 
+C C0VC0 → C0ː 
+T <p>Regressive MOA assimilation and progressive voicing assimilation in consonant clusters (at least, when C₂ is either /l/ or /l̥/) 
+C m n ŋ → v t ɣ / _C[-nasal] 
+C l̥ → t / _C 
+C v → p / _s 
+C v ʁ → p q / S_ 
+C v ɣ ʁ → p k q / _C (unless C = one of /l dʒ m n ŋ) 
+C {p,v} t {k,ɣ} → m n ŋ / _N 
+C v → ∅ / u_i 
+C dʒ → ʁ / i_u 
+C ədʒ → i / _{a,u} (except in #U) 
+C adʒ → i / _a (except in #U?)
+S 15.2.2 Proto-Eskimo to Greenlandic Iñupiaq
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C ə → u / u_ 
+C ə → a / a_ 
+C Cː → C / except when CV_V in U₁U₂ 
+C t → s / i_  
+C ə → i / else 
+C dʒ → tʃ → s / “in certain positions” (except for Thule Greenlandic, where dʒ → tʃ and stayed there, apparently) 
+C m n ŋ t {{ɣ,ʁ} → {k,q}} → p t k n ŋ / _# 
+C m n ŋ → v t ɣ / _C[-nasal] 
+C l̥ → ʁ / _C 
+C v ʁ → p q / S_ 
+C v ɣ ʁ → p k q / _C (except where C = /l dʒ m n ŋ/) 
+C {p,v} t {k,ɣ} → m n ŋ / _N 
+C S₁S₂ → F₁F₂
+C Some metathesis in consonant clusters, the conditions of which are not elaborated upon; the given example cited within the text is lʁ → ʁl 
+C v → ∅ / u_a 
+C iv → uj / _u 
+C dʒ → tʃ / i_{u,i} 
+C ədʒ → i / _{a,u} (except in #U) 
+C adʒ → i / _a (except in #U?)
+S 15.2.3 Proto-Eskimo to Mackenzie Iñupiaq
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C ə → u / u_ 
+C ə → a / a_ 
+C ə → i / else 
+C ɣ ʁ → k q / _# 
+C C0VC0 → Cː 
+T <p>Regressive MOA assimilation and progressive voicing assimilation in consonant clusters, at least when C₂ is either /l/ or /l̥/ 
+C m n ŋ → v t ɣ / _C[-nasal] 
+C l̥ → t / _C 
+C v → p / _s 
+C v ʁ → p q / S_ 
+C {p,v} t {k,ɣ} → m n ŋ / _N 
+C v → ∅ / u_i 
+C ədʒ → i / _{a,u} (except in #U) 
+C adʒ → i / _a (except in #U?)
+S 15.2.4 Proto-Eskimo to Wales Iñupiaq
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C ə → u / u_ 
+C ə → a / a_ 
+C ə → i / else 
+C v → u
+C ɣ → u / “in some positions” 
+C p k q s → v ɣ ʁ z / V_V 
+C ɣ ʁ → k q / _# 
+T <p>Regressive MOA assimilation and progressive voicing assimilation in consonant clusters, at least where C₂ is either /l/ or /l̥/ 
+C m n ŋ → v t ɣ / _C[+nasal] 
+C l̥ → t / C_ 
+C v → p / _s 
+C v ʁ → p q / S_ 
+C v ɣ ʁ → p k q / _C (except if C = /l dʒ m n ŋ/) 
+C {p,v} t {k,ɣ} → m n ŋ / _N 
+C v → u / V_V 
+C v → ∅ / u_V 
+C v → ∅ / V_u 
+C dʒ → ʁ / i_u 
+C ədʒ → i / _{a,u} (except in #U) 
+C adʒ → i / _a (except in #U?) 
+C ɣ → ∅ / V_u 
+C ɣ → ∅ / u_V 
+C ɣ → u / {i,ə}_V
+S 15.2.5 Proto-Eskimo to Kuskokwim Yup’ik
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C Cː → C 
+C C → Cː / _V(…V) except in #U 
+C S → ∅ / #_F 
+C s → ts / in certain situations? 
+C C[+voice] → C[-voice] / adjacent to {S,s,l̥} 
+C ɣ ʁ → k q / _# 
+C ə → a / _# 
+C ə → ∅ 
+C i → ∅ / #C[+dental]_C[+dental]V 
+C F[+voice] → F[-voice] / adjacent to {S,ts} 
+C F[+voice] → S[+same POA] / l̥_ 
+C t → s / _{k,q} 
+C i a u → ii aa uu / C_ in U[+open -initial -final] such that U[+open]_ 
+C ə → i / u_ 
+C v → ∅ / u[+short]_V[+short] 
+C v → ∅ / V[+short]_u[+short] 
+C u → ∅ / #_vV 
+C iv → j / #_u 
+C s → dʒ / {i,u}_V 
+C dʒ → ∅ / i_i 
+C ə → ∅ / _dʒ{a,u}, except in #U 
+C a → ∅ / _dʒa, except in #U 
+C in → dʒ / _u (possibly only word-initially?)
+S 15.2.6 Proto-Eskimo to Nunivak Yup’ik
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C Cː → C 
+C C → Cː / _V(…V) except in #U 
+C S → ∅ / #_F 
+C s → ts / in certain situations? 
+C C[+voice] → C[-voice] / adjacent to {S,s,l̥} 
+C ɣ ʁ → x χ / _# 
+C ə → a / _# 
+C ə → ∅ 
+C i → ∅ / #C[+dental]_C[+dental]V 
+C a → ∅ / C[+velar]_C[+velar] 
+T <p>Regressive MOA and voicing assimilation in consonant clusters, at least when C₂ is either /l/ or /l̥/ 
+C v ʁ → f χ / S_ 
+C F[+voice] → F[-voice] / adjacent to {S,ts} 
+C F[+voice] → S / l̥_ 
+C t → s / _{k,q} 
+C i a u → ii aa uu / C_ in U[+open -initial -final] such that U[+open]_ 
+C ə → i / {u,a}_ (though aə seems to have become i in some circumstances) 
+C v → ∅ / u[+short]_V[+short] 
+C v → ∅ / V[+short]_u[+short] 
+C u → ∅ / #_vV 
+C iv → j / #_u 
+C s → dʒ / {i,u}_V 
+C dʒ → ∅ / i_i 
+C ə → ∅ / _dʒ{a,u} except in #U 
+C a → ∅ / _dʒa (except in #U?) 
+C in → dʒ / _u (possibly only word-initially?)
+S 15.2.7 Proto-Eskimo to Siberian Yup’ik
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C Cː → C 
+C S → ∅ / #_F 
+C s → ts → tʃ / in some dialects? 
+C C[+voice] → C[-voice] / next to {S,s,l̥} 
+C ɣ ʁ → k q / _# 
+C ə → a / 
+C ə → ∅ / #_ 
+C i → ∅ / #C[+dental]_C[+dental]V 
+C a → ∅ / C[+velar]_C[+velar] 
+C F[+voice] → F[-voice] / adjacent to {S,ts} 
+C F[+voice] → S / l̥_ 
+C ∅ → n / #_iN (This one is sort of a guess, given a singular example in the text that isn’t really commented upon)
+C t → s / _{k,q} 
+C u → a / a_ 
+C ə → i / {u,a}_ 
+C v → ∅ / u[+short]_V[+short] 
+C v → ∅ / V[+short]_u[+short] 
+C u → ∅ / #_vV 
+C iv → j / #_u 
+C s → dʒ / {i,u}_V 
+C dʒ → ∅ / i_i 
+C ə → ∅ / _dʒ{a,u} except in #U 
+C a → ∅ / _dʒa (except in #U?) 
+C in → dʒ / _u (possibly only word-initially?)
+S 15.2.8 Proto-Eskimo to Unaaliq Yup’ik
+T <p><i>Pogostick Man</i>, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, <i>International Journal of American Linguistics</i>, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+C Cː → C 
+C C → Cː / _V(…V), after #U 
+C S → ∅ / #_F 
+C s → ts / in certain situations? 
+C C[+voice] → C[-voice] / next to {S,s,l̥} 
+C ɣ ʁ → k q / _# 
+C ə → a / _# 
+C ə → ∅ / #_ 
+C i → ∅ / #C[+dental]_C[+dental]V 
+C a → ∅ / C[+velar]_C[+velar] 
+C v → ft / _s 
+C F[+voice] → F[-voice] / adjacent to {S,ts} 
+C F[+voice] → S / l̥_ 
+C t → s / _{k,q} 
+C i a u → ii aa uu / C_ in U[+open -initial -final] such that U[+open]_ 
+C ə → i / {u,a}_ (though aə seems to have become i in some circumstances) 
+C v → ∅ / u[+short]_V[+short] 
+C v → ∅ / V[+short]_u[+short] 
+C u → ∅ / #_vV 
+C iv → j / #_u 
+C dʒ → ∅ / i_i 
+C ə → ∅ / _dʒ{a,u} except in #U 
+C a → ∅ / _dʒa (except in #U?) 
+C s → dʒ / {i,u}_V 
+C in → dʒ / _u (possibly only word-initially?)

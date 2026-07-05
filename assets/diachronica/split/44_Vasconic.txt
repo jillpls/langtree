@@ -1,0 +1,166 @@
+S 44 Vasconic
+T <p>The following phonology for Proto-Basque (<i>not</i> Proto-Vasconic) is adapted from Egurtzegi (2013), citing Martinet (1974 [1950]: 533), but differs from that given in Tables 4.3 – 4.6 when accounting for other data in the paper. Capital letters indicate fortis phonemes, and the affricates were fortis as well.
+<
+R 	 Labial 	 Dental 	 Alveolar 	 Palatal 	 Velar 	 Glottal
+R  Nasal 	 	 n N
+R Stop 	 p (P) 	 t T 	 	 	 k K
+R Fricative 	 f ? 	 	 s̺ s̻ 	 	 	 h
+R Affricate 	 	 	 ts̺ ts̻
+R Liquid 	 	 	 r R l L
+R Glide 	 	 	 	 j 	 w
+>
+<
+R 	 Front 	 Central 	 Back
+R  High 	 i 	 	 u
+R Mid 	 e 	 	 o
+R Low 	 	 a
+>
+T <p>(From Egurtzegi, Ander (2013), “Phonetics and Phonology”, in <i>Basque and Proto-Basque</i>. &lt;<a href="https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology">https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology</a>&gt;)
+S 44.1 Proto-Vasconic to Aquitanian
+T <p><i>Pogostick Man</i>, from Egurtzegi, Ander (2013), “Phonetics and Phonology”, in <i>Basque and Proto-Basque</i>. &lt;<a href="https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology">https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology</a>&gt;; Owstrowski, Manfred, “History of the Basque Language”. &lt;<a href="http://hisp462.tamu.edu/Classes/603/Lects/BasqueHist.pdf">http://hisp462.tamu.edu/Classes/603/Lects/BasqueHist.pdf</a>&gt;; Wikipedia contributors (2014), “Aquitanian langauge”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Aquitanian_language&amp;oldid=609638407">https://en.wikipedia.org/w/index.php?title=Aquitanian_language&amp;oldid=609638407</a>&gt;; Wikipedia contributors (2014), ”Basque language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Basque_language&amp;oldid=610796497">https://en.wikipedia.org/w/index.php?title=Basque_language&amp;oldid=610796497</a>&gt;; and Wikipedia contributors (2014), “Vasconic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Vasconic_languages&amp;oldid=607530415">http://en.wikipedia.org/w/index.php?title=Vasconic_languages&amp;oldid=607530415</a>&gt;
+C ś → {s(ː),ʃ} / _#
+C ś → s
+C s → ʃ / i_#
+T <p>ts may become ʃs or sː? The written forms are 〈xs〉 and 〈ss〉
+C S[+ fortis] → S[- voice]ː (specifically, the source lists t[+ fortis] k[+ fortis] → t(ː) k(ː), both of the tokens with optional length suffixes and *aTa → 〈atta〉, so I’m extrapolating)
+C n[+ fortis] → n(ː) / V_V
+C n[- fortis] n[+ fortis] → {n,r}(?) n
+C N → [+ same POA] / _S
+C r[+ fortis] → ɾ / _#
+C r[+ fortis] → r
+T <p>Fortis *L is of uncertain outcome, being written as 〈l〉 or 〈ll〉
+C ɡ → k / #_ (sometimes?)
+T <p>There seem to have been a few (variant?) forms which possibly show height assimilation in vowels
+S 44.2 Proto-Basque to Basque
+T <p><i>Pogostick Man</i>, from Egurtzegi, Ander (2013), ”Phonetics and Phonology”, in <i>Basque and Proto-Basque</i>. &lt;<a href="https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology">https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology</a>&gt;; Owstrowski, Manfred, “History of the Basque Language” &lt;<a href="http://hisp462.tamu.edu/Classes/603/Lects/BasqueHist.pdf">http://hisp462.tamu.edu/Classes/603/Lects/BasqueHist.pdf</a>&gt;; Wikipedia contributors (2014), “Proto-Basque language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Proto-Basque_language&amp;oldid=605488703">https://en.wikipedia.org/w/index.php?title=Proto-Basque_language&amp;oldid=605488703</a>&gt;; Wikipedia contributors (2014), “Aquitanian langauge”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Aquitanian_language&amp;oldid=609638407">https://en.wikipedia.org/w/index.php?title=Aquitanian_language&amp;oldid=609638407</a>&gt;; Wikipedia contributors (2014), “Basque language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Basque_language&amp;oldid=610796497">https://en.wikipedia.org/w/index.php?title=Basque_language&amp;oldid=610796497</a>&gt;; Wikipedia contributors (2014), “Iberian language”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Iberian_language&amp;oldid=601317949">https://en.wikipedia.org/w/index.php?title=Iberian_language&amp;oldid=601317949</a>&gt;; Wikipedia contributors (2014), “Basque dialects”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Basque_dialects&amp;oldid=595514648">https://en.wikipedia.org/w/index.php?title=Basque_dialects&amp;oldid=595514648</a>&gt;; Wikipedia contributors (2014), “Biscayan dialect”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Biscayan_dialect&amp;oldid=613190357">http://en.wikipedia.org/w/index.php?title=Biscayan_dialect&amp;oldid=613190357</a>&gt;; Wikipedia contributors (2014), “Gipuzkoan dialect”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="https://en.wikipedia.org/w/index.php?title=Gipuzkoan_dialect&amp;oldid=606871281">https://en.wikipedia.org/w/index.php?title=Gipuzkoan_dialect&amp;oldid=606871281</a>&gt;; Wikipedia contributors (2014), “Vasconic languages”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Vasconic_languages&amp;oldid=607530415">http://en.wikipedia.org/w/index.php?title=Vasconic_languages&amp;oldid=607530415</a>&gt;; Wikipedia contributors (2014), “Navarro-Lapurdian dialect”. <i>Wikipedia, the Free Encyclopedia</i>. &lt;<a href="http://en.wikipedia.org/w/index.php?title=Navarro-Lapurdian_dialect&amp;oldid=601150726">http://en.wikipedia.org/w/index.php?title=Navarro-Lapurdian_dialect&amp;oldid=601150726</a>&gt;; and Campbell, Lyle, “Language Isolates and Their History, or, What’s Weird, Anyway?”. &lt;<a href="http://www2.hawaii.edu/~lylecamp/CAMPBELL%20BLS%20isolates.pdf">http://www2.hawaii.edu/~lylecamp/CAMPBELL%20BLS%20isolates.pdf</a>&gt;
+T <p>Pre-Proto-Basque may have had some stuff involving reduplication that ended up dropping the first consonant
+C fortis → aspirated / “in a prominent position” (<i>i.e.</i>, word-initially?)
+C fortis → [- voice] / else
+C lenis → devoiced / “in a prominent word-initial position”
+C lenis → voiced fricative (→ approximant, at least by the 12th Century?) / unstressed
+C lenis (voiced) → fricative / {l,r,s̺,s̻,V}_{l,r,s̺,s̻,V}
+T <p>— At least one reconstruction seems to indicate *s and *ś, which may have been an affricate and /s/. Pretty reliably, *-s tends to turn into -ts̺, and *-ś → -ts̻, probably after the below-mentioned affrication. Beyond that, it’s messy. *-tso seems to have become -tʃo/-tʃu, though.
+C Sʰ → F → h (→ ∅) / #_
+C S → S[+ voiced] / #_
+T <p>“[T]wo similar vocalic segments” usually contract, though some dialects (especially Biscayan) seem not to exhibit this
+C Vn → Ṽ / _# (seems to have been reverted in most dialects, except for Souletin)
+C Vn → Ṽ / _V (?)
+C V → Ṽ / _N (Souletin, perhaps in other dialects?)
+C d → l / #_ (except verbs)
+C n →m / u_V
+C n → ɲ / {i,ɪ}_V
+C n → h̃ / V_V
+C nb → mː → m
+C N → [+ same POA] / _C
+C b → m / _VN
+C {ɾ,r} → ∅ / #_
+C l → ɾ / V_V
+C ɾ → r / _C
+C r → ɾ / _#
+C C → ∅ / r_
+C Cr → Cɾ → CVɾ (perhaps not a sound change <i>per se</i>, just a historical tendency)
+C ɾ → ∅ / V_V (Souletin)
+C *L (fortis) → l (or *lh → lː, which then lost gemination?)
+C ð → some sort of tap distinct from ɾ (Biscayan, Guipuscoan, High Navarrese)
+C b → ∅ / #_B (a few exceptions, mostly before _u)
+C F[+ voiced] → ∅ / V_V (sometimes, usually involving “compound surnames”?)
+C S[+ voice] → S[- voice] / F[+ sibilant]_
+C Ṽ → Vɲ / _V (not Souletin)
+C Ṽ → Vn or a diphthong (not Souletin)
+C h̃ → h (not Souletin)
+C u ũ → y ỹ / _r(p(ʰ),β,k(ʰ),ɣ,l,s̺,s̻,ʃ,h) (Souletin)
+C u ũ → y ỹ / _{s̻,ts̺,ts̻} (but not _s̺) (Souletin)
+C õ → ũ (Souletin)
+C ∅ → a / #_{ra,ro} (sporadic)
+C ∅ → e / #_r
+C ∅ → e / #_{s̺,s̻}C
+C i → u / _(C…)u (Roncalese)
+C i → y / _(C…)y (Souletin)
+C e → o / _(C…)o (eastern dialects, Bermeo Biscayan)
+C e → o / o(C…)_ (eastern dialects)
+C a o e → ɛ u i / {i,u}(C…)_ (this [ɛ] is tentatively marked as such; Egurtzegi transcribes it as /e/ but says it’s not as close as /e/)
+C o → u / _n{C,#} (Souletin; some raising occurred elsewhere)
+C a → e / _$a (Biscayan, Alavese, some Guipuscoan)
+C o e → u i / _$a (raising of *o is less common)
+C e → i / _{n,C[+ sibilant]} (sporadic)
+C e → a / {V,C}_r (“mainly in the western dialects”)
+C u i → o e / _r{C,#}
+T <p>“[S]ome variations between /a/ and /e/ or /e/ and /i/” / _l{C,#}
+C ∅ → j / V_{N,s̺,s̻}S
+C ∅ → j / u_V (eastern dialects)
+C {w,y} → ∅ / _ja
+C ∅ → m / o$_V (Orozko Biscayan)
+C ∅ → V / Vk_# (Zeberio Biscayan)
+C e → ∅ / #_ (Navarrese, rare)
+C e → j / #_V (at least a few times?)
+C a → ∅ / _V
+C V → ∅ / Vj_
+C h → ∅ (western dialects)
+C {w,β}h → f
+T <p>*h may have metathesized given that it’s only found in the first two syllables of proto-forms
+C h…h → ∅…h (“affect[s] both the oral /h/ and the nasalized aspiration”)
+C *-ɾ → -h stuff in compounds
+C l n →ʎ ɲ / E_
+C {ɾ,r} → ʎ / {i,j}_ (eastern dialects)
+C s̻ ts̻ → ʃ tʃ / {E,j}_ (mostly Biscayan)
+C t → c / {E,j}_ (“some areas”)
+C t → tʃ / {E,j}_ (partially spread amongst Biscayan and Guipuscoan)
+C d ð → ɟ ʝ / {E,j}_ ? (“some dialects”)
+C d ð → ɟ ʝ / {ʎ,ɲ}_ (Guipuscoan, High Navarrese)
+C {ɡ,ɣ} → {ɟ,ʝ} / {E,j}_
+C ɡ → dʒ / {E,j}_ (“in some Biscayan areas”)
+C j → ʝ → j (northern High Navarrese, most Labourd, some Biscayan)
+C j → ʝ → ʒ (Souletin, sporadic in northwestern Biscayan)
+C j → ʝ (some Biscayan and Navarrese)
+C j → ʝ → ɟ (typical of Low Navarrese)
+C j → ʝ → ʒ → dʒ (northwestern Biscayan)
+C j → ʝ → ʒ → ʃ (Aescoan, Salazarese, Roncalese, most southern High Navarrese)
+C j → ʝ → ʒ → ʃ → x (Guipuscoan, northwestern High Navarrese, eastern Biscayan)
+C j → χ (probably through intermediates like above, Wikipedia doesn’t go into particulars of how and where)
+C ʎ ɲ → jl jn (“common in Low Navarrese, Labourdin, and is even regular in the High Navarrese of Sakana”)
+T <p>Vowel syncope:
+C — V → ∅ / S_{ɾ,l} (more common in Roncalese and Salazarese, but also in Navarrese and Aescoan?)
+C — V → ∅ / C[+ sibilant]_ɾ (Roncalese and Salazarese)
+C — V → ∅ / {O,ɾ,r}_O (Roncalese, Salazarese, Navarrese, Aescoan)
+C n[+ fortis] → n
+T <p>Something about final devoicing of stops and initial stops losing voicing as a result of vowel deletion
+C e → ∅ / #Ur_
+C a → ∅ / V_# (Guipuscoan; happens because of reanalysis of the definite article)
+C V → ∅ / _#, in trisyllables
+C i → ∅ / _#, in disyllables
+C u {o,e} → ∅ a / _#, in disyllables (eastern dialects)
+T <p>“-a or -e from the definite article” is dropped Markina Biscayan and Getxo Biscayan
+T <br>Some vowel metathesis only when vowels are matched in height
+C hu hi → ʊ ɪ / {o,e}_ (also happened with /a/ sometimes, but usually such sequences just dropped one vowel)
+T <p>Something about diphthongs occurring where intervocalic /n/ was lost
+C VɪC → VCʲ
+T <p>Glide dissimilation if the homorganic vowel was in the following syllable, but usually the glide just deleted
+C aɪ → eɪ → e (rare)
+C aʊ → aɪ / !_{ɾ,r,s̺,s̻} (Souletin, Roncalese)
+C eʊ → {e,eɡu}
+C eɪ → e / #_
+C oɪ → uɪ (rare)
+C eð (→ e ?) → j / #_V
+C e → j / #_a
+C e → ∅ / #_e
+C ʊa → o “especially after a velar stop”
+C ʊe → e
+C C[- voice] → C[+ voice] / {l,N}_ (not Roncalese or Souletin)
+T <p>Some speakers (Labourd and Low Navarrese?) have ʀ for r, and a few have ɢ̆ for ɾ
+T <br>l gets a velar(ized?) articulation in Souletin (possibly only in the coda?)
+T <br>Souletin preserves something involving historical aspiration in pretonic position, apparently
+T <br>Souletin keeps initial ʃ- and tʃ- distinct; Labourdin only has ʃ-, and the rest apparently only have tʃ-?
+C C[+ sibilant] → C[+ affricate] / _#
+C s̻ ts̺ → s̺ ts̻ (Biscayan, partially in Guipuscoan, Donostia, San Sebastián, though these latter two may be varieties of Guipuscoan)
+C s̻ → s̺ / _{C,#} (sometimes)
+T <p>From the Wikipedia article on Biscayan: “Convergence of sibilants: z, x and s &gt; x, s and tz, tx and ts &gt; tz.” I’m not sure what this means. 〈s z〉 are apparently s̻ s̺, and 〈x〉 is ʃ.
+C its̺ → tʃ / _# (Biscayan)
+C oa ea → u(e) i(e) / _#
+T <p>Beterri Guipuscoan has VjV# where Biscayan has VɲV# and regular Basque has VV#
+C s̺ → tʃ / #_ (Guipuscoan)
+C s̺ → ʃ̺ “for most French Basque speakers (Trask 1997:84), due to French influence” according to Campbell
+T <p>Accentual changes:
+T <br>— Navarrese and Labourdin seem to have gotten rid of phonemic accent; High Navarrese typically stresses the penult, while Low Navarrese and Labourdin are claimed to lack stress on the word level.
+T <br>— Guipuscona, southeastern Biscayan, and western varieties of Navarrese stress the second syllable (unless it is a disyllable, in which case the first syllable gets the accent, though a few varieties don’t do this).
+T <br>— North Biscayan does something with roots and affixes marked for prosody; ”[m]ost native roots and almost all singular affixes are unaccented”; loans, ”compounds and plural affixes” tend to be accented. Stress is typically assigned to the syllable immediately before the accent, but a few areas accent the penult or the antepenult.
+T <br>— Souletin does its own thing with accent. Stress usually falls on the penult, but contractions can mess with this (one of the examples given in the paper is “<i>alhába</i> ‘daughter’ + abs. sg. <i>-a</i> &gt; <i>alhabá</i> ‘the daughter”’). Something similar is posited for “older… Salazarese”. Roncalese was much the same, but the stress was stem-oriented as opposed to word-oriented unless contraction occurred, and there’s some stuff about proparoxytones that Souletin didn’t have.
